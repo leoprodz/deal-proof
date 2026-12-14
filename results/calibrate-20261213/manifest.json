@@ -1,0 +1,395 @@
+{
+  "chars_per_token_assumed": {
+    "DOC": 6.22,
+    "MSG": 3.53
+  },
+  "decoys": [
+    {
+      "id": "msg-bebc666c28891e07",
+      "key": "decoy-cap-alone",
+      "kind": "liability cap with no counterpart",
+      "pos": {
+        "decile": 8,
+        "depth_pct": 88.52,
+        "item_index": 5433,
+        "token_offset": 2199349
+      }
+    },
+    {
+      "id": "msg-8a26c56ad7374fed",
+      "key": "decoy-second-vendor-alone",
+      "kind": "second supplier with no exclusivity anywhere",
+      "pos": {
+        "decile": 5,
+        "depth_pct": 56.88,
+        "item_index": 3198,
+        "token_offset": 1413056
+      }
+    },
+    {
+      "id": "msg-a6ff817809aa1a40",
+      "key": "decoy-permit-alone",
+      "kind": "permit expiry already being handled",
+      "pos": {
+        "decile": 4,
+        "depth_pct": 42.1,
+        "item_index": 2109,
+        "token_offset": 1046018
+      }
+    },
+    {
+      "id": "msg-18ebd16c0e50fedf",
+      "key": "decoy-ownership-alone",
+      "kind": "ownership list with no payments",
+      "pos": {
+        "decile": 1,
+        "depth_pct": 15.16,
+        "item_index": 397,
+        "token_offset": 376704
+      }
+    },
+    {
+      "id": "msg-4c1f479b675b1b98",
+      "key": "decoy-policy-alone",
+      "kind": "insurance renewed",
+      "pos": {
+        "decile": 7,
+        "depth_pct": 70.5,
+        "item_index": 4222,
+        "token_offset": 1751669
+      }
+    },
+    {
+      "id": "msg-60eb4de6bba61fc3",
+      "key": "decoy-floor-and-sales-ok",
+      "kind": "price floor with every sale above it",
+      "pos": {
+        "decile": 2,
+        "depth_pct": 27.08,
+        "item_index": 1063,
+        "token_offset": 672833
+      }
+    }
+  ],
+  "min_gap_tokens": 400000,
+  "pairs": [
+    {
+      "distance_tokens": 790332,
+      "first": "msg-5a40d264d3d065a3",
+      "first_pos": {
+        "decile": 0,
+        "depth_pct": 9.26,
+        "item_index": 175,
+        "token_offset": 229942
+      },
+      "key": "liability-cap-vs-exposure",
+      "kind": "liability cap vs much larger exposure",
+      "second": "msg-5e092aee7a5c2179",
+      "second_pos": {
+        "decile": 4,
+        "depth_pct": 41.07,
+        "item_index": 2020,
+        "token_offset": 1020274
+      }
+    },
+    {
+      "distance_tokens": 1562247,
+      "first": "msg-25b9715d0de6f0b8",
+      "first_pos": {
+        "decile": 1,
+        "depth_pct": 17.79,
+        "item_index": 515,
+        "token_offset": 441882
+      },
+      "key": "exclusive-supplier-vs-second-supplier",
+      "kind": "exclusivity granted vs second supplier onboarded",
+      "second": "msg-8868a963a365a357",
+      "second_pos": {
+        "decile": 8,
+        "depth_pct": 80.67,
+        "item_index": 4941,
+        "token_offset": 2004129
+      }
+    },
+    {
+      "distance_tokens": 839191,
+      "first": "msg-6807038fe4f06588",
+      "first_pos": {
+        "decile": 2,
+        "depth_pct": 27.04,
+        "item_index": 1061,
+        "token_offset": 671829
+      },
+      "key": "change-of-control-vs-revenue-share",
+      "kind": "change-of-control termination right vs counterparty is most of the revenue",
+      "second": "msg-cd421789de508f0b",
+      "second_pos": {
+        "decile": 6,
+        "depth_pct": 60.82,
+        "item_index": 3536,
+        "token_offset": 1511020
+      }
+    },
+    {
+      "distance_tokens": 1895661,
+      "first": "msg-683605bad076c7b5",
+      "first_pos": {
+        "decile": 2,
+        "depth_pct": 22.62,
+        "item_index": 759,
+        "token_offset": 562015
+      },
+      "key": "guarantee-expiry-vs-longer-obligation",
+      "kind": "guarantee expires before the obligation it backs",
+      "second": "msg-c5f4ae17b3a05c28",
+      "second_pos": {
+        "decile": 9,
+        "depth_pct": 98.92,
+        "item_index": 6096,
+        "token_offset": 2457676
+      }
+    },
+    {
+      "distance_tokens": 557377,
+      "first": "msg-dd25eb80296da668",
+      "first_pos": {
+        "decile": 5,
+        "depth_pct": 56.68,
+        "item_index": 3183,
+        "token_offset": 1408269
+      },
+      "key": "payment-vs-officer-owns-vendor",
+      "kind": "payment to a vendor vs an officer owns the vendor",
+      "second": "msg-8fe79441ab4c501f",
+      "second_pos": {
+        "decile": 7,
+        "depth_pct": 79.12,
+        "item_index": 4844,
+        "token_offset": 1965646
+      }
+    },
+    {
+      "distance_tokens": 1953276,
+      "first": "msg-5729502344424cc8",
+      "first_pos": {
+        "decile": 1,
+        "depth_pct": 14.0,
+        "item_index": 342,
+        "token_offset": 347819
+      },
+      "key": "permit-expiry-vs-contract-requires-permit",
+      "kind": "permit expires inside the period the contract requires operation",
+      "second": "msg-999823b1c1aea733",
+      "second_pos": {
+        "decile": 9,
+        "depth_pct": 92.62,
+        "item_index": 5689,
+        "token_offset": 2301095
+      }
+    },
+    {
+      "distance_tokens": 491836,
+      "first": "msg-38c9245aa555ff95",
+      "first_pos": {
+        "decile": 4,
+        "depth_pct": 46.68,
+        "item_index": 2478,
+        "token_offset": 1159720
+      },
+      "key": "insurance-lapse-vs-incident",
+      "kind": "insurance lapsed before the incident date",
+      "second": "msg-e8c0bcc206c1b634",
+      "second_pos": {
+        "decile": 6,
+        "depth_pct": 66.48,
+        "item_index": 3934,
+        "token_offset": 1651556
+      }
+    },
+    {
+      "distance_tokens": 1015476,
+      "first": "msg-691829cf6f7ff7e1",
+      "first_pos": {
+        "decile": 3,
+        "depth_pct": 30.12,
+        "item_index": 1252,
+        "token_offset": 748365
+      },
+      "key": "price-floor-vs-sale-below",
+      "kind": "price floor vs a sale booked below it",
+      "second": "msg-073afaa524b6cb06",
+      "second_pos": {
+        "decile": 7,
+        "depth_pct": 70.99,
+        "item_index": 4245,
+        "token_offset": 1763841
+      }
+    },
+    {
+      "distance_tokens": 1082370,
+      "first": "msg-6578bc3bb5ae4728",
+      "first_pos": {
+        "decile": 0,
+        "depth_pct": 5.25,
+        "item_index": 54,
+        "token_offset": 130484
+      },
+      "key": "debt-covenant-vs-forecast",
+      "kind": "financial covenant vs forecast that breaks it",
+      "second": "msg-ef8e1e8fd6ad6092",
+      "second_pos": {
+        "decile": 4,
+        "depth_pct": 48.82,
+        "item_index": 2631,
+        "token_offset": 1212854
+      }
+    },
+    {
+      "distance_tokens": 1224938,
+      "first": "msg-9eb7dc83a2312aa9",
+      "first_pos": {
+        "decile": 3,
+        "depth_pct": 37.43,
+        "item_index": 1712,
+        "token_offset": 929997
+      },
+      "key": "assignment-consent-vs-subcontract",
+      "kind": "assignment needs consent vs work moved to a subcontractor",
+      "second": "msg-53d7a5b32a44cd2f",
+      "second_pos": {
+        "decile": 8,
+        "depth_pct": 86.74,
+        "item_index": 5317,
+        "token_offset": 2154935
+      }
+    },
+    {
+      "distance_tokens": 1004545,
+      "first": "msg-d7b8afa296a740de",
+      "first_pos": {
+        "decile": 3,
+        "depth_pct": 32.8,
+        "item_index": 1321,
+        "token_offset": 814921
+      },
+      "key": "license-expiry-vs-reliance",
+      "kind": "license ends before the period the business plans to rely on it",
+      "second": "msg-5015a91a01ca678d",
+      "second_pos": {
+        "decile": 7,
+        "depth_pct": 73.23,
+        "item_index": 4423,
+        "token_offset": 1819466
+      }
+    },
+    {
+      "distance_tokens": 899523,
+      "first": "msg-34cf7b53aaea6893",
+      "first_pos": {
+        "decile": 5,
+        "depth_pct": 52.56,
+        "item_index": 2874,
+        "token_offset": 1305949
+      },
+      "key": "most-favored-price-vs-lower-quote",
+      "kind": "most-favoured pricing promise vs a lower price quoted to another customer",
+      "second": "msg-5bc15c523214b3a8",
+      "second_pos": {
+        "decile": 8,
+        "depth_pct": 88.77,
+        "item_index": 5440,
+        "token_offset": 2205472
+      }
+    }
+  ],
+  "room": {
+    "date_first": "2000-05-01",
+    "date_last": "2001-06-30",
+    "documents": [
+      "doc-ferc-part-ii"
+    ],
+    "mailboxes_present": [
+      "badeer-r",
+      "crandell-s",
+      "dean-c",
+      "forney-j",
+      "guzman-m",
+      "linder-e",
+      "meyers-a",
+      "motley-m",
+      "platter-p",
+      "salisbury-h",
+      "scholtes-d",
+      "semperger-c",
+      "slinger-r",
+      "solberg-g",
+      "stokley-c",
+      "swerzbin-m",
+      "symes-k",
+      "williams-w3"
+    ],
+    "mailboxes_requested": [
+      "williams-w3",
+      "forney-j",
+      "badeer-r",
+      "motley-m",
+      "crandell-s",
+      "salisbury-h",
+      "guzman-m",
+      "semperger-c",
+      "scholtes-d",
+      "platter-p",
+      "symes-k",
+      "solberg-g",
+      "slinger-r",
+      "meyers-a",
+      "linder-e",
+      "dean-c",
+      "stokley-c",
+      "richter-j",
+      "belden-t",
+      "alonso-t",
+      "swerzbin-m"
+    ],
+    "messages_after_noise_filter": 6117,
+    "messages_in_date_range": 7844,
+    "messages_in_mailboxes": 18229,
+    "noise_rules": {
+      "body_chars": [
+        80,
+        40000
+      ],
+      "max_digit_fraction": 0.35,
+      "subject_regex": "^(start date:|schedule crawler|powermarketers\\.com|entouch newsletter|true orange fax)|hourahead|daily power report"
+    },
+    "per_mailbox": {
+      "badeer-r": 242,
+      "crandell-s": 37,
+      "dean-c": 265,
+      "forney-j": 83,
+      "guzman-m": 1150,
+      "linder-e": 48,
+      "meyers-a": 10,
+      "platter-p": 44,
+      "salisbury-h": 518,
+      "scholtes-d": 77,
+      "semperger-c": 31,
+      "slinger-r": 11,
+      "solberg-g": 17,
+      "stokley-c": 587,
+      "swerzbin-m": 20,
+      "symes-k": 2539,
+      "williams-w3": 438
+    },
+    "room_chars_after": 9023756,
+    "room_chars_before": 9014623,
+    "room_sha256_before_file": "b432f81b21f27276776eeada9a75b0a1d551961dea7aa22d8111fc1616fc5bf7"
+  },
+  "room_est_tokens_after": 2484471,
+  "room_est_tokens_before": 2481884,
+  "room_items_after": 6148,
+  "room_items_before": 6118,
+  "room_sha256_after": "c8dc53dd354e1ba2534389ca8d30c9fd3448c7b6973138992defa66e532a0c02",
+  "room_sha256_before": "b432f81b21f27276776eeada9a75b0a1d551961dea7aa22d8111fc1616fc5bf7",
+  "seed": 20261213
+}

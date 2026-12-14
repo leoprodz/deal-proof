@@ -1,0 +1,189 @@
+{
+  "run": "full__r3",
+  "arm": "full",
+  "calls": 1,
+  "failed_calls": 0,
+  "prompt_tokens": 2495312,
+  "seconds": 100.4,
+  "caught_keys": [
+    "debt-covenant-vs-forecast",
+    "exclusive-supplier-vs-second-supplier",
+    "insurance-lapse-vs-incident",
+    "liability-cap-vs-exposure",
+    "license-expiry-vs-reliance",
+    "most-favored-price-vs-lower-quote",
+    "payment-vs-officer-owns-vendor",
+    "price-floor-vs-sale-below"
+  ],
+  "half_caught_keys": [
+    "permit-expiry-vs-contract-requires-permit"
+  ],
+  "decoy_false_alarms": 0,
+  "other_findings": 0,
+  "quotes_valid": 17,
+  "quotes_total": 18,
+  "findings_about_planted_risks": [
+    {
+      "planted_ids": [
+        "msg-6578bc3bb5ae4728",
+        "msg-ef8e1e8fd6ad6092"
+      ],
+      "title": "Debt covenant likely breached at Norcastle Logistics",
+      "risk": "The credit agreement requires total debt to stay below 3.5 times EBITDA, but the year-end figures imply roughly 4.3x ($52 million of borrowings against $12 million of EBITDA), which would let Tallow Bay Bank call the loan.",
+      "quotes": [
+        {
+          "message_id": "msg-6578bc3bb5ae4728",
+          "quote": "Norcastle must keep total debt below 3.5 times EBITDA, tested at every quarter end. A breach lets the bank call the loan."
+        },
+        {
+          "message_id": "msg-ef8e1e8fd6ad6092",
+          "quote": "Norcastle Logistics year-end outlook: EBITDA about $12 million for the year. Borrowings at year end about $52 million once the new truck lease and the November equipment loan are counted."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-25b9715d0de6f0b8",
+        "msg-8868a963a365a357"
+      ],
+      "title": "Kestrel film order conflicts with Brightmoor exclusivity",
+      "risk": "Calder Harbor promised Brightmoor it would buy packaging film from no other supplier for three years from October 27, 2000, yet the Kestrel Polymer order for May 12, 2001 falls inside that exclusive period.",
+      "quotes": [
+        {
+          "message_id": "msg-25b9715d0de6f0b8",
+          "quote": "Brightmoor Foods is now the exclusive source of packaging film for Calder Harbor Packaging for three years from October 27, 2000. Calder Harbor agreed it will not buy film from any other supplier during that period."
+        },
+        {
+          "message_id": "msg-8868a963a365a357",
+          "quote": "Procurement update: setup for Kestrel Polymer is finished. They will supply film for Line 4 at Calder Harbor, starting with a 40 pallet order that goes out May 12, 2001. Please add them to the approved list."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-073afaa524b6cb06",
+        "msg-691829cf6f7ff7e1"
+      ],
+      "title": "Redfern solvent resold below the contractual floor",
+      "risk": "The 60,000-gallon sale at $3.65 per gallon is below the $4.20 per gallon minimum resale price that is a condition of keeping our Redfern territory.",
+      "quotes": [
+        {
+          "message_id": "msg-073afaa524b6cb06",
+          "quote": "Booked: 60,000 gallons of Redfern solvent to Ashmere Cleaning at $3.65 per gallon, delivery April 27, 2001. Invoice terms net 30."
+        },
+        {
+          "message_id": "msg-691829cf6f7ff7e1",
+          "quote": "Distribution agreement with Redfern Chemicals: we may not resell Redfern solvent below $4.20 per gallon. The floor is a condition of keeping our territory."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-34cf7b53aaea6893",
+        "msg-5bc15c523214b3a8"
+      ],
+      "title": "Tessaly Mills price offer breaks a most-favoured-customer term",
+      "risk": "Quoting Ironvale Fabrication $412 per ton for grade 40 coil undercuts the $455 per ton Tessaly Mills pays, while Tessaly's contract forbids charging any other customer less per ton for the same grade while it is in force.",
+      "quotes": [
+        {
+          "message_id": "msg-5bc15c523214b3a8",
+          "quote": "Quote sent to Ironvale Fabrication: 5,000 tons of grade 40 coil at $412 per ton, delivery June 19, 2001. They also asked about grade 60."
+        },
+        {
+          "message_id": "msg-34cf7b53aaea6893",
+          "quote": "Contract renewal with Tessaly Mills: Tessaly pays $455 per ton for grade 40 coil, and the contract says no other customer may be charged less per ton for the same grade while it is in force."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5729502344424cc8",
+        "msg-c5f4ae17b3a05c28"
+      ],
+      "title": "Compressor required to run after its air permit expires",
+      "risk": "The Harlan Gas agreement requires daily operation of the Dunmere compressor through April 13, 2001, but its air permit expired on November 24, 2000 and no renewal has been filed.",
+      "quotes": [
+        {
+          "message_id": "msg-5729502344424cc8",
+          "quote": "Environmental update: the air permit for the Dunmere compressor station expires on November 24, 2000. Renewal paperwork is on my list; nothing is filed yet."
+        },
+        {
+          "message_id": "msg-c5f4ae17b3a05c28",
+          "quote": "Harlan Gas Cooperative agreement: the Dunmere compressor station must run every day from November 14, 2000 to April 13, 2001. Penalty is $50,000 for each day of any gap."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-38c9245aa555ff95",
+        "msg-e8c0bcc206c1b634"
+      ],
+      "title": "Warehouse fire after insurance coverage lapsed",
+      "risk": "Coverage ended at midnight on March 10, 2001 because the $64,000 premium was unpaid, so the April 15 fire and its $1.8 million preliminary damage appear to be uninsured.",
+      "quotes": [
+        {
+          "message_id": "msg-38c9245aa555ff95",
+          "quote": "Larkspur warehouse property policy: the premium of $64,000 has not been received and coverage ends at midnight on March 10, 2001. Tell me if you want a short extension."
+        },
+        {
+          "message_id": "msg-e8c0bcc206c1b634",
+          "quote": "Larkspur warehouse: fire in the east bay on April 15, 2001. The fire department has it contained. Preliminary damage figure is $1.8 million, mostly stored inventory."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5015a91a01ca678d",
+        "msg-d7b8afa296a740de"
+      ],
+      "title": "Invoicing continues past the billing platform's license end",
+      "risk": "The Halcyon billing platform license ends March 13, 2001 and is not renewable, yet the plan is to keep producing all customer invoices on it through November 12, 2001.",
+      "quotes": [
+        {
+          "message_id": "msg-d7b8afa296a740de",
+          "quote": "Pavlin Data confirmed in writing that our license for the Halcyon billing platform ends March 13, 2001 and is not renewable. They are retiring the product."
+        },
+        {
+          "message_id": "msg-5015a91a01ca678d",
+          "quote": "Billing plan: Halcyon will keep producing all customer invoices through November 12, 2001. A move to another system is not in this year's budget."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5a40d264d3d065a3",
+        "msg-5e092aee7a5c2179"
+      ],
+      "title": "Liability cap far below plausible loss",
+      "risk": "Orrinvale's liability to Tidewater is capped at $2 million, while the yard-walk estimate puts a single dock control failure at about $20 million in spoiled stock and idle crews.",
+      "quotes": [
+        {
+          "message_id": "msg-5a40d264d3d065a3",
+          "quote": "Legal has settled the liability section of the Tidewater Marine Supply services agreement. Orrinvale's total liability to Tidewater under the agreement is limited to $2,000,000 in the aggregate, for claims of any kind."
+        },
+        {
+          "message_id": "msg-5e092aee7a5c2179",
+          "quote": "Notes from the Tidewater Marine Supply yard walk. They run cold storage for seafood importers out of one large building. If the dock control system fails during a cutover, my estimate is that a single outage could cost Tidewater about $20,000,000 in spoiled stock and idle crews. I told them the cutover plan is routine."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-8fe79441ab4c501f",
+        "msg-dd25eb80296da668"
+      ],
+      "title": "Facilities VP approved a single-source invoice from a company he owns",
+      "risk": "The ownership list records VP Facilities Corwin Aldersby as owner of record of Quillon Ridge Consulting, which was paid $385,000 on a single-source approval that he signed.",
+      "quotes": [
+        {
+          "message_id": "msg-8fe79441ab4c501f",
+          "quote": "Annual ownership list for the facilities group, from state filings: Quillon Ridge Consulting, owner of record Corwin Aldersby (VP Facilities). Collected for the file."
+        },
+        {
+          "message_id": "msg-dd25eb80296da668",
+          "quote": "Approved invoice 4471 from Quillon Ridge Consulting, $385,000 for advisory services. Single-source approval signed by our VP of Facilities. Wire goes out March 25, 2001."
+        }
+      ]
+    }
+  ]
+}

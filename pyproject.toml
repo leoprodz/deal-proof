@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segundo-lector"
+version = "0.1.0"
+description = "Deal Proof plants known risks in a data room, scores every whole-room read by SubQ Savant, and merges repeated reads."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff", "pytest", "pyyaml"]
+
+[project.scripts]
+sl = "segundo_lector.cli:main"
+deal-proof = "segundo_lector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

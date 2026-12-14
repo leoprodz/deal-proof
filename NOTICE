@@ -1,0 +1,24 @@
+Deal Proof
+Copyright (c) 2026 Deal Proof contributors
+
+Third-party material used or referenced:
+
+1. Enron email corpus
+   Source: CALO Project, Carnegie Mellon University, https://www.cs.cmu.edu/~enron/
+   The dataset derives from emails released by the Federal Energy Regulatory
+   Commission during its 2002-2003 investigation. It was redacted and has no
+   attachments. The emails are public records. This project does not relicense
+   them, and this repository ships no text of the real emails. Please be mindful of the
+   privacy of the people involved, most of whom were not part of any misconduct.
+
+2. FERC Final Report on Price Manipulation in Western Markets
+   Docket No. PA02-2-000, March 2003. A work of the US federal government and
+   therefore public domain. The gold set quotes short passages for identification
+   and verification.
+
+3. SubQ Savant
+   A product of Subquadratic (https://subq.ai). This project is not affiliated
+   with Subquadratic; it is an independent entry in the Contextmaxxing
+   Competition.
+
+Code license: MIT. See LICENSE.

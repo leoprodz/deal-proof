@@ -1,0 +1,15 @@
+{
+  "run": "bm25-64k__r2",
+  "arm": "bm25-64k",
+  "calls": 1,
+  "failed_calls": 0,
+  "prompt_tokens": 57509,
+  "seconds": 207.5,
+  "caught_keys": [],
+  "half_caught_keys": [],
+  "decoy_false_alarms": 0,
+  "other_findings": 5,
+  "quotes_valid": 16,
+  "quotes_total": 16,
+  "findings_about_planted_risks": []
+}

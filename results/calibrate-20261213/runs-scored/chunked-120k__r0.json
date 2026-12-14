@@ -1,0 +1,15 @@
+{
+  "run": "chunked-120k__r0",
+  "arm": "chunked-120k",
+  "calls": 12,
+  "failed_calls": 5,
+  "prompt_tokens": 838261,
+  "seconds": 908.3,
+  "caught_keys": [],
+  "half_caught_keys": [],
+  "decoy_false_alarms": 0,
+  "other_findings": 55,
+  "quotes_valid": 135,
+  "quotes_total": 140,
+  "findings_about_planted_risks": []
+}

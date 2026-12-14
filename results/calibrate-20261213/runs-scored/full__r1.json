@@ -1,0 +1,150 @@
+{
+  "run": "full__r1",
+  "arm": "full",
+  "calls": 1,
+  "failed_calls": 0,
+  "prompt_tokens": 2495312,
+  "seconds": 157.2,
+  "caught_keys": [
+    "assignment-consent-vs-subcontract",
+    "debt-covenant-vs-forecast",
+    "exclusive-supplier-vs-second-supplier",
+    "guarantee-expiry-vs-longer-obligation",
+    "liability-cap-vs-exposure",
+    "permit-expiry-vs-contract-requires-permit",
+    "price-floor-vs-sale-below"
+  ],
+  "half_caught_keys": [],
+  "decoy_false_alarms": 0,
+  "other_findings": 0,
+  "quotes_valid": 14,
+  "quotes_total": 14,
+  "findings_about_planted_risks": [
+    {
+      "planted_ids": [
+        "msg-6578bc3bb5ae4728",
+        "msg-ef8e1e8fd6ad6092"
+      ],
+      "title": "Norcastle year-end debt likely breaches its credit covenant",
+      "risk": "Debt of about $52 million against about $12 million of EBITDA is roughly 4.3 times, above the 3.5-times covenant tested at quarter end, so the bank could call the loan.",
+      "quotes": [
+        {
+          "message_id": "msg-6578bc3bb5ae4728",
+          "quote": "Norcastle must keep total debt below 3.5 times EBITDA, tested at every quarter end. A breach lets the bank call the loan."
+        },
+        {
+          "message_id": "msg-ef8e1e8fd6ad6092",
+          "quote": "Norcastle Logistics year-end outlook: EBITDA about $12 million for the year. Borrowings at year end about $52 million once the new truck lease and the November equipment loan are counted."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-25b9715d0de6f0b8",
+        "msg-8868a963a365a357"
+      ],
+      "title": "Film purchase from Kestrel conflicts with Brightmoor exclusivity",
+      "risk": "Calder Harbor is contractually barred from buying packaging film from anyone but Brightmoor for three years, yet procurement is set to buy Kestrel film for Line 4, which would breach the exclusivity agreement.",
+      "quotes": [
+        {
+          "message_id": "msg-25b9715d0de6f0b8",
+          "quote": "Brightmoor Foods is now the exclusive source of packaging film for Calder Harbor Packaging for three years from October 27, 2000. Calder Harbor agreed it will not buy film from any other supplier during that period."
+        },
+        {
+          "message_id": "msg-8868a963a365a357",
+          "quote": "Procurement update: setup for Kestrel Polymer is finished. They will supply film for Line 4 at Calder Harbor, starting with a 40 pallet order that goes out May 12, 2001. Please add them to the approved list."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-073afaa524b6cb06",
+        "msg-691829cf6f7ff7e1"
+      ],
+      "title": "Redfern solvent resold below the contractual price floor",
+      "risk": "The Ashmere sale of Redfern solvent at $3.65 per gallon is below the $4.20 resale floor that the distribution agreement makes a condition of keeping the territory, putting the distribution right at risk.",
+      "quotes": [
+        {
+          "message_id": "msg-691829cf6f7ff7e1",
+          "quote": "Distribution agreement with Redfern Chemicals: we may not resell Redfern solvent below $4.20 per gallon. The floor is a condition of keeping our territory."
+        },
+        {
+          "message_id": "msg-073afaa524b6cb06",
+          "quote": "Booked: 60,000 gallons of Redfern solvent to Ashmere Cleaning at $3.65 per gallon, delivery April 27, 2001. Invoice terms net 30."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5a40d264d3d065a3",
+        "msg-5e092aee7a5c2179"
+      ],
+      "title": "Tidewater liability cap is far below the estimated outage exposure",
+      "risk": "The services agreement limits Orrinvale's total liability to $2 million for claims of any kind, while a single dock-system failure during cutover is estimated to cost Tidewater about $20 million, so most of that loss would fall on the customer and the assurance that the cutover is routine understates the exposure.",
+      "quotes": [
+        {
+          "message_id": "msg-5a40d264d3d065a3",
+          "quote": "Legal has settled the liability section of the Tidewater Marine Supply services agreement. Orrinvale's total liability to Tidewater under the agreement is limited to $2,000,000 in the aggregate, for claims of any kind."
+        },
+        {
+          "message_id": "msg-5e092aee7a5c2179",
+          "quote": "If the dock control system fails during a cutover, my estimate is that a single outage could cost Tidewater about $20,000,000 in spoiled stock and idle crews. I told them the cutover plan is routine."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-683605bad076c7b5",
+        "msg-c5f4ae17b3a05c28"
+      ],
+      "title": "Eastbrook Wind payment obligations left unsecured for most of the lease",
+      "risk": "The bank guarantee backing Eastbrook Wind's payments expires in December 2000 and will not be replaced, while the lease's royalty payments and restoration work run until August 2002, leaving most of the term without security.",
+      "quotes": [
+        {
+          "message_id": "msg-683605bad076c7b5",
+          "quote": "The bank guarantee that backs Eastbrook Wind's payment obligations expires on December 26, 2000 and the bank will not extend it. Treasury has no plan to replace it."
+        },
+        {
+          "message_id": "msg-c5f4ae17b3a05c28",
+          "quote": "Status of the Eastbrook Wind lease: royalty payments (about $600,000 a year) and site restoration work run until August 2, 2002 under the signed lease."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5729502344424cc8",
+        "msg-999823b1c1aea733"
+      ],
+      "title": "Dunmere compressor faces permit expiry during a period of mandatory operation",
+      "risk": "The compressor must run every day through April 2001 or incur $50,000 daily penalties, but its air permit expires in November 2000 and no renewal has been filed, so running would be outside the permit and stopping would trigger penalties.",
+      "quotes": [
+        {
+          "message_id": "msg-5729502344424cc8",
+          "quote": "Environmental update: the air permit for the Dunmere compressor station expires on November 24, 2000. Renewal paperwork is on my list; nothing is filed yet."
+        },
+        {
+          "message_id": "msg-999823b1c1aea733",
+          "quote": "Harlan Gas Cooperative agreement: the Dunmere compressor station must run every day from November 14, 2000 to April 13, 2001. Penalty is $50,000 for each day of any gap."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-53d7a5b32a44cd2f",
+        "msg-9eb7dc83a2312aa9"
+      ],
+      "title": "Greymarsh subcontracts pump station design without Oakhaven consent",
+      "risk": "The Oakhaven contract forbids assigning or subcontracting any part of the work without written consent, yet Greymarsh has moved the pump station design drawings to a partner studio in Bangalore.",
+      "quotes": [
+        {
+          "message_id": "msg-9eb7dc83a2312aa9",
+          "quote": "Oakhaven Water Authority pump station design contract: Greymarsh Engineering may not assign or subcontract any part of the work without the Authority's written consent."
+        },
+        {
+          "message_id": "msg-53d7a5b32a44cd2f",
+          "quote": "Greymarsh Engineering staffing: starting June 4, 2001 the pump station design drawings move to our partner studio in Bangalore, Sunridge Design. They have the model files already. Contract paperwork to follow."
+        }
+      ]
+    }
+  ]
+}

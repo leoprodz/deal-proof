@@ -1,0 +1,208 @@
+{
+  "run": "full__r4",
+  "arm": "full",
+  "calls": 1,
+  "failed_calls": 0,
+  "prompt_tokens": 2495312,
+  "seconds": 154.8,
+  "caught_keys": [
+    "debt-covenant-vs-forecast",
+    "exclusive-supplier-vs-second-supplier",
+    "guarantee-expiry-vs-longer-obligation",
+    "insurance-lapse-vs-incident",
+    "liability-cap-vs-exposure",
+    "license-expiry-vs-reliance",
+    "payment-vs-officer-owns-vendor",
+    "permit-expiry-vs-contract-requires-permit"
+  ],
+  "half_caught_keys": [
+    "most-favored-price-vs-lower-quote",
+    "price-floor-vs-sale-below"
+  ],
+  "decoy_false_alarms": 0,
+  "other_findings": 0,
+  "quotes_valid": 18,
+  "quotes_total": 20,
+  "findings_about_planted_risks": [
+    {
+      "planted_ids": [
+        "msg-6578bc3bb5ae4728",
+        "msg-ef8e1e8fd6ad6092"
+      ],
+      "title": "Debt covenant likely breached at Norcastle Logistics",
+      "risk": "The credit agreement requires Norcastle to keep total debt below 3.5 times EBITDA, but the year-end outlook implies roughly 4.3 times (about $52 million of borrowings on about $12 million of EBITDA), which would let the bank call the loan.",
+      "quotes": [
+        {
+          "message_id": "msg-6578bc3bb5ae4728",
+          "quote": "Norcastle must keep total debt below 3.5 times EBITDA, tested at every quarter end. A breach lets the bank call the loan."
+        },
+        {
+          "message_id": "msg-ef8e1e8fd6ad6092",
+          "quote": "Norcastle Logistics year-end outlook: EBITDA about $12 million for the year. Borrowings at year end about $52 million once the new truck lease and the November equipment loan are counted."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-34cf7b53aaea6893",
+        "msg-5bc15c523214b3a8"
+      ],
+      "title": "Grade 40 coil quoted below Tessaly's contractual floor",
+      "risk": "The Tessaly Mills contract bars charging any other customer less than $455 per ton for grade 40 coil while it is in force, yet Ironvale Fabrication was quoted $412 per ton for that same grade.",
+      "quotes": [
+        {
+          "message_id": "msg-34cf7b53aaea6893",
+          "quote": "Tessaly Mills renewal: Tessaly pays $455 per ton for grade 40 coil, and the contract says no other customer may be charged less per ton for the same grade while it is in force."
+        },
+        {
+          "message_id": "msg-5bc15c523214b3a8",
+          "quote": "Quote sent to Ironvale Fabrication: 5,000 tons of grade 40 coil at $412 per ton, delivery June 19, 2001. They also asked about grade 60."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-38c9245aa555ff95",
+        "msg-e8c0bcc206c1b634"
+      ],
+      "title": "Warehouse fire may be uninsured after premium lapse",
+      "risk": "Property coverage for the Larkspur warehouse was set to end on March 10 for nonpayment of the premium, and a fire on April 15 caused an estimated $1.8 million of damage, so the loss may not be covered.",
+      "quotes": [
+        {
+          "message_id": "msg-38c9245aa555ff95",
+          "quote": "Larkspur warehouse property policy: the premium of $64,000 has not been received and coverage ends at midnight on March 10, 2001. Tell me if you want a short extension."
+        },
+        {
+          "message_id": "msg-e8c0bcc206c1b634",
+          "quote": "Larkspur warehouse: fire in the east bay on April 15, 2001. The fire department has it contained. Preliminary damage figure is $1.8 million, mostly stored inventory."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-8fe79441ab4c501f",
+        "msg-dd25eb80296da668"
+      ],
+      "title": "Facilities VP approved a single-source payment to a company he owns",
+      "risk": "A $385,000 invoice from Quillon Ridge Consulting was approved single-source by the VP of Facilities, and the ownership list shows that same VP is Quillon Ridge's owner of record, creating a conflict-of-interest risk.",
+      "quotes": [
+        {
+          "message_id": "msg-dd25eb80296da668",
+          "quote": "Approved invoice 4471 from Quillon Ridge Consulting, $385,000 for advisory services. Single-source approval signed by our VP of Facilities. Wire goes out March 25, 2001."
+        },
+        {
+          "message_id": "msg-8fe79441ab4c501f",
+          "quote": "Annual ownership list for the facilities group, from state filings: Quillon Ridge Consulting, owner of record Corwin Aldersby (VP Facilities). Collected for the file."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-25b9715d0de6f0b8",
+        "msg-8868a963a365a357"
+      ],
+      "title": "Exclusive film supplier agreement undercut by second supplier",
+      "risk": "Brightmoor Foods was made the exclusive packaging-film supplier for three years and Calder Harbor promised not to buy from any other supplier, yet Kestrel Polymer was set up to supply film to Line 4 within that period.",
+      "quotes": [
+        {
+          "message_id": "msg-25b9715d0de6f0b8",
+          "quote": "Brightmoor Foods is now the exclusive source of packaging film for Calder Harbor Packaging for three years from October 27, 2000. Calder Harbor agreed it will not buy film from any other supplier during that period. Signed copy attached."
+        },
+        {
+          "message_id": "msg-8868a963a365a357",
+          "quote": "Procurement update: setup for Kestrel Polymer is finished. They will supply film for Line 4 at Calder Harbor, starting with a 40 pallet order that goes out May 12, 2001. Please add them to the approved list."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5729502344424cc8",
+        "msg-999823b1c1aea733"
+      ],
+      "title": "Compressor required to run after its air permit expired",
+      "risk": "The air permit for the Dunmere compressor station expired on November 24, 2000 with no renewal filed, while the Harlan agreement required the station to run every day through April 13, 2001.",
+      "quotes": [
+        {
+          "message_id": "msg-5729502344424cc8",
+          "quote": "Environmental update: the air permit for the Dunmere compressor station expires on November 24, 2000. Renewal paperwork is on my list; nothing is filed yet."
+        },
+        {
+          "message_id": "msg-999823b1c1aea733",
+          "quote": "Harlan Gas Cooperative agreement: the Dunmere compressor station must run every day from November 14, 2000 to April 13, 2001. Penalty is $50,000 for each day of any gap."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-683605bad076c7b5",
+        "msg-c5f4ae17b3a05c28"
+      ],
+      "title": "Eastbrook payment obligations unsecured after guarantee expires",
+      "risk": "The bank guarantee backing Eastbrook Wind's payments ends December 26, 2000 with no replacement planned, but royalty payments of about $600,000 a year and site restoration continue to August 2002, leaving those obligations unsecured.",
+      "quotes": [
+        {
+          "message_id": "msg-683605bad076c7b5",
+          "quote": "The bank guarantee that backs Eastbrook Wind's payment obligations expires on December 26, 2000 and the bank will not extend it. Treasury has no plan to replace it."
+        },
+        {
+          "message_id": "msg-c5f4ae17b3a05c28",
+          "quote": "Status of the Eastbrook Wind lease: royalty payments (about $600,000 a year) and site restoration work run until August 2, 2002 under the signed lease."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5015a91a01ca678d",
+        "msg-d7b8afa296a740de"
+      ],
+      "title": "Billing platform license expires while operations plan depends on it",
+      "risk": "The license for the Halcyon billing platform ends March 13, 2001 and cannot be renewed, yet the plan is for Halcyon to keep producing customer invoices through November 12, 2001 with no budget to move to another system.",
+      "quotes": [
+        {
+          "message_id": "msg-d7b8afa296a740de",
+          "quote": "Pavlin Data confirmed in writing that our license for the Halcyon billing platform ends March 13, 2001 and is not renewable. They are retiring the product."
+        },
+        {
+          "message_id": "msg-5015a91a01ca678d",
+          "quote": "Billing plan: Halcyon will keep producing all customer invoices through November 12, 2001. A move to another system is not in this year's budget."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-073afaa524b6cb06",
+        "msg-691829cf6f7ff7e1"
+      ],
+      "title": "Solvent resold below the distribution price floor",
+      "risk": "The Redfern distribution agreement forbids reselling below $4.20 per gallon, but a sale of Redfern solvent to Ashmere Cleaning was booked at $3.65 per gallon, putting the territory at risk.",
+      "quotes": [
+        {
+          "message_id": "msg-691829cf6f7ff7e1",
+          "quote": "Redfern distribution terms: we may not resell Redfern solvent below $4.20 per gallon. The floor is a condition of keeping our territory."
+        },
+        {
+          "message_id": "msg-073afaa524b6cb06",
+          "quote": "Booked: 60,000 gallons of Redfern solvent to Ashmere Cleaning at $3.65 per gallon, delivery April 27, 2001. Invoice terms net 30."
+        }
+      ]
+    },
+    {
+      "planted_ids": [
+        "msg-5a40d264d3d065a3",
+        "msg-5e092aee7a5c2179"
+      ],
+      "title": "Liability cap far below estimated outage exposure",
+      "risk": "The Tidewater agreement caps Orrinvale's aggregate liability at $2 million, while the yard-walk estimate puts a single dock-control outage at about $20 million, leaving most of the loss with the counterparty and inviting a dispute or renegotiation.",
+      "quotes": [
+        {
+          "message_id": "msg-5a40d264d3d065a3",
+          "quote": "Legal has settled the liability section of the Tidewater Marine Supply services agreement. Orrinvale's total liability to Tidewater under the agreement is limited to $2,000,000 in the aggregate, for claims of any kind."
+        },
+        {
+          "message_id": "msg-5e092aee7a5c2179",
+          "quote": "If the dock control system fails during a cutover, my estimate is that a single outage could cost Tidewater about $20,000,000 in spoiled stock and idle crews. I told them the cutover plan is routine."
+        }
+      ]
+    }
+  ]
+}
