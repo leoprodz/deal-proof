@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g030r0",
+ "usage": {
+  "prompt_tokens": 33107,
+  "completion_tokens": 220,
+  "total_tokens": 33327,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 170
+  }
+ },
+ "seconds": 5.42,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [],\n \"need_more\": [\"amendment to Intellectual Property Agreement\", \"side letter or waiver Armstrong Flooring AFI Licensing AHF Holding\", \"Stock Purchase Agreement Armstrong Flooring AHF Holding 2018\"]}"
+}

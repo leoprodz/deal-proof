@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g023r1",
+ "usage": {
+  "prompt_tokens": 76080,
+  "completion_tokens": 5918,
+  "total_tokens": 81998,
+  "prompt_tokens_details": {
+   "cached_tokens": 76032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5786
+  }
+ },
+ "seconds": 90.27,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Global Maintenance Agreement DS/C-3957/14 Issue 7 dated March 9, 2015 between Azul Linhas A\u00e9reas Brasileiras S/A and Avions de Transport R\u00e9gional, G.I.E. (the agreement amended by Amendment n\u00b0 01)\", \"General Services Agreement between Bank of America, N.A. and Cardlytics, Inc. of even date with the Software License, Customization and Maintenance Agreement (CW251207)\", \"Strategic Alliance Agreement between Accuray Incorporated and Siemens Aktiengesellschaft dated June 8, 2010\"]}"
+}

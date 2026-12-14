@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g021r0",
+ "usage": {
+  "prompt_tokens": 67990,
+  "completion_tokens": 1516,
+  "total_tokens": 69506,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1430
+  }
+ },
+ "seconds": 29.82,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Global Maintenance Agreement DS/C-3957/14 Issue 7 between Azul Linhas A\u00e9reas and Avions de Transport R\u00e9gional\", \"Mutual Confidentiality Agreement effective July 17, 2009 between Cargill and Bioamber\", \"Term Sheet executed December 3-4, 2009 between Cargill and Bioamber\"]}"
+}

@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g007r0",
+ "usage": {
+  "prompt_tokens": 1636,
+  "completion_tokens": 3433,
+  "total_tokens": 5069,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2771
+  }
+ },
+ "seconds": 33.8,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\":[{\"title\":\"Exclusivity Covenant term extended to six years\",\"conclusion\":\"As of Amendment No. 1, the Exclusivity Covenant in Section 4.3 runs for six years from the Effective Date rather than the original four-year Term; no later document in this group restores the four-year Term.\",\"entities\":[\"Vantage Pass Systems Inc.\",\"Eastgrove Energy Corp.\",\"Supply Agreement dated February 21, 2005\",\"Amendment No. 1 to Supply Agreement dated October 21, 2005\"],\"evidence\":[{\"message_id\":\"doc-c62640e5bea6a4d2\",\"quote\":\"Section 4.3. Exclusivity. During the Term, Vantage Pass Systems shall purchase all of its requirements for the Products solely from Eastgrove Energy, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is four years.\",\"why\":\"This is the original four-year Exclusivity Covenant Term.\"},{\"message_id\":\"doc-9f2389bc2f102b2e\",\"quote\":\"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is six years from the Effective Date.\",\"why\":\"This later amendment changes the Exclusivity Covenant Term from four years to six years.\"}]},{\"title\":\"Second-Source Permission excepts exclusivity and remains in effect\",\"conclusion\":\"The Exclusivity Covenant remains qualified by the Second-Source Permission allowing Vantage Pass Systems to purchase Products from one additional supplier; the notice confirms it remains in effect and extends it, and no document revokes it.\",\"entities\":[\"Vantage Pass Systems Inc.\",\"Eastgrove Energy Corp.\",\"Supply Agreement dated February 21, 2005\",\"Side Letter dated June 21, 2006\",\"Notice dated June 21, 2007\"],\"evidence\":[{\"message_id\":\"doc-c62640e5bea6a4d2\",\"quote\":\"Section 4.3. Exclusivity. During the Term, Vantage Pass Systems shall purchase all of its requirements for the Products solely from Eastgrove Energy, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is four years.\",\"why\":\"This establishes the original exclusivity obligation that later documents except.\"},{\"message_id\":\"doc-dbea90e2415c3b27\",\"quote\":\"Notwithstanding Section 4.3 of the Agreement as amended, Vantage Pass Systems may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"This side letter creates an exception to the Exclusivity Covenant.\"},{\"message_id\":\"doc-954af9e296364adb\",\"quote\":\"Eastgrove Energy confirms that the Second-Source Permission granted by the side letter dated June 21, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Eastgrove Energy does not revoke the Second-Source Permission.\",\"why\":\"This later notice confirms the exception is still in effect and is not revoked.\"}]}],\"need_more\":[]}"
+}

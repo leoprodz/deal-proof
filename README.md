@@ -23,7 +23,7 @@ Whoever signs the diligence report on a data room that nobody could read in full
 | | False alarms (12 safe chains) | Live exposures caught (of 12) |
 |---|---|---|
 | **Whole room, one request** (6 completed runs) | **0 in every run** | up to 12 of 12 (12 of 12 in 4 of 6 runs) |
-| Same model reading every document in 96K pieces (4 completed runs) | 5 to 11 in every run | 10 to 12 |
+| Same model reading every document in 96K pieces (5 completed runs) | 5 to 11 in every run | 10 to 12 |
 
 ## How it uses Savant
 
@@ -70,6 +70,7 @@ Synthetic chains, one run per row, each scored by code. L1 and L2 are two shuffl
 | 96K pieces, every document | L1 r1 | 10 of 12 | 6 of 12 | 0.667 |
 | 96K pieces, every document | L2 r0 | 12 of 12 | 11 of 12 | 0.542 |
 | 96K pieces, with a verify step | L2 r0 | 11 of 12 | 5 of 12 | 0.750 |
+| 96K pieces, with a verify step | L2 r1 | 12 of 12 | 5 of 12 | 0.792 |
 
 Full results and run logs: `results/`
 

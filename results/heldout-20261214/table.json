@@ -697,13 +697,65 @@
    "arm": "rival2b",
    "layout": "layout1",
    "rep": "r1",
-   "status": "not run"
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "no final answer"
   },
   {
    "arm": "rival2b",
    "layout": "layout2",
    "rep": "r1",
-   "status": "not run"
+   "status": "completed",
+   "seconds": 2826.9,
+   "calls": 106,
+   "operational_calls_lost": 3,
+   "all_documents_read": true,
+   "prompt_tokens": 5554344,
+   "completion_tokens": 519433,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 5,
+     "sensitivity": 1.0,
+     "specificity": 0.5833,
+     "balanced_accuracy": 0.7917,
+     "chains_resolved": 19,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 3,
+     "sensitivity": 1.0,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.75,
+     "chains_resolved": 9,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 2,
+     "sensitivity": 1.0,
+     "specificity": 0.6667,
+     "balanced_accuracy": 0.8333,
+     "chains_resolved": 10,
+     "chains": 12
+    },
+    "quotes_valid": 79,
+    "quotes_total": 79,
+    "findings": 21,
+    "other_findings": 4
+   }
   }
  ],
  "cells": {
@@ -2312,6 +2364,152 @@
     "detected": false,
     "resolved": true
    }
+  },
+  "rival2b|layout2|r1": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
   }
  },
  "chains": [
@@ -2647,6 +2845,18 @@
    "check": "whole layout2 r3 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
    "whole": 1.0,
    "rival": 0.75,
+   "result": "pass"
+  },
+  {
+   "check": "whole layout2 r0 vs rival2b layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.7917,
+   "result": "pass"
+  },
+  {
+   "check": "whole layout2 r3 vs rival2b layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.7917,
    "result": "pass"
   },
   {

@@ -1,0 +1,36 @@
+{
+ "arm": "rival2",
+ "documents": 262,
+ "windows": 32,
+ "documents_in_records": 262,
+ "map_second_pass_windows": 1,
+ "groups": 33,
+ "findings_before_dedup": 37,
+ "findings_verified": 28,
+ "verification_actions": {
+  "confirmed": 24,
+  "corrected": 3,
+  "dropped": 1
+ },
+ "calls": 106,
+ "calls_failed": 3,
+ "calls_skipped_budget": 0,
+ "calls_empty": 0,
+ "input_tokens": 5554344,
+ "output_tokens": 519433,
+ "seconds": 2826.9,
+ "map_seconds": 1148.0,
+ "until_adjudicated_seconds": 2481.2,
+ "all_documents_read": true,
+ "reduce": {
+  "into_reducer": 27,
+  "reducer_dropped": [],
+  "reducer": "ran"
+ },
+ "calls_by_stage": {
+  "map": 33,
+  "adjudicate": 44,
+  "verify": 28,
+  "reduce": 1
+ }
+}

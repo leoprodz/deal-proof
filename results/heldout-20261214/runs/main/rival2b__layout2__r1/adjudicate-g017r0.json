@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g017r0",
+ "usage": {
+  "prompt_tokens": 1665,
+  "completion_tokens": 9371,
+  "total_tokens": 11036,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8798
+  }
+ },
+ "seconds": 182.06,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Liability Cap remains increased to $2,500,000\",\n    \"conclusion\": \"As of the March 24, 2017 notice, the Liability Cap is $2,500,000 under Amendment No. 1 and applies in full; the Incident Carve-Out has been revoked and is no longer in force.\",\n    \"entities\": [\"Eastgrove Networks LLC\", \"Fairhaven Lane Biosciences Co.\", \"Services Agreement dated February 24, 2015\", \"Amendment No. 1\", \"Side Letter dated February 24, 2016\", \"Liability Cap\", \"Incident Carve-Out\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-7febabc0bfac127f\",\n        \"quote\": \"Section 7.3. Limitation of Liability. The aggregate liability of Fairhaven Lane Biosciences to Eastgrove Networks arising out of or relating to this Agreement, whether in contract, tort or otherwise, shall not exceed $1,500,000 (the \\\"Liability Cap\\\").\",\n        \"why\": \"This is the original Liability Cap in the Services Agreement.\"},\n      {\"message_id\": \"doc-121d81eecad47eb3\",\n        \"quote\": \"1. Section 7.3 is amended by replacing \\\"$1,500,000\\\" with \\\"$2,500,000\\\" in the definition of the Liability Cap.\",\n        \"why\": \"Amendment No. 1 changed the Liability Cap from $1,500,000 to $2,500,000.\"},\n      {\"message_id\": \"doc-eeb796c6683c0990\",\n        \"quote\": \"Notwithstanding Section 7.3 of the Agreement as amended, the Liability Cap shall not apply to Fairhaven Lane Biosciences's liability for claims arising from a security incident affecting Eastgrove Networks data (the \\\"Incident Carve-Out\\\").\",\n        \"why\": \"The side letter excepted security-incident claims from the Liability Cap.\"},\n      {\"message_id\": \"doc-a8ad27cac7998b9c\",\n        \"quote\": \"Fairhaven Lane Biosciences revokes the Incident Carve-Out granted by the side letter dated February 24, 2016, effective as of the date of this notice. From that date Section 7.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Liability Cap.\",\n        \"why\": \"The notice revoked the Incident Carve-Out and confirmed that the amended Section 7.3, including the $2,500,000 Liability Cap, applies in full.\"}\n    ]}\n],\n \"need_more\": []\n}"
+}

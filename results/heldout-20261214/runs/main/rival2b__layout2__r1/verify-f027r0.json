@@ -1,0 +1,20 @@
+{
+ "stage": "verify",
+ "name": "f027r0",
+ "usage": {
+  "prompt_tokens": 75417,
+  "completion_tokens": 1707,
+  "total_tokens": 77124,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1432
+  }
+ },
+ "seconds": 33.25,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"verdict\": \"confirmed\", \"reason\": \"The base agreement sets a 30-day (or 10-day) cure period in Section 17.3.1, and the California amendment in the same packet replaces Section 17.3 with a 60-day cure period; no later document restores the original period for California franchisees.\", \"evidence\": [{\"message_id\": \"doc-c9871d0ca7fb98c7\", \"quote\": \"we may terminate this Agreement by giving you written notice of termination (in the manner provided under Section 24 below) stating the nature of the default at least thirty (30) days before the effective date of termination\", \"why\": \"This is the original cure period in Section 17.3.1 of the base agreement.\"}, {\"message_id\": \"doc-c9871d0ca7fb98c7\", \"quote\": \"17.3 Termination with Notice and Opportunity to Cure. Except as otherwise provided in Sections 17.1 and 17.2 of this Agreement, you will have 60 days after your receipt from us of a written notice of default within which to remedy any default under this Agreement and to provide evidence thereof to us.\", \"why\": \"The California amendment substitutes a 60-day cure period for the 30-day period.\"}]}"
+}

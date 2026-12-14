@@ -26,8 +26,8 @@
 | Rival v2 (verifies and may drop) | layout2 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
 | Rival v2b (v2 plus retry of cut replies) | layout1 | r0 | no final answer | - | - | - | - | - | - | - | - | - | - |
 | Rival v2b (v2 plus retry of cut replies) | layout2 | r0 | no final answer | - | - | - | - | - | - | - | - | - | - |
-| Rival v2b (v2 plus retry of cut replies) | layout1 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
-| Rival v2b (v2 plus retry of cut replies) | layout2 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout1 | r1 | no final answer | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout2 | r1 | completed | 12 | 5 | 0.792 | 0.750 | 0.833 | 19 | 79/79 | 5554344 | 519433 | 2826.9 |
 
 Pre-fixed thresholds:
 
@@ -37,5 +37,7 @@ Pre-fixed thresholds:
 - whole vs rival, layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: not run
 - whole layout2 r0 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
 - whole layout2 r3 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
+- whole layout2 r0 vs rival2b layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
+- whole layout2 r3 vs rival2b layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
 - oracle resolves >= 23 of 24 chains: pass
 - counterfactual: whole resolves both states for >= 20 chains and leads rival by >= 15 points: not run

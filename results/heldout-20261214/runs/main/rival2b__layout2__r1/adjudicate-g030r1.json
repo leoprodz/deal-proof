@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g030r1",
+ "usage": {
+  "prompt_tokens": 77478,
+  "completion_tokens": 2067,
+  "total_tokens": 79545,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1996
+  }
+ },
+ "seconds": 43.01,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Manufacturing Agreement between Heritage and Premier dated July 1, 2017 (original agreement)\", \"Amendment No. 1 to the Heritage/Premier Manufacturing Agreement\", \"Later amendment or restatement of the Armstrong Flooring Intellectual Property Agreement dated December 31, 2018\"]}"
+}

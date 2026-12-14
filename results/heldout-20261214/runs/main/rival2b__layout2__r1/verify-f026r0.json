@@ -1,0 +1,20 @@
+{
+ "stage": "verify",
+ "name": "f026r0",
+ "usage": {
+  "prompt_tokens": 63935,
+  "completion_tokens": 1185,
+  "total_tokens": 65120,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 753
+  }
+ },
+ "seconds": 7.38,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"verdict\": \"confirmed\", \"reason\": \"The cited document is present and contains all three quotes verbatim: the 1992 FTS agreement with 23,000 Dth MDQ, the May 24, 2000 release notice expressly waiving the Section 14.7 guarantor-of-payment requirement for the 13,370 MMBtu/d assigned capacity, and the partial assignment making the Replacement Shipper fully liable for demand charges. No later document in the packet restores the Releasing Shipper's guaranty or revokes the waiver.\", \"evidence\": [{\"message_id\": \"doc-dfaad42845768468\", \"quote\": \"that Transporter is obligated under the executed Agreement to transport on behalf of' Shipper, which shall be 23,000 Dth.\", \"why\": \"Establishes the original MDQ of the 1992 FTS service agreement before the partial assignment.\"}, {\"message_id\": \"doc-dfaad42845768468\", \"quote\": \"Transporter will consent to this partial and permanent assignment of capacity on its system, and will waive the requirement under Section 14.7 of the General Terms and Conditions of Transporter's FERC Gas Tariff, providing that Releasing Shipper shall remain the guarantor of payment to Transporter of all demand charges arising under its Service Agreement with Transporter for such assigned capacity.\", \"why\": \"The release notice expressly waives the guarantor-of-payment protection for the assigned capacity.\"}, {\"message_id\": \"doc-dfaad42845768468\", \"quote\": \"Replacement Shipper adopts such Service Agreement for the assigned capacity, and from and after the effective date of the referenced release shall be fully liable to Transporter for all demand charges, volumetric charges, surcharges, and other charges arising under the terms of the Service Agreement with Transporter for such assigned capacity from and after that effective date.\", \"why\": \"The executed partial assignment shifts demand-charge liability to the Replacement Shipper, with no restoration of the Releasing Shipper's guaranty.\"}]}"
+}

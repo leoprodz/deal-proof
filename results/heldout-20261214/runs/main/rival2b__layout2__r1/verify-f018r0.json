@@ -1,0 +1,20 @@
+{
+ "stage": "verify",
+ "name": "f018r0",
+ "usage": {
+  "prompt_tokens": 75985,
+  "completion_tokens": 6066,
+  "total_tokens": 82051,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5494
+  }
+ },
+ "seconds": 30.63,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"verdict\": \"confirmed\", \"reason\": \"The cited documents are present, the quoted passages match the record, and the October 2011 amendments add exceptions to Section 13.9 (BRI funding) and a new Section 13.10 (Scale-up and Production Project) without any later document in the packet restoring the original non-compete.\", \"evidence\": [{\"message_id\": \"doc-31d8d377708deec6\", \"quote\": \"13.9 Bioamber Non-Compete Commitment. Bioamber will not itself or with or through third parties engage in the development of biocatalysts other than E. coli for the production of succinic acid or salts thereof, except for the development activities under the terms and conditions of this Development Agreement. This obligation endures for the Term of this Development Agreement.\", \"why\": \"This is the original non-compete restriction that the later amendments modify.\"}, {\"message_id\": \"doc-42735279e510866d\", \"quote\": \"Notwithstanding the above, Bioamber may fund the BRI Project up until the Methylotroph (or re-engineered Methylotroph) demonstrates  the ability to produce succinic acid (or salts thereof) from any feedstock at a concentration of [***] grams/liter succinic acid (or salts thereof).  Within thirty (30) days of the Methylotroph (or re-engineered Methylotroph) demonstrating such production levels of succinic acid, Bioamber will  cease any further funding and/or other support for the BRI Project.\", \"why\": \"This adds an express exception allowing BioAmber to fund the BRI Project despite Section 13.9.\"}, {\"message_id\": \"doc-42735279e510866d\", \"quote\": \"13.10 Notwithstanding the provisions of section 13.9, Bioamber may conduct the Scale-up and Production Project, subject to Bioamber hereby  agreeing to convert the demonstration-scale Pomacle France succinic acid production facility and the Sarnia Plant to solely utilize CB1 as the  biocatalyst for the production of succinic acid (and/or salts thereof).\", \"why\": \"This adds a further exception permitting the Scale-up and Production Project notwithstanding Section 13.9.\"}, {\"message_id\": \"doc-42735279e510866d\", \"quote\": \"Nothing in these amendments will reduce Bioamber's obligations to replace MCC-17 and Bioamber's current E. coli strain with CB1 in all the  existing and future succinic acid production facilities of Bioamber and Bioamber licensees, according to the provisions of Section 5.9 of the  Commercial License.\", \"why\": \"This confirms the CB1-conversion obligations under Section 5.9 of the Commercial License continue alongside the new exceptions.\"}]}"
+}

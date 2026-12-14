@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g027r1",
+ "usage": {
+  "prompt_tokens": 72935,
+  "completion_tokens": 471,
+  "total_tokens": 73406,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 425
+  }
+ },
+ "seconds": 9.35,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [], \"need_more\": [\"e.l.f. Beauty Cooperation Agreement amendment or waiver\", \"Berkshire Bank Auriemma endorsement agreement amendment\", \"Blue Hills Bancorp agency agreement amendment\"]}"
+}

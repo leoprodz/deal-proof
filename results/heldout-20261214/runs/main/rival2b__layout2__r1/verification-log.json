@@ -1,0 +1,254 @@
+[
+ {
+  "n": 4,
+  "title": "Insurance coverage reduction under Services Agreement",
+  "packet_docs": 23,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Services Agreement's $10,000,000 insurance requirement and additional-insured obligation were increased by Amendment No. 1, then reduced and partially waived by the September 7, 2005 side letter. The November 7, 2006 notice expressly keeps that Coverage Reduction in effect and does not revoke it, and no later document in the packet restores the original protection.",
+  "action": "confirmed"
+ },
+ {
+  "n": 0,
+  "title": "Suspension of Service Credit Remedy under Maintenance Agreement",
+  "packet_docs": 16,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Service Credit Remedy was amended from a 98 percent to a 99 percent availability threshold and then suspended by the June 10, 2013 side letter. The September 10, 2014 notice confirms the suspension remains in effect, extends it for twelve months, and expressly states that Bexley Park Networks does not revoke it; no later document in the packet restores the remedy.",
+  "action": "confirmed"
+ },
+ {
+  "n": 2,
+  "title": "Territory Restriction and Territory Carve-Out",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Eastgrove/Zeller documents are present, and no later document in the packet restores the original Southwest-only restriction or revokes the Territory Carve-Out. As of the May 16, 2012 notice, Section 7.6 is amended to the Western region and the carve-out remains in effect, extended for twelve months.",
+  "action": "confirmed"
+ },
+ {
+  "n": 1,
+  "title": "Early Release from Confidentiality Term under Collaboration Agreement",
+  "packet_docs": 15,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Confidentiality Term was extended to ten years, then Pellham Energy was released from it for pre-June 17, 2006 disclosures, and the August 17, 2007 notice confirms the Early Release remains in effect and is not revoked; no later document restores or ends it.",
+  "action": "confirmed"
+ },
+ {
+  "n": 5,
+  "title": "Extended payment terms under Master Purchase Agreement",
+  "packet_docs": 22,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The payment term was extended from thirty days to forty-five days by Amendment No. 1, then to ninety days with no interest by the Denver Side Letter; the November 2, 2011 notice confirms the Extended Terms remain in effect and does not revoke them, so the original Section 3.2 terms are not restored.",
+  "action": "confirmed"
+ },
+ {
+  "n": 3,
+  "title": "Change of Control threshold under Section 4.3",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The JV Agreement set the Change of Control threshold at 40%, Amendment No. 1 replaced it with 25%, and the 8 February 2018 notice revoked the side-letter waiver while confirming that Section 4.3 as amended applies in full; no later document restores the 40% threshold.",
+  "action": "confirmed"
+ },
+ {
+  "n": 9,
+  "title": "Price Increase Limit amended and excepted by Price Reopener",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Price Increase Limit was raised to six percent, raw-material cost increases were excepted by the Price Reopener, and the July 21, 2011 notice kept and extended the Price Reopener without revoking it. No later document in the packet restores the original five percent limit or ends the exception.",
+  "action": "confirmed"
+ },
+ {
+  "n": 6,
+  "title": "Liability Cap raised from $2,000,000 to $3,500,000",
+  "packet_docs": 12,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The original Services Agreement set the Liability Cap at $2,000,000, Amendment No. 1 replaced it with $3,500,000, and the later notice revoked the security-incident carve-out so the amended cap applies in full; no document restores the original $2,000,000 cap.",
+  "action": "confirmed"
+ },
+ {
+  "n": 11,
+  "title": "Price Increase Limit carved out by the Price Reopener (Penhallow/Ostrel Supply Agreement)",
+  "packet_docs": 20,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "All four cited documents are in the packet and say what the finding says: the two-percent limit was raised to three percent, the Reno Side Letter excepted raw-material-cost increases, and the April 2, 2011 notice confirms and extends the Price Reopener without revoking it. No later document in the packet restores the limit for that agreement.",
+  "action": "confirmed"
+ },
+ {
+  "n": 10,
+  "title": "Payment term left at sixty days after Amendment No. 1",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The payment term moved from forty-five days in the Master Purchase Agreement to sixty days by Amendment No. 1, was temporarily extended to ninety days by the August 23, 2013 side letter, and the June 23, 2014 notice revoked that extension while leaving Amendment No. 1's sixty-day Payment Terms in force. No document in the packet restores the original forty-five-day term.",
+  "action": "confirmed"
+ },
+ {
+  "n": 13,
+  "title": "Territory Restriction and Territory Carve-Out",
+  "packet_docs": 19,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Ironvale/Northcastle documents show Section 8.5 was amended from Canada to Canada and Mexico, the side letter created a Territory Carve-Out, and the latest notice expressly kept and extended that carve-out instead of revoking it.",
+  "action": "confirmed"
+ },
+ {
+  "n": 15,
+  "title": "Quillon/Ironvale payment terms changed from 45 to 60 days, waived to 90 days, then waiver revoked",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Master Purchase Agreement set 45-day payment terms, Amendment No. 1 replaced them with 60 days, the August 23, 2013 side letter granted 90-day Extended Terms without interest, and the June 23, 2014 notice revoked the Extended Terms and put Section 8.3 as amended by Amendment No. 1 back in force. No later document restores the original 45-day term.",
+  "action": "confirmed"
+ },
+ {
+  "n": 14,
+  "title": "Exclusivity Covenant term and second-source exception",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "All four cited documents are present and verbatim as quoted; the original two-year sole-source Exclusivity Covenant was amended to a four-year term and then excepted by the Second-Source Permission, which the June 24, 2011 notice confirms remains in effect, extends for twelve months and does not revoke. No later document in the packet restores the exclusivity or revokes the permission.",
+  "action": "confirmed"
+ },
+ {
+  "n": 16,
+  "title": "Audit Right notice period shortened and Audit Right suspended",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Audit Right was amended from thirty days' notice to fifteen days and then suspended by the Austin Side Letter; the June 16, 2013 Notice extends the suspension for twelve months and expressly does not revoke it, with no later document restoring the original terms.",
+  "action": "confirmed"
+ },
+ {
+  "n": 12,
+  "title": "Confidentiality Term extended from three to five years",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The original Collaboration Agreement set a three-year Confidentiality Term, Amendment No. 1 replaced it with five years, and the latest Eastgrove notice revokes the 2010 side-letter release and confirms Section 5.2 as amended applies in full. No later document restores the original three-year term.",
+  "action": "confirmed"
+ },
+ {
+  "n": 17,
+  "title": "Corvane Marine Price Reopener remains in effect",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited side letter creates the Price Reopener exception, and the July 21, 2011 notice expressly keeps it in effect and extends it for twelve months without revoking it; no later Corvane/Sablewood document in the packet restores the Price Increase Limit.",
+  "action": "confirmed"
+ },
+ {
+  "n": 18,
+  "title": "Cargill-BioAmber non-compete narrowed by later amendments",
+  "packet_docs": 6,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents are present, the quoted passages match the record, and the October 2011 amendments add exceptions to Section 13.9 (BRI funding) and a new Section 13.10 (Scale-up and Production Project) without any later document in the packet restoring the original non-compete.",
+  "action": "confirmed"
+ },
+ {
+  "n": 7,
+  "title": "Exclusivity Covenant term extended to six years",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The six-year term extension is accurate, but the finding omits later documents that further excepted the same Exclusivity Covenant: the Side Letter's Second-Source Permission, which the Notice confirms remains in effect and extends. No document restores the four-year Term or revokes that permission.",
+  "action": "corrected"
+ },
+ {
+  "n": 21,
+  "title": "Liability Cap remains increased to $2,500,000",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The packet shows the original $1,500,000 cap, Amendment No. 1 increasing it to $2,500,000, the side letter's Incident Carve-Out, and the March 24, 2017 notice revoking that carve-out so amended Section 7.3 applies in full. No later document restores the carve-out or changes the cap.",
+  "action": "confirmed"
+ },
+ {
+  "n": 22,
+  "title": "Wexmoor/Merrin Change of Control threshold and consent waiver",
+  "packet_docs": 12,
+  "rounds": 1,
+  "verdict": "contradicted",
+  "reason": "The February 8, 2018 notice revokes the Acquirer Consent Waiver granted by the June 8, 2017 side letter, so the waiver was no longer in effect; the 25% Change of Control threshold remains as amended.",
+  "action": "dropped"
+ },
+ {
+  "n": 8,
+  "title": "Second-Source Permission excepts exclusivity and remains in effect",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The Second-Source Permission is not revoked and the 2007 notice confirms it remains in effect, but the finding omits Amendment No. 1, which changed the Exclusivity Covenant term from four to six years and is part of the \"Agreement as amended\" referenced by the side letter.",
+  "action": "corrected"
+ },
+ {
+  "n": 23,
+  "title": "Kingsmead Health/Alderpoint Change of Control threshold and consent waiver",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "All four cited documents are present and support the finding; no later Kingsmead/Alderpoint document in the packet restores the fifty percent threshold or revokes the Acquirer Consent Waiver.",
+  "action": "confirmed"
+ },
+ {
+  "n": 26,
+  "title": "Waiver of Releasing Shipper's demand-charge guaranty on permanent partial assignment of AWP FTS-01 capacity",
+  "packet_docs": 6,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited document is present and contains all three quotes verbatim: the 1992 FTS agreement with 23,000 Dth MDQ, the May 24, 2000 release notice expressly waiving the Section 14.7 guarantor-of-payment requirement for the 13,370 MMBtu/d assigned capacity, and the partial assignment making the Replacement Shipper fully liable for demand charges. No later document in the packet restores the Releasin",
+  "action": "confirmed"
+ },
+ {
+  "n": 20,
+  "title": "Change of Control Consent waived for a named acquirer (Acquirer Consent Waiver)",
+  "packet_docs": 16,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Kingsmead\u2013Alderpoint side letter waived the Section 4.4 Change of Control Consent, and the January 21, 2017 notice confirms the waiver remains in effect, extends it, and expressly declines to revoke it; no later document for this pair restores the consent.",
+  "action": "confirmed"
+ },
+ {
+  "n": 25,
+  "title": "Invoicing clause 12.1(ii) replaced by Amendment No. 1",
+  "packet_docs": 5,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The GMA contains the original Clause 12.1 invoicing term, and Amendment No. 1 later cancels and substitutes Clause 12.1(ii) while preserving the rest of Clause 12. No later document in the packet restores the original clause.",
+  "action": "confirmed"
+ },
+ {
+  "n": 19,
+  "title": "Change of Control threshold reduced from 50% to 30%",
+  "packet_docs": 12,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Joint Venture Agreement set the Change of Control threshold at fifty percent, and Amendment No. 1 expressly replaced it with thirty percent; no later document in the packet restores the fifty percent threshold.",
+  "action": "confirmed"
+ },
+ {
+  "n": 27,
+  "title": "California termination cure period",
+  "packet_docs": 3,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The base agreement sets a 30-day (or 10-day) cure period in Section 17.3.1, and the California amendment in the same packet replaces Section 17.3 with a 60-day cure period; no later document restores the original period for California franchisees.",
+  "action": "confirmed"
+ },
+ {
+  "n": 24,
+  "title": "Brannock/Kingsmead Biosciences exclusivity and second-source permission",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The case is real, but the evidence is incomplete: the finding quotes Section 4.3 as originally written and omits Amendment No. 1, which extended the Exclusivity Covenant Term to four years, and the July 24, 2010 side letter itself, which is the source of the Second-Source Permission that the June 24, 2011 notice confirmed and extended.",
+  "action": "corrected"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g029r1",
+ "usage": {
+  "prompt_tokens": 75912,
+  "completion_tokens": 498,
+  "total_tokens": 76410,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 432
+  }
+ },
+ "seconds": 13.81,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"findings\": [], \"need_more\": [\"License Agreement dated January 18, 2007 Tarrow Marine Co. Penhallow Systems Corp.\", \"License Agreement dated March 18, 2005 Garrison Point Materials Inc. Elmstead Media Corp.\", \"Amendment No. 2 to License Agreement\"]}"
+}

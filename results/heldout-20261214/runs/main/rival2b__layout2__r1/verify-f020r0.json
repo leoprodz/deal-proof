@@ -1,0 +1,20 @@
+{
+ "stage": "verify",
+ "name": "f020r0",
+ "usage": {
+  "prompt_tokens": 70401,
+  "completion_tokens": 3670,
+  "total_tokens": 74071,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3290
+  }
+ },
+ "seconds": 55.03,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\"verdict\":\"confirmed\",\"reason\":\"The Kingsmead\u2013Alderpoint side letter waived the Section 4.4 Change of Control Consent, and the January 21, 2017 notice confirms the waiver remains in effect, extends it, and expressly declines to revoke it; no later document for this pair restores the consent.\",\"evidence\":[{\"message_id\":\"doc-5c6230a3005a20b0\",\"quote\":\"Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \\\"Change of Control Consent\\\").\",\"why\":\"Establishes the original Change of Control Consent in Section 4.4.\"},{\"message_id\":\"doc-611850dcc099afc4\",\"quote\":\"Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \\\"Acquirer Consent Waiver\\\").\",\"why\":\"Creates the Acquirer Consent Waiver.\"},{\"message_id\":\"doc-611850dcc099afc4\",\"quote\":\"This letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party.\",\"why\":\"Makes the waiver effective until written revocation.\"},{\"message_id\":\"doc-90b4718f4bc32edc\",\"quote\":\"Kingsmead Health confirms that the Acquirer Consent Waiver granted by the side letter dated November 21, 2015 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Health does not revoke the Acquirer Consent Waiver.\",\"why\":\"Latest document confirms and extends the waiver and expressly does not revoke it.\"}]}"
+}

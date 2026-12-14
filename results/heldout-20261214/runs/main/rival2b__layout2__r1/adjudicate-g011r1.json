@@ -1,0 +1,20 @@
+{
+ "stage": "adjudicate",
+ "name": "g011r1",
+ "usage": {
+  "prompt_tokens": 75202,
+  "completion_tokens": 5227,
+  "total_tokens": 80429,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4633
+  }
+ },
+ "seconds": 106.3,
+ "attempt": 0,
+ "empty": false,
+ "truncated": false,
+ "text": "{\n  \"findings\": [\n    {\n      \"title\": \"Quillon/Ironvale payment terms changed from 45 to 60 days, waived to 90 days, then waiver revoked\",\n      \"conclusion\": \"As of the June 23, 2014 notice, the side letter's 90-day/no-interest Extended Terms are revoked and Section 8.3 as amended by Amendment No. 1 governs: payment within sixty days, with 1% monthly interest on late amounts. The original forty-five-day Payment Terms are not restored.\",\n      \"entities\": [\n        \"Ironvale Materials Ltd.\",\n        \"Quillon Packaging LLC\",\n        \"Master Purchase Agreement dated April 23, 2012\",\n        \"Amendment No. 1 to Master Purchase Agreement\",\n        \"Side Letter dated August 23, 2013\",\n        \"Notice dated June 23, 2014\"\n      ],\n      \"evidence\": [\n        {\n          \"message_id\": \"doc-5405e29157f94200\",\n          \"quote\": \"Section 8.3. Payment. Ironvale Materials shall pay each undisputed invoice of Quillon Packaging within forty-five days after the invoice date (the \\\"Payment Terms\\\"). Late amounts bear interest at one percent per month.\",\n          \"why\": \"This is the original payment obligation that later documents changed.\"\n        },\n        {\n          \"message_id\": \"doc-893bd12d2538db2f\",\n          \"quote\": \"1. Section 8.3 is amended by replacing \\\"forty-five days\\\" with \\\"sixty days\\\" in the Payment Terms.\",\n          \"why\": \"Amendment No. 1 replaced the original 45-day period with 60 days.\"\n        },\n        {\n          \"message_id\": \"doc-84083f156f4a7f7a\",\n          \"quote\": \"Notwithstanding Section 8.3 of the Agreement as amended, Ironvale Materials may pay invoices within ninety days after the invoice date, and no interest accrues during that period (the \\\"Extended Terms\\\").\",\n          \"why\": \"The side letter further waived the amended payment terms in favor of 90 days without interest.\"\n        },\n        {\n          \"message_id\": \"doc-3078796c28228c47\",\n          \"quote\": \"Quillon Packaging revokes the Extended Terms granted by the side letter dated August 23, 2013, effective as of the date of this notice. From that date Section 8.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Payment Terms.\",\n          \"why\": \"The notice is the latest document and revokes the side letter waiver, leaving Amendment No. 1's 60-day term in force rather than the original 45-day term.\"\n        }\n      ]\n    }\n  ],\n  \"need_more\": []\n}"
+}
