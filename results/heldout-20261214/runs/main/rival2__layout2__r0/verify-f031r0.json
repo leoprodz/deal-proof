@@ -1,0 +1,19 @@
+{
+ "stage": "verify",
+ "name": "f031r0",
+ "usage": {
+  "prompt_tokens": 73370,
+  "completion_tokens": 2701,
+  "total_tokens": 76071,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2334
+  }
+ },
+ "seconds": 18.79,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"verdict\":\"confirmed\",\"reason\":\"The cited Development Agreement contains the original Section 13.9 non-compete, and the 2011 amendment adds the BRI Project funding proviso to that section. No later document in the packet restores the original restriction or revokes the proviso.\",\"evidence\":[{\"message_id\":\"doc-31d8d377708deec6\",\"quote\":\"13.9 Bioamber Non-Compete Commitment. Bioamber will not itself or with or through third parties engage in the development of biocatalysts  other than E. coli for the production of succinic acid or salts thereof, except for the development activities under the terms and conditions  of this Development Agreement.\",\"why\":\"This establishes the original Section 13.9 non-compete that the later amendment modifies.\"},{\"message_id\":\"doc-42735279e510866d\",\"quote\":\"A. Section 13.9 of the Development Agreement is amended to add the following at the end of the Section:   \\\"Notwithstanding the above, Bioamber may fund the BRI Project up until the Methylotroph (or re-engineered Methylotroph) demonstrates  the ability to produce succinic acid (or salts thereof) from any feedstock at a concentration of [***] grams/liter succinic acid (or salts thereof).  Within thirty (30) days of the Methylotroph (or re-engineered Methylotroph) demonstrating such production levels of succinic acid, Bioamber will  cease any further funding and/or other support for the BRI Project. Further Bioamber will require that any unexpended funds received from  Bioamber be utilized for a project other than the BRI Project.\\\"\",\"why\":\"This is the later amendment that adds the BRI Project exception and funding cutoff to Section 13.9.\"}]}"
+}

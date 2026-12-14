@@ -1,0 +1,290 @@
+[
+ {
+  "n": 1,
+  "title": "Confidentiality early release",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Collaboration Agreement and Portland Side Letter are present, and the Early Release granted by the side letter is not revoked or restored by any later document in the packet; the only Bexley Park notice (doc-c1e25a32540c13ec) concerns Bexley Park Networks Corp. and Redfern Software Co. and expressly does not revoke a separate Credit Suspension.",
+  "action": "confirmed"
+ },
+ {
+  "n": 2,
+  "title": "Service Credit Remedy availability threshold",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The case is real but the finding is incomplete: the threshold was raised to 99 percent, and the Service Credit Remedy itself was separately suspended by the June 10, 2013 side letter and that suspension was extended by the September 10, 2014 notice, which did not revoke it.",
+  "action": "corrected"
+ },
+ {
+  "n": 3,
+  "title": "Elmstead payment terms and Extended Terms",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Amendment No. 1 changed the Payment Terms to forty-five days, and the November 2, 2011 notice confirms the October 2, 2010 Extended Terms remain in effect, extends them for twelve months, and expressly does not revoke them. No later document in the packet restores the original thirty-day terms or revokes the Extended Terms.",
+  "action": "confirmed"
+ },
+ {
+  "n": 4,
+  "title": "Calloway insurance requirement and Coverage Reduction",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Amendment No. 1 and November 7, 2006 notice are present, and no later Calloway/Kestrel document in the packet revokes the Coverage Reduction or restores the original $10,000,000 insurance limit.",
+  "action": "confirmed"
+ },
+ {
+  "n": 0,
+  "title": "Liability Cap remains increased after revocation of Incident Carve-Out",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents are present and support the finding: Amendment No. 1 raised the Liability Cap to $2,500,000, the side letter carved out security-incident claims, and the March 24, 2017 notice revoked only that carve-out while stating that Section 7.3 as amended applies in full. No later document in the packet restores the original $1,500,000 cap.",
+  "action": "confirmed"
+ },
+ {
+  "n": 7,
+  "title": "Insurance coverage reduction - Kestrel Field Media / Calloway Packaging",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Services Agreement required $10,000,000 and named Calloway Packaging as additional insured; Amendment No. 1 raised the minimum to $12,000,000, and the September 7, 2005 side letter halved the required limit and removed the additional-insured requirement. The November 7, 2006 notice expressly confirms the Coverage Reduction remains in effect, extends it for twelve months, and does not revoke it",
+  "action": "confirmed"
+ },
+ {
+  "n": 5,
+  "title": "Service Credit Remedy suspended under Bexley Park Networks / Redfern Software Maintenance Agreement",
+  "packet_docs": 16,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Service Credit Remedy was amended from a 98 percent to 99 percent availability threshold and then suspended; the latest document extends the suspension and expressly does not revoke it. No later document in the packet restores the remedy as originally written.",
+  "action": "confirmed"
+ },
+ {
+  "n": 6,
+  "title": "Early Release from Confidentiality Term still in effect for Pellham Energy",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Confidentiality Term was lengthened from seven to ten years, Pellham Energy was granted an Early Release, and the August 17, 2007 notice confirmed and extended that release without revoking it; no later document in the packet restores or terminates it.",
+  "action": "confirmed"
+ },
+ {
+  "n": 9,
+  "title": "License Agreement termination notice period left at ninety days",
+  "packet_docs": 20,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The original sixty-day notice period was amended to ninety days, the side letter's five-business-day short-notice right was later revoked, and the revocation notice confirms that amended Section 6.6 applies in full. No later document restores the side letter or the original sixty-day period.",
+  "action": "confirmed"
+ },
+ {
+  "n": 8,
+  "title": "Extended payment terms - Kestrel Field Health / Elmstead Systems",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The amendment changed the payment term from thirty to forty-five days, the side letter replaced it with ninety days and no interest, and the November 2, 2011 notice expressly kept and extended the Extended Terms without revoking them.",
+  "action": "confirmed"
+ },
+ {
+  "n": 13,
+  "title": "Territory restriction amended and carve-out extended",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Amendment changed Section 7.6 from the Southwest region to the Western region, and the May 16, 2012 notice confirms and extends the Territory Carve-Out without revoking it. No later Eastgrove/Zeller document restores the Southwest restriction or revokes the carve-out.",
+  "action": "confirmed"
+ },
+ {
+  "n": 11,
+  "title": "Distribution Agreement Minimum Purchase Commitment left at $3,000,000",
+  "packet_docs": 18,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "Amendment No. 1 raised the Minimum Purchase Commitment to $3,000,000, and the 9 November 2013 notice revoked the Shortfall Waiver and put amended Section 6.5 back in full; no later document restores $2,500,000.",
+  "action": "confirmed"
+ },
+ {
+  "n": 12,
+  "title": "Confidentiality Term extended from three to five years",
+  "packet_docs": 7,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "Both cited documents are present. Amendment No. 1 extends the Confidentiality Term from three to five years, and the later notice revokes the Early Release while confirming that Section 5.2 as amended applies in full; no document in the packet restores the original three-year term.",
+  "action": "confirmed"
+ },
+ {
+  "n": 14,
+  "title": "Exclusivity Covenant term and Second-Source Permission",
+  "packet_docs": 7,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Amendment No. 1 sets the Exclusivity Covenant term at six years from the Effective Date, and the later June 21, 2007 notice confirms and extends the Second-Source Permission without revoking it; no later Vantage/Eastgrove document restores the original exclusivity terms.",
+  "action": "confirmed"
+ },
+ {
+  "n": 17,
+  "title": "Vantage/Eastgrove exclusivity and second-source permission",
+  "packet_docs": 13,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents are present: the exclusivity covenant and its six-year amendment are excepted by the Second-Source Permission, and the June 21, 2007 notice confirms and extends that permission for twelve months without revoking it.",
+  "action": "confirmed"
+ },
+ {
+  "n": 18,
+  "title": "Brannock/Kingsmead second-source permission",
+  "packet_docs": 12,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The July 24, 2010 side letter excepted Section 4.3 by granting the Second-Source Permission, and the June 24, 2011 notice expressly confirmed and extended it for twelve months without revoking it. No later Brannock/Kingsmead document in the packet restores the exclusivity provision.",
+  "action": "confirmed"
+ },
+ {
+  "n": 16,
+  "title": "Eastgrove/Zeller Territory Restriction carve-out",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "All four cited documents are present, and the latest document of this case (the May 16, 2012 notice) extends the Territory Carve-Out rather than revoking it; no document in the packet restores the unamended Territory Restriction. The Eastgrove Networks/Fairhaven revocation elsewhere in the packet concerns different parties and a different agreement (Incident Carve-Out), so it does not affect this ",
+  "action": "confirmed"
+ },
+ {
+  "n": 10,
+  "title": "Services Agreement Audit Right notice left at five business days",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "Amendment No. 1 replaced the Audit Right's ten-business-day notice with five business days, and the 22 December 2006 notice revoked the Audit Suspension while leaving Section 8.2 as amended in full; no later document restores the ten-business-day notice.",
+  "action": "confirmed"
+ },
+ {
+  "n": 20,
+  "title": "Ivorbrook Audit Right suspension",
+  "packet_docs": 18,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "Dovecote Marine Ltd. and Ivorbrook Marine Corp.: all four cited documents are present, and the latest document (the June 16, 2013 notice) expressly keeps the Audit Suspension in effect and extends it for twelve months; no document in the packet revokes it or restores the Audit Right.",
+  "action": "confirmed"
+ },
+ {
+  "n": 21,
+  "title": "Price Increase Limit raw-material exception (Atlanta Side Letter)",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Atlanta Side Letter between Sablewood Software Co. and Corvane Marine Co. excepts raw-material cost increases from the Price Increase Limit and remains in effect until written revocation; no later document in the packet revokes it.",
+  "action": "confirmed"
+ },
+ {
+  "n": 22,
+  "title": "Price Increase Limit exception - Sablewood/Corvane Supply Agreement",
+  "packet_docs": 14,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Price Increase Limit was raised to six percent, then excepted for Corvane Marine raw material cost increases by the Price Reopener, and the July 21, 2011 notice confirms and extends the Price Reopener without revoking it. No later document in the packet restores the limit or ends the exception.",
+  "action": "confirmed"
+ },
+ {
+  "n": 24,
+  "title": "Audit Suspension - Dovecote/Ivorbrook Services Agreement",
+  "packet_docs": 12,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Austin Side Letter suspends Dovecote Marine's Audit Right, and the June 16, 2013 notice confirms the suspension remains in effect, extends it for twelve months, and does not revoke it; no later document in the packet restores the Audit Right.",
+  "action": "confirmed"
+ },
+ {
+  "n": 25,
+  "title": "Exclusivity Covenant term and Second-Source Permission",
+  "packet_docs": 8,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited documents show the Exclusivity Covenant term was amended to four years and the Second-Source Permission was confirmed, extended, and not revoked. No later document in the packet restores the original exclusivity terms or ends the exception.",
+  "action": "confirmed"
+ },
+ {
+  "n": 23,
+  "title": "Price Reopener - Penhallow/Ostrel Supply Agreement",
+  "packet_docs": 10,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Reno Side Letter excepts raw material cost increases from the Price Increase Limit via the Price Reopener, and the April 2, 2011 notice confirms the Price Reopener remains in effect and is not revoked; no later document in the packet restores the limit for those increases.",
+  "action": "confirmed"
+ },
+ {
+  "n": 26,
+  "title": "Kingsmead/Brannock exclusivity and second-source permission",
+  "packet_docs": 17,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The Supply Agreement's two-year exclusivity term was amended to four years, but the July 24, 2010 side letter granted a Second-Source Permission that the June 24, 2011 notice expressly kept in effect, extended for twelve months, and did not revoke. No later document in the packet restores the unqualified Exclusivity Covenant.",
+  "action": "confirmed"
+ },
+ {
+  "n": 19,
+  "title": "Audit Right suspension under Austin Side Letter",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The Audit Suspension is real and was never revoked, but the finding's evidence is incomplete: it quotes the original thirty-day Audit Right without noting that Amendment No. 1 shortened the notice to fifteen days, and it omits the June 16, 2013 notice that extended the suspension for twelve months while expressly not revoking it.",
+  "action": "corrected"
+ },
+ {
+  "n": 28,
+  "title": "GMA Clause 12.1(ii) invoicing term replaced by Amendment No. 1",
+  "packet_docs": 7,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The GMA's Clause 12.1(ii) invoicing term is expressly cancelled and substituted by Amendment No. 1 (signed December 18, 2015 / January 6, 2016), and no later document in the packet restores, revokes or replaces that amendment; the substituted wording is redacted in the filed copy.",
+  "action": "confirmed"
+ },
+ {
+  "n": 27,
+  "title": "Change of Control Consent waiver (Acquirer Consent Waiver)",
+  "packet_docs": 11,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The waiver case is real and remains unrevoked, but the finding treats the November 21, 2015 side letter as the latest document. The later January 21, 2017 notice confirms and extends the waiver, and Amendment No. 1 had already lowered the Change of Control threshold to thirty percent.",
+  "action": "corrected"
+ },
+ {
+  "n": 29,
+  "title": "Kingsmead/Alderpoint Change of Control Consent waiver",
+  "packet_docs": 19,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Joint Venture Agreement, Amendment No. 1, side letter and January 21, 2017 notice are present, and the latest document confirms and extends the waiver rather than revoking or restoring the Change of Control Consent.",
+  "action": "confirmed"
+ },
+ {
+  "n": 31,
+  "title": "Development Agreement Section 13.9 non-compete exception for BRI Project",
+  "packet_docs": 6,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The cited Development Agreement contains the original Section 13.9 non-compete, and the 2011 amendment adds the BRI Project funding proviso to that section. No later document in the packet restores the original restriction or revokes the proviso.",
+  "action": "confirmed"
+ },
+ {
+  "n": 30,
+  "title": "Brannock/Kingsmead Biosciences exclusivity exception",
+  "packet_docs": 10,
+  "rounds": 1,
+  "verdict": "corrected",
+  "reason": "The exception is real and remains in effect, but the finding omits Amendment No. 1, which extended the Exclusivity Covenant term to four years, so its quotation of the original two-year term is incomplete as a statement of the operative agreement.",
+  "action": "corrected"
+ },
+ {
+  "n": 15,
+  "title": "Section 5(b) treatment of equity-related services under Exhibit A",
+  "packet_docs": 10,
+  "rounds": 1,
+  "verdict": "confirmed",
+  "reason": "The original Exhibit A expressly excluded Categories 1 and 2 from Section 5(b) investment-advisory treatment, and the Second Amendment adds Categories 3-5 and treats them as investment advisory services for registered investment company Accounts. No later document in the packet restores the original treatment.",
+  "action": "confirmed"
+ }
+]

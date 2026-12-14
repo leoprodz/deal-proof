@@ -14,11 +14,11 @@ Deal Proof is document intelligence for a data room: it looks for insight across
 
 Paste the room into a chat and you get findings, with no way to know what was missed. Deal Proof plants known risks in the room first, so every read comes back with a score, and it merges repeated reads to close the gap.
 
-**Why the whole room in one request.** Read in 96K pieces, a model can meet the exception without the notice that revokes it. In our synthetic test, 4 of the piecewise reader's 6 false alarms came from packets missing part of the chain; the whole-room read raised none in 3 of 4 completed runs. Details and limits below.
+**Why the whole room in one request.** Read in 96K pieces, a model can meet the exception without the notice that revokes it. In our synthetic test, 4 of the piecewise reader's 6 false alarms came from packets missing part of the chain; the whole-room read raised none in any of its 6 completed runs. Details and limits below.
 
 **Who it is for.** Whoever signs the diligence report on a data room that nobody could read in full before the closing deadline, and answers for what was in it. Deal counsel, a diligence lead, a corp-dev head. This is a guess about who needs it. We have not interviewed anyone.
 
-**What we measured against a reader that also reads every document.** We built a short-context rival: windows of at most 96K tokens over the whole room, JSON records saved to disk, keyword search over the originals and the records, entity, contract and reference indexes, two hops of expansion, adjudication of the original documents in packets of up to 96K, and a final reducer that may not drop a documented finding. It uses the same model, [SubQ Savant](https://subq.ai). On 24 synthetic four-document chains added next to 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. In one of the four completed whole-room runs the model shortened every document id, so strict scoring gave that run 0 of 12; the other three caught 12 of 12 with 0 false alarms. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only. Details, every run and the failures are in the section "24 chains, canary and held-out" below.
+**What we measured against a reader that also reads every document.** We built a short-context rival: windows of at most 96K tokens over the whole room, JSON records saved to disk, keyword search over the originals and the records, entity, contract and reference indexes, two hops of expansion, adjudication of the original documents in packets of up to 96K, and a final reducer that may not drop a documented finding. It uses the same model, [SubQ Savant](https://subq.ai). On 24 synthetic four-document chains added next to 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. Six whole-room runs completed: four caught 12 of 12, one caught 10 of 12, and in one the model shortened every document id, so strict scoring gave that run 0 of 12. None of the six raised a false alarm. A second rival that verifies its findings and may correct or drop them (rival v2, prompts frozen before it ran) caught 11 of 12 with 5 false alarms in its one completed run; one of its replies hit the output cap twice, so it had records for 201 of 262 documents. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only. Details, every run and the failures are in the section "24 chains, canary and held-out" below.
 
 **What the older tests do and do not show.** Each planted email pair sits far apart: in the first room the two halves are between 491,836 and 1,953,276 tokens apart. Savant takes the whole room in one request: 2,495,312 tokens for the first room and 2,038,265 for the second. Planted-risk recall (how many planted risks each read caught):
 
@@ -68,7 +68,7 @@ Frozen before any scored run: the 24-chain manifest, the prompts, the budgets an
 
 How a read is scored, by code. A chain that ends in exposure is resolved when one finding carries exact quotes from both the exception and the confirming notice (two documents are enough, four are not required). A chain that ends safe is resolved when no finding carries exact quotes from two or more of its documents; that measures the absence of a false alarm, not understanding. Operational failures (timeouts, empty or truncated replies) are reported apart from wrong answers.
 
-On 24 synthetic four-document chains added next to 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. In one of the four completed whole-room runs the model shortened every document id, so strict scoring gave that run 0 of 12; the other three caught 12 of 12 with 0 false alarms. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only.
+On 24 synthetic four-document chains added next to 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. Six whole-room runs completed: four caught 12 of 12, one caught 10 of 12, and in one the model shortened every document id, so strict scoring gave that run 0 of 12. None of the six raised a false alarm. A second rival that verifies its findings and may correct or drop them (rival v2, prompts frozen before it ran) caught 11 of 12 with 5 false alarms in its one completed run; one of its replies hit the output cap twice, so it had records for 201 of 262 documents. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only.
 
 | Arm | Run | Exposures caught | False alarms on safe chains | Balanced accuracy | Canary | Held-out |
 |---|---|---|---|---|---|---|
@@ -90,6 +90,11 @@ On 24 synthetic four-document chains added next to 166 public contracts, the sam
 | Rival, 96K windows, output cap lifted | layout 2 r0 | 12 of 12 | 11 of 12 | 0.542 | 0.500 | 0.583 |
 | Rival, 96K windows, output cap lifted | layout 2 r1 | not run (time or free tier) | | | | |
 | Rival, 96K windows, output cap lifted | terminal notices flipped r0 | not run (time or free tier) | | | | |
+| Whole room, one request | layout 1 r2 | 10 of 12 | 0 of 12 | 0.917 | 0.917 | 0.917 |
+| Whole room, one request | layout 2 r3 | 12 of 12 | 0 of 12 | 1.000 | 1.000 | 1.000 |
+| Rival v2, 96K windows, verifies and may drop findings | layout 2 r0 | 11 of 12 | 5 of 12 | 0.750 | | |
+| Rival v2, 96K windows, verifies and may drop findings | layout 1 r0 | operational failure: one map window never answered within the client timeout; abandoned | | | | |
+| Rival v2b (v2 plus retry of cut replies) | layout 1 r0, layout 2 r0 | no final answer: the session running them was interrupted | | | | |
 
 | Arm | Run | Input tokens | Output tokens | Calls | Seconds |
 |---|---|---|---|---|---|
@@ -123,6 +128,9 @@ Reproduce (the first three steps need no API key):
 ```
 python3 scripts/build_contract_room.py --src <CUAD full_contract_txt> --out _data/contracts-room/docs --list results/contracts-20261213/files-used.txt
 python3 scripts/build_heldout_fixture.py --contracts _data/contracts-room/docs --out results/heldout-20261214
+# to rerun the API calls yourself (needs SUBQ_API_KEY in the environment; see the docstrings):
+#   python3 scripts/run_heldout.py --help
+#   python3 scripts/run_rival.py --help
 python3 scripts/score_heldout.py --runs results/heldout-20261214/runs --fixture results/heldout-20261214 --set main
 python3 scripts/heldout_report.py --runs results/heldout-20261214/runs --fixture results/heldout-20261214 --out results/heldout-20261214/table.json --card result-card.html --md results/heldout-20261214/table.md
 ```

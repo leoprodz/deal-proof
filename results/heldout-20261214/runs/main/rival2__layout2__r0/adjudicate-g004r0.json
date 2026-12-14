@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g004r0",
+ "usage": {
+  "prompt_tokens": 13814,
+  "completion_tokens": 14170,
+  "total_tokens": 27984,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13734
+  }
+ },
+ "seconds": 240.88,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Section 5(b) treatment of equity-related services under Exhibit A\",\n    \"conclusion\": \"As of the Second Amendment (March 1, 2016), Exhibit A of the Services Agreement includes equity trading and transaction settlement, fundamental analysis and quantitative analysis, and for registered investment company Accounts those three categories are treated as \\\"investment advisory services\\\" under Section 5(b). Exhibit A as originally written contained only two categories, which were expressly not investment advisory services, and the later document does not restore that treatment.\",\n    \"entities\": [\"Federated Investment Management Company (Adviser)\", \"Federated Advisory Services Company (FASC)\", \"Services Agreement dated January 1, 2004\", \"Second Amendment to Services Agreement dated March 1, 2016\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-40ebee16a22eba3d\",\n        \"quote\": \"Categories 1 and 2 above shall not be treated as \\\"investment advisory services\\\" for purposes of Section 5(b) of the Agreement.\",\n        \"why\": \"The original Exhibit A stated that no service category was an investment advisory service for Section 5(b) purposes.\"},\n      {\"message_id\": \"doc-e10b76ed5a72e497\",\n        \"quote\": \"To the extent that such services are to be provided with respect to any Account which is a registered investment company, Categories 3, 4 and 5 above shall be treated as \\\"investment advisory services\\\" for purposes of Section 5(b) of the Agreement.\",\n        \"why\": \"The Second Amendment added three categories to Exhibit A and classified them as investment advisory services for registered funds, so Section 5(b)'s approval and termination provisions now apply to them and the original treatment is not in force for those categories.\"}\n    ]}\n],\n \"need_more\": [\n  \"Board approval or resolution for the Second Amendment to the Services Agreement\",\n  \"Limited Power of Attorney dated October 1, 2016\",\n  \"Exhibit A to the Services Agreement as amended\"\n]}\n"
+}

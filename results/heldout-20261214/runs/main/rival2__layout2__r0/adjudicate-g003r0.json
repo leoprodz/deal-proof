@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g003r0",
+ "usage": {
+  "prompt_tokens": 1634,
+  "completion_tokens": 8094,
+  "total_tokens": 9728,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7420
+  }
+ },
+ "seconds": 112.36,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Confidentiality early release\",\"conclusion\":\"Pellham Energy's confidentiality obligation for Bexley Park Logistics information disclosed before June 17, 2006 is waived by the side letter, and that early release remains in effect unless Bexley Park Logistics revokes it in writing.\",\"entities\":[\"Bexley Park Logistics Ltd.\",\"Pellham Energy Inc.\",\"Collaboration Agreement dated June 17, 2005\",\"Portland Side Letter dated June 17, 2006\"],\"evidence\":[{\"message_id\":\"doc-d7a9ddd943455966\",\"quote\":\"Section 3.4. Confidentiality. Each party shall keep the Confidential Information of the other party confidential for seven years after disclosure (the \\\"Confidentiality Term\\\").\",\"why\":\"This is the original confidentiality term that the later side letter waives.\"},{\"message_id\":\"doc-fc3127f7f9425199\",\"quote\":\"Notwithstanding Section 3.4 of the Agreement as amended, Pellham Energy is released from the Confidentiality Term for all Confidential Information of Bexley Park Logistics disclosed before the date of this letter (the \\\"Early Release\\\").\\n\\nThis letter remains in effect until it is revoked by written notice from Bexley Park Logistics to the other party. Except as stated here, the Agreement is unchanged.\",\"why\":\"The side letter waives the confidentiality term for pre-existing disclosures and states that the waiver remains in effect until revoked.\"}]},{\"title\":\"Service Credit Remedy availability threshold\",\"conclusion\":\"As of the September 10, 2014 notice, the Service Credit Remedy availability threshold remains amended to 99 percent from 98 percent; the later notice treats the Maintenance Agreement as amended and does not restore the original threshold.\",\"entities\":[\"Bexley Park Networks Corp.\",\"Redfern Software Co.\",\"Maintenance Agreement dated March 10, 2012\",\"Amendment No. 1 dated August 10, 2012\"],\"evidence\":[{\"message_id\":\"doc-89133b72ea9e2ed5\",\"quote\":\"1. Section 4.3 is amended by replacing \\\"98 percent\\\" with \\\"99 percent\\\" as the availability threshold in the Service Credit Remedy.\",\"why\":\"This expressly changes the availability threshold in the Service Credit Remedy.\"},{\"message_id\":\"doc-c1e25a32540c13ec\",\"quote\":\"Reference is made to the Maintenance Agreement dated as of March 10, 2012 between Bexley Park Networks Corp. and Redfern Software Co. (as amended, the \\\"Agreement\\\") and to the side letter dated June 10, 2013.\",\"why\":\"The latest document in the group continues to treat the Maintenance Agreement as amended and does not restore the original 98 percent threshold.\"}]}],\"need_more\":[\"Amendment No. 1 dated February 17, 2006 to Collaboration Agreement between Bexley Park Logistics Ltd. and Pellham Energy Inc.\",\"Maintenance Agreement dated March 10, 2012 between Bexley Park Networks Corp. and Redfern Software Co.\",\"side letter dated June 10, 2013 between Bexley Park Networks Corp. and Redfern Software Co.\"]}"
+}

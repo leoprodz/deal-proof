@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g009r1",
+ "usage": {
+  "prompt_tokens": 15246,
+  "completion_tokens": 4652,
+  "total_tokens": 19898,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4051
+  }
+ },
+ "seconds": 95.19,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Kingsmead/Brannock exclusivity and second-source permission\",\"conclusion\":\"As of the June 24, 2011 notice, the Exclusivity Covenant in Section 4.3 of the Kingsmead/Brannock Supply Agreement (as amended to a four-year term) remains excepted by the Second-Source Permission, which was extended for twelve months and not revoked; it is therefore not in force as originally written.\",\"entities\":[\"Brannock Energy Inc.\",\"Kingsmead Biosciences Co.\",\"Supply Agreement dated as of March 24, 2009\",\"Amendment No. 1 to Supply Agreement dated as of October 24, 2009\",\"Side Letter dated July 24, 2010\",\"Notice dated June 24, 2011\"],\"evidence\":[{\"message_id\":\"doc-d032284bd4a65c08\",\"quote\":\"Section 4.3. Exclusivity. During the Term, Brannock Energy shall purchase all of its requirements for the Products solely from Kingsmead Biosciences, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is two years.\",\"why\":\"This is the original exclusivity covenant and two-year term.\"},{\"message_id\":\"doc-1c8678fa760a7773\",\"quote\":\"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is four years from the Effective Date.\",\"why\":\"This later amendment changed the exclusivity term from two years to four years.\"},{\"message_id\":\"doc-61005d277cdea66f\",\"quote\":\"Notwithstanding Section 4.3 of the Agreement as amended, Brannock Energy may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"This side letter excepted the exclusivity covenant by allowing a second source.\"},{\"message_id\":\"doc-06a6d0652b1d2f3f\",\"quote\":\"Kingsmead Biosciences confirms that the Second-Source Permission granted by the side letter dated July 24, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Biosciences does not revoke the Second-Source Permission.\",\"why\":\"The latest document keeps and extends the exception, so exclusivity is still not in force as originally written.\"}]}],\"need_more\":[\"Zeller Materials Distributor Agreement dated January 16, 2010 and Amendment No. 1 dated June 16, 2010\",\"Kestrel Field Health Master Purchase Agreement dated June 2, 2009 and Amendment No. 1 dated February 2, 2010\",\"Sablewood Software side letter dated December 21, 2010 and any revocation of the Price Reopener\"]}"
+}

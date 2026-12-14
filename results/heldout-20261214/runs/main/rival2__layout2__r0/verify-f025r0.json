@@ -1,0 +1,19 @@
+{
+ "stage": "verify",
+ "name": "f025r0",
+ "usage": {
+  "prompt_tokens": 74543,
+  "completion_tokens": 753,
+  "total_tokens": 75296,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 412
+  }
+ },
+ "seconds": 7.13,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"verdict\": \"confirmed\", \"reason\": \"The cited documents show the Exclusivity Covenant term was amended to four years and the Second-Source Permission was confirmed, extended, and not revoked. No later document in the packet restores the original exclusivity terms or ends the exception.\", \"evidence\": [{\"message_id\": \"doc-1c8678fa760a7773\", \"quote\": \"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is four years from the Effective Date.\", \"why\": \"This changes the Exclusivity Covenant term under the Supply Agreement.\"}, {\"message_id\": \"doc-06a6d0652b1d2f3f\", \"quote\": \"Reference is made to the Supply Agreement dated as of March 24, 2009 between Brannock Energy Inc. and Kingsmead Biosciences Co. (as amended, the \\\"Agreement\\\") and to the side letter dated July 24, 2010.\", \"why\": \"This ties the side letter and the Supply Agreement to the same parties and agreement.\"}, {\"message_id\": \"doc-06a6d0652b1d2f3f\", \"quote\": \"Kingsmead Biosciences confirms that the Second-Source Permission granted by the side letter dated July 24, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Biosciences does not revoke the Second-Source Permission.\", \"why\": \"This confirms the second-source exception remains in force and is extended as of the latest document.\"}]}"
+}

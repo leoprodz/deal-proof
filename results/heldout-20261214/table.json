@@ -495,6 +495,215 @@
    "layout": "flipped",
    "rep": "r0",
    "status": "not run"
+  },
+  {
+   "arm": "whole",
+   "layout": "layout1",
+   "rep": "r2",
+   "status": "completed",
+   "seconds": 185.9,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065209,
+   "completion_tokens": 12692,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 10,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 0.8333,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.9167,
+     "chains_resolved": 22,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 5,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 0.8333,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.9167,
+     "chains_resolved": 11,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 5,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 0.8333,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.9167,
+     "chains_resolved": 11,
+     "chains": 12
+    },
+    "quotes_valid": 43,
+    "quotes_total": 43,
+    "findings": 11,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "whole",
+   "layout": "layout2",
+   "rep": "r3",
+   "status": "completed",
+   "seconds": 178.04,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065209,
+   "completion_tokens": 14069,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 24,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "quotes_valid": 47,
+    "quotes_total": 47,
+    "findings": 12,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "rival2",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "not run"
+  },
+  {
+   "arm": "rival2",
+   "layout": "layout2",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 3290.7,
+   "calls": 101,
+   "operational_calls_lost": 2,
+   "all_documents_read": false,
+   "prompt_tokens": 5168506,
+   "completion_tokens": 523436,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 11,
+     "safe_chains": 12,
+     "false_alarms": 5,
+     "sensitivity": 0.9167,
+     "specificity": 0.5833,
+     "balanced_accuracy": 0.75,
+     "chains_resolved": 18,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 3,
+     "sensitivity": 1.0,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.75,
+     "chains_resolved": 9,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 5,
+     "safe_chains": 6,
+     "false_alarms": 2,
+     "sensitivity": 0.8333,
+     "specificity": 0.6667,
+     "balanced_accuracy": 0.75,
+     "chains_resolved": 9,
+     "chains": 12
+    },
+    "quotes_valid": 61,
+    "quotes_total": 62,
+    "findings": 18,
+    "other_findings": 2
+   }
+  },
+  {
+   "arm": "rival2",
+   "layout": "layout1",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "rival2",
+   "layout": "layout2",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "rival2b",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "no final answer"
+  },
+  {
+   "arm": "rival2b",
+   "layout": "layout2",
+   "rep": "r0",
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "no final answer"
+  },
+  {
+   "arm": "rival2b",
+   "layout": "layout1",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "rival2b",
+   "layout": "layout2",
+   "rep": "r1",
+   "status": "not run"
   }
  ],
  "cells": {
@@ -1665,6 +1874,444 @@
     "detected": false,
     "resolved": true
    }
+  },
+  "whole|layout1|r2": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "whole|layout2|r3": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "rival2|layout2|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
   }
  },
  "chains": [
@@ -1989,6 +2636,18 @@
    "rival": null,
    "whole_false_alarms": null,
    "result": "not run"
+  },
+  {
+   "check": "whole layout2 r0 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.75,
+   "result": "pass"
+  },
+  {
+   "check": "whole layout2 r3 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.75,
+   "result": "pass"
   },
   {
    "check": "oracle resolves >= 23 of 24 chains",

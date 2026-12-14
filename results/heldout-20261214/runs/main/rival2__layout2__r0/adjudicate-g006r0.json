@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g006r0",
+ "usage": {
+  "prompt_tokens": 942,
+  "completion_tokens": 3336,
+  "total_tokens": 4278,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3002
+  }
+ },
+ "seconds": 65.88,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Territory restriction amended and carve-out extended\",\"conclusion\":\"As of the May 16, 2012 notice, the Distributor Agreement's Section 7.6 territory restriction remains changed from the Southwest region to the Western region, and the Territory Carve-Out remains in effect and is extended for twelve months rather than revoked.\",\"entities\":[\"Eastgrove Systems LLC\",\"Zeller Materials Ltd.\",\"Distributor Agreement dated January 16, 2010\",\"Amendment No. 1 to Distributor Agreement\",\"side letter dated April 16, 2011\"],\"evidence\":[{\"message_id\":\"doc-0ef51c3b62f11f1a\",\"quote\":\"1. Section 7.6 is amended by replacing \\\"the Southwest region of the United States\\\" with \\\"the Western region of the United States\\\" as the territory described in the Territory Restriction.\",\"why\":\"This amendment changed the territorial limit in Section 7.6.\"},{\"message_id\":\"doc-ff00fd95b153a310\",\"quote\":\"Zeller Materials confirms that the Territory Carve-Out granted by the side letter dated April 16, 2011 remains in effect and extends it for a further twelve months from the date of this notice. Zeller Materials does not revoke the Territory Carve-Out.\",\"why\":\"This later notice keeps and extends the carve-out exception and does not restore the original territory.\"}]}],\"need_more\":[\"side letter dated April 16, 2011\",\"Distributor Agreement dated January 16, 2010\"]}"
+}

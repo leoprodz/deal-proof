@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g013r1",
+ "usage": {
+  "prompt_tokens": 82632,
+  "completion_tokens": 6994,
+  "total_tokens": 89626,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6488
+  }
+ },
+ "seconds": 115.01,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Azul-ATR GMA Amendment No. 1 replaces Clause 12.1(ii) and Exhibit 14 Clause 3.2\",\"conclusion\":\"As of Amendment No. 1 dated 6 January 2016, GMA Clause 12.1(ii) and Exhibit 14 Clause 3.2 are cancelled and replaced by the amendment, which remains in force for the GMA term unless later amended; no later document in this group restores the original text.\",\"entities\":[\"AZUL LINHAS A\u00c9REAS BRASILEIRAS S/A\",\"AVIONS DE TRANSPORT REGIONAL, G.I.E.\",\"Global Maintenance Agreement DS/CS-3957/14 Issue 7\"],\"evidence\":[{\"message_id\":\"doc-c208cd63a6b2ca2d\",\"quote\":\"GLOBAL MAINTENANCE AGREEMENT Contract No. DS/CS-3957/14 issue 7\",\"why\":\"Identifies the original GMA that the later amendment modifies.\"},{\"message_id\":\"doc-925768b501b6c5fc\",\"quote\":\"Amendment n\u00b0 01   to the Global Maintenance Agreement ref. DS/C-3957/14 Issue 7 dated March 9t h , 2015\",\"why\":\"Identifies the later document as Amendment No. 1 to the GMA.\"},{\"message_id\":\"doc-925768b501b6c5fc\",\"quote\":\"Clause 12.1(ii) of the GMA shall be cancelled and substituted as follow:\",\"why\":\"Shows that the invoicing/payment term in GMA Clause 12.1(ii) was replaced.\"},{\"message_id\":\"doc-925768b501b6c5fc\",\"quote\":\"Clause 3.2 of the Exhibit 14 of the GMA shall be cancelled and substituted as follow:\",\"why\":\"Shows that the price-adjustment term in Exhibit 14 Clause 3.2 was replaced.\"},{\"message_id\":\"doc-925768b501b6c5fc\",\"quote\":\"This Amendment shall enter into force on the date of its signature by both Parties and, unless otherwise agreed upon in writing by the Parties through a subsequent amendment to the GMA, shall remain in force for the term of the referenced GMA.\",\"why\":\"Confirms the replacement terms remain in force absent a later amendment.\"}]}],\"need_more\":[]}"
+}

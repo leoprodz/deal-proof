@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g020r0",
+ "usage": {
+  "prompt_tokens": 28374,
+  "completion_tokens": 166,
+  "total_tokens": 28540,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 112
+  }
+ },
+ "seconds": 6.11,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"ArTara University of Iowa sponsored research and license agreement amendment\", \"Adaptimmune MD Anderson strategic alliance agreement amendment or study order\", \"ArTara TARA-002 license agreement assignment or waiver\"]}"
+}

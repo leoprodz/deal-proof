@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g008r1",
+ "usage": {
+  "prompt_tokens": 49081,
+  "completion_tokens": 6982,
+  "total_tokens": 56063,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6202
+  }
+ },
+ "seconds": 120.43,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[\n  {\n    \"title\":\"Vantage/Eastgrove exclusivity and second-source permission\",\n    \"conclusion\":\"As of the June 21, 2007 notice, Vantage Pass Systems' exclusivity covenant with Eastgrove Energy remains excepted by the Second-Source Permission, which Eastgrove confirmed and extended for twelve months rather than revoking.\",\n    \"entities\":[\"Vantage Pass Systems Inc.\",\"Eastgrove Energy Corp.\",\"Supply Agreement dated February 21, 2005\",\"Amendment No. 1 dated October 21, 2005\",\"Side Letter dated June 21, 2006\",\"Notice dated June 21, 2007\"],\n    \"evidence\":[\n      {\"message_id\":\"doc-c62640e5bea6a4d2\",\"quote\":\"Section 4.3. Exclusivity. During the Term, Vantage Pass Systems shall purchase all of its requirements for the Products solely from Eastgrove Energy, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is four years.\",\"why\":\"This is the original exclusivity covenant and four-year term.\"},\n      {\"message_id\":\"doc-9f2389bc2f102b2e\",\"quote\":\"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is six years from the Effective Date.\",\"why\":\"This later amendment changed the exclusivity term.\"},\n      {\"message_id\":\"doc-dbea90e2415c3b27\",\"quote\":\"Notwithstanding Section 4.3 of the Agreement as amended, Vantage Pass Systems may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"This side letter excepted the exclusivity covenant.\"},\n      {\"message_id\":\"doc-954af9e296364adb\",\"quote\":\"Eastgrove Energy confirms that the Second-Source Permission granted by the side letter dated June 21, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Eastgrove Energy does not revoke the Second-Source Permission.\",\"why\":\"This latest document keeps the exception in effect and extends it.\"}\n    ]\n  },\n  {\n    \"title\":\"Brannock/Kingsmead second-source permission\",\n    \"conclusion\":\"As of the June 24, 2011 notice, Brannock Energy's Section 4.3 exclusivity arrangement with Kingsmead Biosciences remains excepted by the Second-Source Permission, which Kingsmead confirmed and extended for twelve months rather than revoking.\",\n    \"entities\":[\"Brannock Energy Inc.\",\"Kingsmead Biosciences Co.\",\"Supply Agreement dated March 24, 2009\",\"Side Letter dated July 24, 2010\",\"Notice dated June 24, 2011\"],\n    \"evidence\":[\n      {\"message_id\":\"doc-61005d277cdea66f\",\"quote\":\"Notwithstanding Section 4.3 of the Agreement as amended, Brannock Energy may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"This side letter excepted the exclusivity provision.\"},\n      {\"message_id\":\"doc-06a6d0652b1d2f3f\",\"quote\":\"Kingsmead Biosciences confirms that the Second-Source Permission granted by the side letter dated July 24, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Biosciences does not revoke the Second-Source Permission.\",\"why\":\"This latest document keeps the exception in effect and extends it.\"}\n    ]\n  }\n]}"
+}

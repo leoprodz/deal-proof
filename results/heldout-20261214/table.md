@@ -18,6 +18,16 @@
 | Rival, output cap lifted | layout2 | r0 | completed | 12 | 11 | 0.542 | 0.500 | 0.583 | 13 | 103/103 | 2527532 | 368088 | 3646.3 |
 | Rival, output cap lifted | layout2 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
 | Rival, output cap lifted | flipped | r0 | not run | - | - | - | - | - | - | - | - | - | - |
+| Whole context | layout1 | r2 | completed | 10 | 0 | 0.917 | 0.917 | 0.917 | 22 | 43/43 | 2065209 | 12692 | 185.9 |
+| Whole context | layout2 | r3 | completed | 12 | 0 | 1.000 | 1.000 | 1.000 | 24 | 47/47 | 2065209 | 14069 | 178.04 |
+| Rival v2 (verifies and may drop) | layout1 | r0 | not run | - | - | - | - | - | - | - | - | - | - |
+| Rival v2 (verifies and may drop) | layout2 | r0 | completed | 11 | 5 | 0.750 | 0.750 | 0.750 | 18 | 61/62 | 5168506 | 523436 | 3290.7 |
+| Rival v2 (verifies and may drop) | layout1 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
+| Rival v2 (verifies and may drop) | layout2 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout1 | r0 | no final answer | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout2 | r0 | no final answer | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout1 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
+| Rival v2b (v2 plus retry of cut replies) | layout2 | r1 | not run | - | - | - | - | - | - | - | - | - | - |
 
 Pre-fixed thresholds:
 
@@ -25,5 +35,7 @@ Pre-fixed thresholds:
 - whole vs rival, layout1 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: fail
 - whole vs rival, layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
 - whole vs rival, layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: not run
+- whole layout2 r0 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
+- whole layout2 r3 vs rival2 layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: pass
 - oracle resolves >= 23 of 24 chains: pass
 - counterfactual: whole resolves both states for >= 20 chains and leads rival by >= 15 points: not run

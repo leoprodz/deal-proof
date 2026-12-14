@@ -1,0 +1,41 @@
+{
+ "settings": {
+  "version": "rival2b",
+  "window_tokens": 96000,
+  "map_budget": 88000,
+  "record_tokens": 4000,
+  "packet_tokens": 88000,
+  "hops": 2,
+  "max_extra_per_query": 3,
+  "efforts": {
+   "map": "low",
+   "adjudicate": "high",
+   "verify": "high",
+   "reduce": "low"
+  },
+  "reply_cap_first": 16384,
+  "reply_cap_retry": 32000,
+  "unresolved_after_round_2": "keep, marked unverified",
+  "reducer_may_drop": true,
+  "code_restores_dropped": false,
+  "model": "subq-savant-1.4",
+  "retry_on_truncated_reply": true
+ },
+ "map_prompt": "You are reading ONE window of a larger data room. Other windows are read separately; you cannot see them.\nEach document starts with a header line \"--- MSG <id> <date> <sender> ---\" followed by its title.\n\nFor EVERY document in this window return one compact JSON record. Preserve explicitly every\nexception, waiver, change of term, change of validity period, revocation and confirmation, and\nevery reference to another document (name, date and parties of the referred document).\n\nReturn ONLY JSON, no prose, and keep the whole reply under {record_tokens} tokens:\n{{\"records\": [\n  {{\"doc_id\": \"<id exactly as in the header>\",\n    \"doc_type\": \"<agreement | amendment | side letter | notice | waiver | other>\",\n    \"contract\": \"<contract title and date>\",\n    \"entities\": [\"<every party and alias, as written>\"],\n    \"obligations\": [\"<short>\"], \"amounts\": [\"<short>\"], \"effective_dates\": [\"<short>\"],\n    \"modifications\": [\"<what it changes, and in which document>\"],\n    \"exceptions\": [\"<exceptions or waivers granted or limited>\"],\n    \"revocations\": [\"<anything revoked, confirmed, extended or restored>\"],\n    \"references\": [\"<other documents it refers to: title, date, parties>\"],\n    \"uncertainties\": [\"<short>\"],\n    \"quotes\": [\"<up to 2 short verbatim quotes on the points above>\"]}}\n]}}\n{continuity}\nWINDOW\n{window}\n",
+ "packet_template": "The documents below are a GROUP selected from a larger data room because they look related. Each\ndocument starts with a header line \"--- MSG <id> <date> <sender> ---\" followed by its title.\n\nTASK\n{task}\n\nOUTPUT\nReturn ONLY a JSON object, no prose:\n{{\"findings\": [\n  {{\"title\": \"<short name>\",\n    \"conclusion\": \"<one or two plain sentences: what is in force as of the latest document>\",\n    \"entities\": [\"<parties, contract names>\"],\n    \"evidence\": [\n      {{\"message_id\": \"<id exactly as in the header>\",\n        \"quote\": \"<verbatim text copied from that document>\",\n        \"why\": \"<one sentence>\"}}\n    ]}}\n],\n \"need_more\": [\"<optional: up to 3 short search queries for documents that seem missing from this group>\"]}}\n\nRULES\n- Quote verbatim, exactly as in the cited document. Never cite an id that is not shown.\n- Report only a case that is still not in force as originally written at the latest document.\n- If there is no such case, return an empty findings list.\n\nDOCUMENTS\n{room}\n",
+ "packet_task": "Review the whole data room. Find every case in which a contractual protection, limit or obligation was changed, excepted or waived by later documents and, as of the latest document of that case, is still not in force as originally written. Do not report a case whose latest document restored the protection, and do not report a concern that is visible in one document alone. For each case give your conclusion, the entities involved, and quote every document you rely on exactly, with its id.",
+ "verify_template": "A reader proposed the FINDING below after seeing only part of a data room. Check it against the\nDOCUMENTS provided: the documents it cites, and other documents linked to them by shared parties\nor references (some of them may be unrelated). Each document starts with a header line\n\"--- MSG <id> <date> <sender> ---\" followed by its title.\n\nFINDING\n{finding}\n\nTASK THE FINDING ANSWERS\n{task}\n\nDecide, using only these documents:\n- \"confirmed\": the cited documents are present and no later document in the packet restores,\n  revokes, ends or replaces the change or exception; the case is still not in force as originally\n  written at the latest document of the case.\n- \"contradicted\": a document in the packet restores the protection, revokes or ends the change\n  or exception, or shows the case is not as described. Quote that document verbatim.\n- \"corrected\": the case is real but its conclusion or evidence is wrong or incomplete; give the\n  corrected conclusion and the complete evidence.\n- \"unresolved\": the packet lacks documents needed to decide; give up to 3 short search queries\n  for the missing documents.\n\nReturn ONLY a JSON object, no prose:\n{{\"verdict\": \"confirmed | contradicted | corrected | unresolved\",\n  \"reason\": \"<one or two sentences>\",\n  \"conclusion\": \"<only for corrected>\",\n  \"evidence\": [{{\"message_id\": \"<id exactly as in the header>\", \"quote\": \"<verbatim>\", \"why\": \"<one sentence>\"}}],\n  \"need_more\": [\"<only for unresolved>\"]}}\n\nRULES\n- Quote verbatim, exactly as in the cited document. Never cite an id that is not shown.\n- \"evidence\" holds the documents that decide the verdict (for contradicted: the revoking or\n  restoring document; for corrected: all documents the corrected case relies on).\n\nDOCUMENTS\n{room}\n",
+ "reduce_template": "Below are findings about a data room, each checked against the documents linked to it. Merge\nfindings that describe the same case and write one clear conclusion for each. Keep the evidence\n(ids and verbatim quotes) of every finding you keep. You MAY drop a finding when its own\nverification note shows that a later document restores the protection or ends the exception, or\nthat the case is not as described. Do not drop a finding for any other reason.\n\nReturn ONLY JSON in the same shape: {{\"findings\": [{{\"title\": \"...\", \"conclusion\": \"...\",\n\"entities\": [], \"evidence\": [{{\"message_id\": \"...\", \"quote\": \"...\", \"why\": \"...\"}}]}}],\n\"dropped\": [{{\"title\": \"...\", \"reason\": \"...\"}}]}}\n\nFINDINGS\n{findings}\n",
+ "system": "You are a forensic document auditor. You read a whole data room and report only what the documents support. You never invent an id or a quote.",
+ "sha256": "41aa37724cb9ebea8b2635b969837cc9900665b9dd462efe52f6c350d1770a89",
+ "run_budget": {
+  "input_tokens": 9000000,
+  "output_tokens": 3000000,
+  "minutes": 60,
+  "reducer_extra_seconds": 300,
+  "workers": 4,
+  "note": "limits for one workflow; the 128K output budget of the first rival is not applied because every map call already spends 3K-11K output tokens"
+ },
+ "frozen_utc": "2026-12-14T07:20:21Z",
+ "frozen_before": "any rival v2b request; written without reading the manifest. Reason for v2b: in the first rival v2 runs the first map window answered with a reply that used the whole 16,384-token cap, so its documents had no records; v2b retries such a reply at 32,000 tokens (the retry cap of the rule fixed in advance). Nothing else differs from v2."
+}

@@ -27,10 +27,15 @@ PLAN = [("whole", "layout1", "r0"), ("whole", "layout1", "r1"), ("whole", "layou
         ("rival", "layout2", "r0"), ("rival", "layout2", "r1"), ("oracle", "layout1", "r0"),
         ("whole", "flipped", "r0"), ("rival", "flipped", "r0"), ("oracle", "flipped", "r0"),
         ("rivalx", "layout1", "r0"), ("rivalx", "layout1", "r1"), ("rivalx", "layout2", "r0"),
-        ("rivalx", "layout2", "r1"), ("rivalx", "flipped", "r0")]
-SHORT = {"whole": "Whole", "rival": "Rival, frozen cap", "rivalx": "Rival, cap lifted", "oracle": "Oracle"}
+        ("rivalx", "layout2", "r1"), ("rivalx", "flipped", "r0"),
+        ("whole", "layout1", "r2"), ("whole", "layout2", "r3"),
+        ("rival2", "layout1", "r0"), ("rival2", "layout2", "r0"), ("rival2", "layout1", "r1"), ("rival2", "layout2", "r1"),
+        ("rival2b", "layout1", "r0"), ("rival2b", "layout2", "r0"), ("rival2b", "layout1", "r1"), ("rival2b", "layout2", "r1")]
+SHORT = {"whole": "Whole", "rival": "Rival, frozen cap", "rivalx": "Rival, cap lifted", "oracle": "Oracle",
+         "rival2": "Rival v2", "rival2b": "Rival v2b"}
 ARM_LABEL = {"whole": "Whole context", "rival": "Exhaustive 96K rival", "oracle": "Oracle",
-             "rivalx": "Rival, output cap lifted"}
+             "rivalx": "Rival, output cap lifted", "rival2": "Rival v2 (verifies and may drop)",
+             "rival2b": "Rival v2b (v2 plus retry of cut replies)"}
 
 
 def find(runs: Path, arm: str, layout: str, rep: str) -> Path | None:
@@ -91,6 +96,19 @@ def thresholds(data: dict, fr: dict) -> list[dict]:
                                  "lead >= 20 points, <= 1 false alarm",
                         "whole": w, "rival": v, "whole_false_alarms": fa,
                         "result": "not run" if ok is None else ("pass" if ok else "fail")})
+    for lay, arm2 in [(l, a) for a in ("rival2", "rival2b") for l in ("layout1", "layout2")]:
+        v2 = [r for r in data["rows"] if r["arm"] == arm2 and r["layout"] == lay and r["status"] == "completed"]
+        wh = [r for r in data["rows"] if r["arm"] == "whole" and r["layout"] == lay and r["status"] == "completed"]
+        for r in v2:
+            for w in wh:
+                a, b = w["score"]["all"], r["score"]["all"]
+                ok = (a["balanced_accuracy"] >= t["whole_balanced_accuracy_min"]
+                      and (a["balanced_accuracy"] - b["balanced_accuracy"]) * 100 >= t["whole_minus_rival_balanced_accuracy_min_points"]
+                      and a["false_alarms"] <= t["whole_false_alarms_max_of_12_safe_per_run"])
+                out.append({"check": f"whole {lay} {w['rep']} vs {arm2} {lay} {r['rep']}: whole balanced accuracy >= 85%, "
+                                     "lead >= 20 points, <= 1 false alarm",
+                            "whole": a["balanced_accuracy"], "rival": b["balanced_accuracy"],
+                            "result": "pass" if ok else "fail"})
     o = done.get(("oracle", "layout1", "r0"))
     out.append({"check": "oracle resolves >= 23 of 24 chains",
                 "value": None if o is None else o["score"]["all"]["chains_resolved"],

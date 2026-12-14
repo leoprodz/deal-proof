@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g014r0",
+ "usage": {
+  "prompt_tokens": 1138,
+  "completion_tokens": 2240,
+  "total_tokens": 3378,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1743
+  }
+ },
+ "seconds": 30.08,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Change of Control Consent waiver (Acquirer Consent Waiver)\",\n    \"conclusion\": \"As of the latest document, the November 21, 2015 Denver Side Letter, Kingsmead Health's Section 4.4 Change of Control Consent is waived for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy, and the waiver remains in effect until revoked by written notice. No revocation appears in this data room.\",\n    \"entities\": [\"Kingsmead Health Corp.\", \"Alderpoint Energy Ltd.\", \"Joint Venture Agreement dated July 21, 2014\", \"Amendment No. 1 dated April 21, 2015\", \"Denver Side Letter dated November 21, 2015\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-5c6230a3005a20b0\",\n        \"quote\": \"Section 4.4. Change of Control. Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \\\"Change of Control Consent\\\"). A Change of Control occurs when fifty percent of the voting securities of a party are acquired by one person or group.\",\n        \"why\": \"This is the original consent protection that the later side letter waives.\"},\n      {\"message_id\": \"doc-611850dcc099afc4\",\n        \"quote\": \"Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \\\"Acquirer Consent Waiver\\\").\\n\\nThis letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party. Except as stated here, the Agreement is unchanged.\",\n        \"why\": \"This later side letter creates a continuing waiver of the Section 4.4 consent for a named-acquirer acquisition.\"}\n    ]}\n],\n \"need_more\": [\"Amendment No. 1 dated April 21, 2015 between Kingsmead Health Corp. and Alderpoint Energy Ltd.\", \"Written notice from Alderpoint Energy naming an acquirer under the Denver Side Letter\", \"Revocation by Kingsmead Health of the Acquirer Consent Waiver\"]}"
+}

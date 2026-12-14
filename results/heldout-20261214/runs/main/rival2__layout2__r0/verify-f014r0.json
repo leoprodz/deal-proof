@@ -1,0 +1,19 @@
+{
+ "stage": "verify",
+ "name": "f014r0",
+ "usage": {
+  "prompt_tokens": 74342,
+  "completion_tokens": 1285,
+  "total_tokens": 75627,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1015
+  }
+ },
+ "seconds": 23.52,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"verdict\": \"confirmed\", \"reason\": \"The cited Amendment No. 1 sets the Exclusivity Covenant term at six years from the Effective Date, and the later June 21, 2007 notice confirms and extends the Second-Source Permission without revoking it; no later Vantage/Eastgrove document restores the original exclusivity terms.\", \"evidence\": [{\"message_id\": \"doc-9f2389bc2f102b2e\", \"quote\": \"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is six years from the Effective Date.\", \"why\": \"Amendment No. 1 changed the Exclusivity Covenant term from the original four years to six years from the Effective Date.\"}, {\"message_id\": \"doc-954af9e296364adb\", \"quote\": \"Eastgrove Energy confirms that the Second-Source Permission granted by the side letter dated June 21, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Eastgrove Energy does not revoke the Second-Source Permission.\", \"why\": \"The later notice kept the Second-Source Permission in effect and extended it, so the exclusivity exception remained in place as of the latest document.\"}]}"
+}

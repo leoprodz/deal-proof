@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g012r0",
+ "usage": {
+  "prompt_tokens": 10253,
+  "completion_tokens": 9211,
+  "total_tokens": 19464,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8404
+  }
+ },
+ "seconds": 166.36,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Development Agreement Section 13.9 non-compete exception for BRI Project\",\"conclusion\":\"As of the 2011 amendments, BioAmber may fund the BRI Project until the Methylotroph demonstrates [***] grams/liter succinic acid, and then must cease funding/support within 30 days; the original Section 13.9 non-compete remains excepted by this proviso.\",\"entities\":[\"Cargill, Incorporated\",\"BioAmber S.A.S.\",\"Development Agreement dated April 15, 2010\"],\"evidence\":[{\"message_id\":\"doc-31d8d377708deec6\",\"quote\":\"13.9 Bioamber Non-Compete Commitment. Bioamber will not itself or with or through third parties engage in the development of biocatalysts  other than E. coli for the production of succinic acid or salts thereof, except for the development activities under the terms and conditions  of this Development Agreement.\",\"why\":\"This is the original non-compete restriction in the Development Agreement.\"},{\"message_id\":\"doc-42735279e510866d\",\"quote\":\"A. Section 13.9 of the Development Agreement is amended to add the following at the end of the Section:   \\\"Notwithstanding the above, Bioamber may fund the BRI Project up until the Methylotroph (or re-engineered Methylotroph) demonstrates  the ability to produce succinic acid (or salts thereof) from any feedstock at a concentration of [***] grams/liter succinic acid (or salts thereof).  Within thirty (30) days of the Methylotroph (or re-engineered Methylotroph) demonstrating such production levels of succinic acid, Bioamber will  cease any further funding and/or other support for the BRI Project. Further Bioamber will require that any unexpended funds received from  Bioamber be utilized for a project other than the BRI Project.\",\"why\":\"This later amendment adds a continuing exception to Section 13.9 for the BRI Project.\"}]},{\"title\":\"Development Agreement Section 13.10 scale-up exception and CB1 conversion obligation\",\"conclusion\":\"As of the 2011 amendments, Section 13.10 permits BioAmber to conduct the Scale-up and Production Project notwithstanding Section 13.9, conditioned on converting the Pomacle demonstration facility and the Sarnia Plant to CB1 only; this added exception and condition remains in force.\",\"entities\":[\"Cargill, Incorporated\",\"BioAmber S.A.S.\",\"Development Agreement dated April 15, 2010\"],\"evidence\":[{\"message_id\":\"doc-31d8d377708deec6\",\"quote\":\"13.9 Bioamber Non-Compete Commitment. Bioamber will not itself or with or through third parties engage in the development of biocatalysts  other than E. coli for the production of succinic acid or salts thereof, except for the development activities under the terms and conditions  of this Development Agreement.\",\"why\":\"This is the original non-compete restriction that Section 13.10 is stated to override.\"},{\"message_id\":\"doc-42735279e510866d\",\"quote\":\"13.10 Notwithstanding the provisions of section 13.9, Bioamber may conduct the Scale-up and Production Project, subject to Bioamber hereby  agreeing to convert the demonstration-scale Pomacle France succinic acid production facility and the Sarnia Plant to solely utilize CB1 as the  biocatalyst for the production of succinic acid (and/or salts thereof).\",\"why\":\"This later-added section creates a lasting exception to Section 13.9 and adds the CB1 conversion condition.\"}]}],\"need_more\":[\"Commercial License Agreement effective April 15, 2010 Section 5.9\",\"Any later amendment restoring Development Agreement Section 13.9 or 13.10\",\"Any later amendment to Development Agreement Section 2.2 after September 30, 2011\"]}"
+}

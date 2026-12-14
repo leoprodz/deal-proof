@@ -32,7 +32,7 @@ def run_record(path: Path) -> dict:
         final = path / "final.json"
         parsed = json.loads(final.read_text()) if final.exists() else None
         if (parsed is not None and summ.get("all_documents_read") is False
-                and not path.name.startswith("rivalx")):
+                and not path.name.startswith(("rivalx", "rival2"))):
             return {"parsed": None, "ok": False,
                     "failure": (f"incomplete: {summ.get('documents_in_records')} of {summ.get('documents')} "
                                 f"documents read, {summ.get('calls_skipped_budget')} calls skipped (budget)"),

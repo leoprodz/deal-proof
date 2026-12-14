@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g020r1",
+ "usage": {
+  "prompt_tokens": 75335,
+  "completion_tokens": 194,
+  "total_tokens": 75529,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 152
+  }
+ },
+ "seconds": 7.23,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Fusion Pharmaceuticals CPDC Supply Agreement amendment\", \"Accuray Siemens Strategic Alliance Agreement\", \"Adaptimmune MD Anderson Study Order amendment\"]}"
+}
