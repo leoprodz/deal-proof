@@ -1,4 +1,7 @@
-"""Score every saved run offline and print one table row per arm and repeat (no model calls)."""
+"""Score every saved run offline and print one table row per arm and repeat (no model calls).
+
+Usage: python scripts/calibration_table.py [results-folder-name]   (default calibrate-20261213)
+"""
 
 from __future__ import annotations
 
@@ -11,7 +14,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from segundo_lector import calibrate
 
-BASE = ROOT / "results" / "calibrate-20261213"
+BASE = ROOT / "results" / (sys.argv[1] if len(sys.argv) > 1 else "calibrate-20261213")
 
 
 def main() -> None:

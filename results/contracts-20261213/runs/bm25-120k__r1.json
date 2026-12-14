@@ -1,0 +1,24 @@
+{
+  "text": "{\"findings\": [\n  {\"title\": \"Premier entity name and notice address conflict between two agreements\",\n    \"risk\": \"One agreement identifies the counterparty as Premier Nutrition Company, LLC at 1222 67th Street, Suite 210, Emeryville, while another requires insurance certificates to name Premier Nutrition Corporation at 5905 Christie Avenue, Emeryville. If the certificate follows that instruction literally, it may name a different legal entity and address than the contracting party, which can undermine the additional-insured protection and itself constitute a breach of the insurance provision.\",\n    \"confidence\": 0.45,\n    \"evidence\": [\n      {\"message_id\": \"doc-393d0738297a460a\",\n        \"quote\": \"Premier Nutrition Company, LLC, a Delaware limited liability company with its headquarters located at 1222 67th Street, Suite 210, Emeryville, CA 94608\",\n        \"why\": \"This is how the buyer/contracting entity is identified in the master supply agreement.\"},\n      {\"message_id\": \"doc-9bfc2a93253918d0\",\n        \"quote\": \"Certificate holder language must read: Premier Nutrition Corporation 5905 Christie Avenue Emeryville, CA 94608\",\n        \"why\": \"This mandates a different entity name and a different address for the certificate holder, and the same agreement makes failure to provide the certificate a breach.\"}\n    ]}\n]}",
+  "usage": {
+    "prompt_tokens": 118901,
+    "completion_tokens": 8855,
+    "total_tokens": 127756,
+    "prompt_tokens_details": {
+      "cached_tokens": 118784
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8554
+    }
+  },
+  "seconds": 167.01,
+  "cost_notional": 0.016318,
+  "arm": "bm25-120k",
+  "context_chars": 550625,
+  "label": "bm25-120k",
+  "repeat": 1,
+  "started_utc": "2026-12-14T01:05:13Z",
+  "events": [],
+  "effort": "high",
+  "max_tokens": 32000
+}

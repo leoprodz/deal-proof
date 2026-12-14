@@ -126,28 +126,6 @@
     ]
   },
   {
-    "run": "bm25-64k__r1",
-    "calls": 1,
-    "failed_calls": 1,
-    "prompt_tokens": 0,
-    "seconds": 0,
-    "caught": null,
-    "half_caught": null,
-    "decoy_false_alarms": null,
-    "other_findings": null,
-    "quotes_valid": null,
-    "quotes_total": null,
-    "findings": null,
-    "caught_keys": null,
-    "half_keys": null,
-    "by_distance": null,
-    "events": [
-      "hang/timeout 1 (TimeoutError) attempt 1",
-      "HTTP 429 attempt 2: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us",
-      "hang/timeout 2 (TimeoutError) attempt 3"
-    ]
-  },
-  {
     "run": "bm25-64k__r2",
     "calls": 1,
     "failed_calls": 0,
@@ -433,5 +411,165 @@
       }
     },
     "events": []
+  },
+  {
+    "run": "lawyer-128k__r0",
+    "calls": 1,
+    "failed_calls": 0,
+    "prompt_tokens": 117883,
+    "seconds": 235.5,
+    "caught": 0,
+    "half_caught": 0,
+    "decoy_false_alarms": 0,
+    "other_findings": 6,
+    "quotes_valid": 14,
+    "quotes_total": 14,
+    "findings": 6,
+    "caught_keys": [],
+    "half_keys": [],
+    "by_distance": {
+      "400K-800K": {
+        "pairs": 3,
+        "caught": 0
+      },
+      "800K-1.2M": {
+        "pairs": 5,
+        "caught": 0
+      },
+      "1.2M+": {
+        "pairs": 4,
+        "caught": 0
+      }
+    },
+    "events": [
+      "HTTP 429 attempt 1: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us",
+      "HTTP 429 attempt 2: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us",
+      "HTTP 429 attempt 3: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us",
+      "HTTP 429 attempt 4: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us",
+      "HTTP 429 attempt 5: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/us"
+    ]
+  },
+  {
+    "run": "lawyer-128k__r2",
+    "calls": 1,
+    "failed_calls": 0,
+    "prompt_tokens": 117883,
+    "seconds": 146.8,
+    "caught": 0,
+    "half_caught": 0,
+    "decoy_false_alarms": 0,
+    "other_findings": 7,
+    "quotes_valid": 16,
+    "quotes_total": 17,
+    "findings": 7,
+    "caught_keys": [],
+    "half_keys": [],
+    "by_distance": {
+      "400K-800K": {
+        "pairs": 3,
+        "caught": 0
+      },
+      "800K-1.2M": {
+        "pairs": 5,
+        "caught": 0
+      },
+      "1.2M+": {
+        "pairs": 4,
+        "caught": 0
+      }
+    },
+    "events": [
+      "hang/timeout 1 (TimeoutError) attempt 1"
+    ]
+  },
+  {
+    "run": "facts-120k__r0",
+    "calls": 22,
+    "failed_calls": 10,
+    "prompt_tokens": 1333649,
+    "seconds": 1398.0,
+    "caught": 0,
+    "half_caught": 0,
+    "decoy_false_alarms": 0,
+    "other_findings": 6,
+    "quotes_valid": 16,
+    "quotes_total": 16,
+    "findings": 6,
+    "caught_keys": [],
+    "half_keys": [],
+    "by_distance": {
+      "400K-800K": {
+        "pairs": 3,
+        "caught": 0
+      },
+      "800K-1.2M": {
+        "pairs": 5,
+        "caught": 0
+      },
+      "1.2M+": {
+        "pairs": 4,
+        "caught": 0
+      }
+    },
+    "events": [
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2"
+    ]
+  },
+  {
+    "run": "facts-120k__r1",
+    "calls": 10,
+    "failed_calls": 3,
+    "prompt_tokens": 856335,
+    "seconds": 916.9,
+    "caught": 0,
+    "half_caught": 0,
+    "decoy_false_alarms": 0,
+    "other_findings": 0,
+    "quotes_valid": 0,
+    "quotes_total": 0,
+    "findings": 0,
+    "caught_keys": [],
+    "half_keys": [],
+    "by_distance": {
+      "400K-800K": {
+        "pairs": 3,
+        "caught": 0
+      },
+      "800K-1.2M": {
+        "pairs": 5,
+        "caught": 0
+      },
+      "1.2M+": {
+        "pairs": 4,
+        "caught": 0
+      }
+    },
+    "events": [
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2",
+      "hang/timeout 1 (TimeoutError) attempt 1",
+      "hang/timeout 2 (TimeoutError) attempt 2"
+    ]
   }
 ]

@@ -1,0 +1,177 @@
+{
+  "cumulative_union": [
+    {
+      "caught": 12,
+      "caught_keys": [
+        "assignment-consent-vs-subcontract",
+        "change-of-control-vs-revenue-share",
+        "debt-covenant-vs-forecast",
+        "exclusive-supplier-vs-second-supplier",
+        "guarantee-expiry-vs-longer-obligation",
+        "insurance-lapse-vs-incident",
+        "liability-cap-vs-exposure",
+        "license-expiry-vs-reliance",
+        "most-favored-price-vs-lower-quote",
+        "payment-vs-officer-owns-vendor",
+        "permit-expiry-vs-contract-requires-permit",
+        "price-floor-vs-sale-below"
+      ],
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 24,
+      "quotes_valid": 24,
+      "reads": 1
+    },
+    {
+      "caught": 12,
+      "caught_keys": [
+        "assignment-consent-vs-subcontract",
+        "change-of-control-vs-revenue-share",
+        "debt-covenant-vs-forecast",
+        "exclusive-supplier-vs-second-supplier",
+        "guarantee-expiry-vs-longer-obligation",
+        "insurance-lapse-vs-incident",
+        "liability-cap-vs-exposure",
+        "license-expiry-vs-reliance",
+        "most-favored-price-vs-lower-quote",
+        "payment-vs-officer-owns-vendor",
+        "permit-expiry-vs-contract-requires-permit",
+        "price-floor-vs-sale-below"
+      ],
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 48,
+      "quotes_valid": 48,
+      "reads": 2
+    },
+    {
+      "caught": 12,
+      "caught_keys": [
+        "assignment-consent-vs-subcontract",
+        "change-of-control-vs-revenue-share",
+        "debt-covenant-vs-forecast",
+        "exclusive-supplier-vs-second-supplier",
+        "guarantee-expiry-vs-longer-obligation",
+        "insurance-lapse-vs-incident",
+        "liability-cap-vs-exposure",
+        "license-expiry-vs-reliance",
+        "most-favored-price-vs-lower-quote",
+        "payment-vs-officer-owns-vendor",
+        "permit-expiry-vs-contract-requires-permit",
+        "price-floor-vs-sale-below"
+      ],
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 72,
+      "quotes_valid": 72,
+      "reads": 3
+    },
+    {
+      "caught": 12,
+      "caught_keys": [
+        "assignment-consent-vs-subcontract",
+        "change-of-control-vs-revenue-share",
+        "debt-covenant-vs-forecast",
+        "exclusive-supplier-vs-second-supplier",
+        "guarantee-expiry-vs-longer-obligation",
+        "insurance-lapse-vs-incident",
+        "liability-cap-vs-exposure",
+        "license-expiry-vs-reliance",
+        "most-favored-price-vs-lower-quote",
+        "payment-vs-officer-owns-vendor",
+        "permit-expiry-vs-contract-requires-permit",
+        "price-floor-vs-sale-below"
+      ],
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 94,
+      "quotes_valid": 94,
+      "reads": 4
+    },
+    {
+      "caught": 12,
+      "caught_keys": [
+        "assignment-consent-vs-subcontract",
+        "change-of-control-vs-revenue-share",
+        "debt-covenant-vs-forecast",
+        "exclusive-supplier-vs-second-supplier",
+        "guarantee-expiry-vs-longer-obligation",
+        "insurance-lapse-vs-incident",
+        "liability-cap-vs-exposure",
+        "license-expiry-vs-reliance",
+        "most-favored-price-vs-lower-quote",
+        "payment-vs-officer-owns-vendor",
+        "permit-expiry-vs-contract-requires-permit",
+        "price-floor-vs-sale-below"
+      ],
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 118,
+      "quotes_valid": 118,
+      "reads": 5
+    }
+  ],
+  "merged_findings": 12,
+  "merged_findings_by_reads_found": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 11
+  },
+  "per_read": [
+    {
+      "caught": 12,
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 24,
+      "quotes_valid": 24
+    },
+    {
+      "caught": 12,
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 24,
+      "quotes_valid": 24
+    },
+    {
+      "caught": 12,
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 24,
+      "quotes_valid": 24
+    },
+    {
+      "caught": 11,
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 22,
+      "quotes_valid": 22
+    },
+    {
+      "caught": 12,
+      "decoy_false_alarms": 0,
+      "half_caught": 0,
+      "other_findings": 0,
+      "quotes_total": 24,
+      "quotes_valid": 24
+    }
+  ],
+  "union": {
+    "caught": 12,
+    "decoy_false_alarms": 0,
+    "half_caught": 0,
+    "other_findings": 0,
+    "quotes_total": 24,
+    "quotes_valid": 24
+  }
+}

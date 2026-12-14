@@ -26,7 +26,7 @@ from segundo_lector.calibrate import items_from_text
 
 DEFAULT_ROOM = ROOT / "results" / "calibrate-20261213" / "room"
 DEFAULT_OUT = ROOT / "results" / "calibrate-20261213" / "runs"
-TIMEOUT = 600
+TIMEOUT = 900
 MAX_TOKENS = 32000
 EFFORT = "high"
 
@@ -56,7 +56,7 @@ def chat_once(messages: list[dict]) -> dict:
 def call(messages: list[dict], events: list[str]) -> dict:
     """Backoff on 429/5xx; on a client timeout retry once, then record the hang."""
     delay, timeouts = 20, 0
-    for attempt in range(12):
+    for attempt in range(30):
         ok, line = pricing_is_free()
         if not ok:
             raise SystemExit(f"PRICING NOT FREE, stopping: {line}")
@@ -67,6 +67,8 @@ def call(messages: list[dict], events: list[str]) -> dict:
             events.append(f"HTTP {error.code} attempt {attempt + 1}: {detail}")
             if error.code != 429 and error.code < 500:
                 raise
+            if error.code == 429:
+                delay = 60
         except (TimeoutError, urllib.error.URLError, OSError) as error:
             timeouts += 1
             events.append(f"hang/timeout {timeouts} ({type(error).__name__}) attempt {attempt + 1}")
@@ -74,8 +76,11 @@ def call(messages: list[dict], events: list[str]) -> dict:
                 raise
         print(f"  retry in {delay}s: {events[-1]}", flush=True)
         time.sleep(delay)
-        delay = min(delay * 2, 240)
-    raise RuntimeError("gave up after 12 attempts")
+        if events[-1].startswith("HTTP 429"):
+            delay = 60
+        else:
+            delay = min(delay * 2, 240)
+    raise RuntimeError("gave up after 30 attempts")
 
 
 def run_one(label: str, rep: int, messages: list[dict], out: Path, meta: dict) -> None:
@@ -125,12 +130,14 @@ def cmd_tokens(args) -> None:
                       "msg_chars_per_token": round(len(text) / tokens, 4)}))
 
 
-def arm_contexts(room_text: str, cpt: dict[str, float]) -> dict[str, tuple[str, str]]:
+def arm_contexts(room_text: str, cpt: dict[str, float],
+                 bm25_tokens: int = 120_000) -> dict[str, tuple[str, str]]:
     """label -> (context text, task text)."""
     items = items_from_text(room_text)
     chunks = seeded.header_chunks(items)
     arms = {"full": (room_text, seeded.REVIEW_TASK), "desk": (room_text, DESK_TASK)}
-    for name, tok, query in (("bm25-64k", 64_000, seeded.REVIEW_TASK),
+    for name, tok, query in (("bm25-120k", bm25_tokens, seeded.REVIEW_TASK),
+                             ("bm25-64k", 64_000, seeded.REVIEW_TASK),
                              ("bm25-128k", 128_000, seeded.REVIEW_TASK),
                              ("lawyer-128k", 128_000, seeded.LAWYER_QUERY)):
         chosen = seeded.retrieval_window(chunks, query, tok, cpt)
@@ -143,8 +150,10 @@ def cmd_run(args) -> None:
     cpt = manifest["chars_per_token_assumed"]
     room_text = (args.room_dir / "room-after.txt").read_text(encoding="utf-8")
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    arms = arm_contexts(room_text, cpt)
-    plan = [("full", 0), ("full", 1), ("full", 2), ("full", 3), ("full", 4),
+    if args.msg_cpt:
+        cpt = {**cpt, "MSG": args.msg_cpt, "DOC": args.msg_cpt}
+    arms = arm_contexts(room_text, cpt, args.bm25_tokens)
+    plan = [("full", n) for n in range(5)] + [("bm25-120k", n) for n in range(3)] if args.plan == "contracts" else [("full", 0), ("full", 1), ("full", 2), ("full", 3), ("full", 4),
             ("bm25-64k", 0), ("bm25-128k", 0), ("lawyer-128k", 0),
             ("bm25-64k", 1), ("bm25-128k", 1), ("lawyer-128k", 1),
             ("bm25-64k", 2), ("bm25-128k", 2), ("lawyer-128k", 2), ("chunked-120k", 0)]
@@ -208,6 +217,9 @@ if __name__ == "__main__":
     ap.add_argument("cmd", choices=["tokens", "run", "chunk", "merge"])
     ap.add_argument("--window", type=int, default=0)
     ap.add_argument("--only")
+    ap.add_argument("--plan", default="enron", choices=["enron", "contracts"])
+    ap.add_argument("--bm25-tokens", type=int, default=120_000)
+    ap.add_argument("--msg-cpt", type=float, default=0.0, help="override chars per token for retrieval")
     ap.add_argument("--room-dir", type=Path, default=DEFAULT_ROOM)
     ap.add_argument("--out-dir", type=Path, default=DEFAULT_OUT)
     a = ap.parse_args()

@@ -1,0 +1,26 @@
+{
+  "text": "{\"findings\": []}",
+  "usage": {
+    "prompt_tokens": 118901,
+    "completion_tokens": 1806,
+    "total_tokens": 120707,
+    "prompt_tokens_details": {
+      "cached_tokens": 118784
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1798
+    }
+  },
+  "seconds": 36.3,
+  "cost_notional": 0.012793,
+  "arm": "bm25-120k",
+  "context_chars": 550625,
+  "label": "bm25-120k",
+  "repeat": 0,
+  "started_utc": "2026-12-14T00:49:16Z",
+  "events": [
+    "hang/timeout 1 (TimeoutError) attempt 1"
+  ],
+  "effort": "high",
+  "max_tokens": 32000
+}

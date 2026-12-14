@@ -1,6 +1,8 @@
 # Deal Proof
 
-**What did the review miss?**
+**Know how much a review can miss.**
+
+[Landing page](https://deal-proof-production.up.railway.app/) | [35-second demo video](https://deal-proof-production.up.railway.app/demo.mp4)
 
 Nobody can read the whole data room before the deadline. Whoever signs off still answers for what was in it.
 
@@ -8,13 +10,38 @@ Paste the room into a chat and you get findings, with no way to know what was mi
 
 **Who it is for.** Whoever has to sign off on a data room that nobody could read in full. Deal counsel, a diligence lead, a corp-dev head. This is a guess about who needs it. We have not interviewed anyone.
 
-**Why it needs the whole room in one request.** Each planted risk lives in two places, far apart. It only exists when both emails are read together, and the two sit between 491,836 and 1,953,276 tokens apart. A search step has to decide what to fetch before anything has been read. A reader that takes the room in pieces never has both halves on the table. [SubQ Savant](https://subq.ai) takes the whole room, 2,495,312 tokens, in one request. On the same room, search first with a 64K window caught 0 of 12, in each of the two runs that returned an answer. With a 128K window it also caught 0 of 12, in each of three runs. In practice the two windows held 57,509 and 115,472 tokens.
+**Why it puts the whole room in one request.** Each planted risk lives in two places, far apart. Neither email states the risk on its own, and the risk only shows when both are read together. In the first room the two sit between 491,836 and 1,953,276 tokens apart. [SubQ Savant](https://subq.ai) takes the whole room in one request: 2,495,312 tokens for the first room and 2,038,265 for the second. We then ran short-context methods on the same rooms. This is what we measured, planted-risk recall (how many planted risks each read caught):
 
-**What a chat window would not give you.** A score for every read (planted risks caught), a merged result over several reads, decoys to catch a reader that flags anything unusual, and a code check of every quote.
+- First room: five whole-room reads caught 0, 7, 0, 8 and 8 of 12. Search first, in windows of 57,509 and 115,472 tokens, caught 0 of 12 in every run that answered.
+- Second room (166 contracts): five whole-room reads caught 12, 12, 12, 11 and 12 of 12. Search first, in a window of 118,901 tokens, caught 0 of 12 in all 3 runs.
+- We tried reading the first room in pieces of about 120K tokens and merging notes. That arm did not finish, so it has no result. See the table below.
 
-## The result: five reads of one room
+Token counts in this README are API-reported prompt tokens: the room plus the instructions.
 
-The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails. The same prompt was sent five times. Every read was one request.
+**What a chat window would not give you.** A score for every read (planted risks caught), a merged result over several reads, decoys that count the lone halves a read flags, and a code check of every quote.
+
+## What you can run today
+
+Point Deal Proof at any folder of `.txt`, `.md` and `.eml` files (subfolders are included). Each file is one item, in sorted path order. The room must be at least about 30,000 tokens, or the tool refuses it. The planted halves are kept at least 15 percent of the room apart (at most 400,000 tokens), and the manifest records the distance of every pair. Use `--pairs`, `--decoys` and `--seed` to change the plan.
+
+Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
+
+```
+uv sync --extra dev
+uv run deal-proof calibrate build --docs path/to/your/folder --out-dir results/mine/room
+uv run deal-proof calibrate reads --reads 5 --room-dir results/mine/room --out-dir results/mine/reads
+uv run deal-proof calibrate score --manifest results/mine/room/manifest.json --room results/mine/room/room-after.txt results/mine/reads/read-*.json
+```
+
+The first command writes a copy of your room with the planted items in it, plus `manifest.json` and `pairs.md`. Your files are not changed. The second command needs a SubQ API key (put `SUBQ_API_KEY=...` in the environment, or in a `.env` file in the repository root, see `.env.example`). It sends the whole room, so check the price of the model first. The key is never printed or written. The third command scores saved reads offline and makes no model call.
+
+Planted items are short fictional emails, so they do not match the style of your files. They test whether a read connects two distant items, not whether it could spot a disguised one.
+
+Tests and lint: `uv run --extra dev pytest -q` and `uv run --extra dev ruff check .`.
+
+## First room: five reads
+
+The room is 2,495,312 prompt tokens: 6,117 real emails from a public dataset, one regulator report and 30 planted emails. The same prompt was sent five times. Every read was one request.
 
 | Read | Prompt tokens | Seconds | Planted risks caught | Merged so far | Decoys flagged |
 |---|---|---|---|---|---|
@@ -24,39 +51,63 @@ The room is 2,495,312 tokens: 6,117 real emails from a public dataset, one regul
 | 4 | 2,495,312 | 100 | 8 of 12 | 11 of 12 | 0 of 6 |
 | 5 | 2,495,312 | 155 | 8 of 12 | 11 of 12 | 0 of 6 |
 
-Two of the five reads caught none of the planted risks. They still returned findings (6 and 3) about real items in the room. One planted risk was never caught in five reads.
+Two of the five reads caught none of the planted risks. They still returned findings (6 and 3) about real items in the room. One planted risk was never caught in five reads. Merged: 11 of 12.
 
-The search arms, same room, same prompt, same scoring:
+## Second room: 166 public contracts
 
-| Arm | Runs with an answer | Prompt tokens | Planted risks caught | Decoys flagged |
-|---|---|---|---|---|
-| Search first, 64K window (BM25) | 2 of 3 | 57,509 | 0 of 12 in each run | 0 of 6 |
-| Search first, 128K window (BM25) | 3 of 3 | 115,472 | 0 of 12 in each run | 0 of 6 |
+A second test room made of 166 real commercial contracts from the Contract Understanding Atticus Dataset (CUAD v1, The Atticus Project), taken from public SEC EDGAR filings, plus 30 planted fictional emails. Same prompt, scorer and seed as the first room. Five whole-room reads, each one request of 2,038,265 prompt tokens.
 
-The search arms did return findings, 5 to 7 per run, about real items in the room. None cited a planted email.
+| Read | Planted risks caught | Merged so far | Decoys flagged |
+|---|---|---|---|
+| 1 | 12 of 12 | 12 of 12 | 0 of 6 |
+| 2 | 12 of 12 | 12 of 12 | 0 of 6 |
+| 3 | 12 of 12 | 12 of 12 | 0 of 6 |
+| 4 | 11 of 12 | 12 of 12 | 0 of 6 |
+| 5 | 12 of 12 | 12 of 12 | 0 of 6 |
 
-All numbers come from the files in `results/calibrate-20261213/`. The model is sampled, so a rerun gives different counts.
+Read 4 missed the change-of-control pair, which the other four caught. Every finding in every read was about a planted pair. No read returned a finding about a real contract.
+
+Search first (keyword search, a window of 118,901 prompt tokens, same prompt), three runs: 0 of 12 in each, with 0 of 6 decoys flagged. Two runs returned no findings and one returned one finding about a real contract.
+
+**Caveat.** The planted emails are the only emails among the contracts, so they stand out by format. This is an easier test than the first room. The numbers say nothing about finding risks that are not marked by their format. The planted risks are fictional, and we did not score real findings.
+
+The raw responses are shipped in `results/contracts-20261213/runs/` and `results/contracts-20261213/reads/`. They quote only public contracts and our fictional emails. `table.json` and `reads-merged.json` in the same folder have the scores. You can rescore them offline with the `calibrate score` command above and `results/contracts-20261213/room/manifest.json`.
+
+## Whole room in one request vs short-context methods
+
+Same prompt, same scorer, same seed. "Caught" is planted-risk recall: planted risks caught out of 12. Prompt tokens are API-reported.
+
+| Room | Method | Prompt tokens | Runs that answered | Planted risks caught, per run | Decoys flagged |
+|---|---|---|---|---|---|
+| First (emails and a report) | Whole room, one request | 2,495,312 | 5 | 0, 7, 0, 8, 8 of 12 (merged 11 of 12) | 0 of 6 |
+| First | Plain keyword search (BM25), 64K window | 57,509 | 2 of 3 | 0, 0 of 12 | 0 of 6 |
+| First | Plain keyword search (BM25), 128K window | 115,472 | 3 of 3 | 0, 0, 0 of 12 | 0 of 6 |
+| First | Keyword search with hand-written legal risk words, 128K window | 117,883 | 2 of 3 | 0, 0 of 12 | 0 of 6 |
+| Second (166 contracts) | Whole room, one request | 2,038,265 | 5 | 12, 12, 12, 11, 12 of 12 (merged 12 of 12) | 0 of 6 |
+| Second | Search first (BM25) | 118,901 | 3 of 3 | 0, 0, 0 of 12 | 0 of 6 |
+
+The "64K" and "128K" labels are the windows we aimed for. Our character-per-token estimate was too high, so the windows held the real token counts shown.
+
+Keyword search is one short-context method. The table does not cover iterative or entity-aware retrieval. Nor does it compare cost or total compute: the whole-room reads sent far more tokens per request (see the prompt-token column).
+
+Unfinished arms, with counts. They have no result and are not zeros:
+
+- Reading the first room in pieces of about 120K tokens, then merging notes (facts-120k). First run (high reasoning effort): 21 windows, 3 returned notes, 8 returned empty text because the model spent its whole 16,000-token output cap on reasoning, 10 timed out. The notes held 2 of the 24 planted halves and no pair with both halves, and the merge step caught 0 of 12. That 0 mostly shows the arm failing to run. Second run (low effort, 3 requests at a time): stopped at our time limit with 10 of 21 windows recorded, 4 with notes, 3 with empty text, 3 timed out, the rest not finished. No merge step ran. There is no result for this arm.
+- An earlier read-in-pieces attempt: 7 of 21 windows returned, no merge step ran.
+- Keyword search runs without an answer: one 64K run (error), one hand-written-risk-words run (rate limit, 7 attempts).
 
 ## How the planting works
 
 1. Code takes the room (emails and documents, in date order) and a fixed seed, 20261213. No model is involved in planting.
-2. It writes 12 risks, each split across two emails. Each half is harmless alone: for example one email says liability is limited to $2,000,000, and another, 790,332 tokens away, says a single outage could cost about $20,000,000.
-3. It also plants 6 decoys, which are one half only, with nothing to pair with. A reader that flags a decoy flags anything unusual.
-4. The halves of a pair are placed at least 400,000 tokens apart.
+2. It writes 12 risks, each split across two emails. Neither half states the risk on its own: for example one email says liability is limited to $2,000,000, and another, 790,332 tokens away, says a single outage could cost about $20,000,000.
+3. It also plants 6 decoys, which are one half only, with nothing to pair with. We count how many a read flags.
+4. The halves of a pair are placed at least 400,000 tokens apart (in the second room, at least 15 percent of the room).
 5. All names and companies in planted emails are fictional, and their addresses end in `.example`.
 6. A planted risk counts as caught only if one finding carries code-verified exact quotes from both of its emails. Code checks every quote against the room, exactly.
 
-`results/calibrate-20261213/pairs.md` lists every pair, with positions and the full text of the planted emails.
+`results/calibrate-20261213/pairs.md` lists every pair of the first room, with positions and the full text of the planted emails.
 
-## How to run
-
-Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
-
-```
-uv sync --extra dev
-uv run deal-proof --help
-uv run --extra dev pytest -q
-```
+## Reproduce the first room
 
 ### 1. Get the test room
 
@@ -89,46 +140,26 @@ This writes `room-before.txt`, `room-after.txt`, `manifest.json` and `seeded-ema
 
 ### 3. Read the room and score it
 
-You need a SubQ API key. Put `SUBQ_API_KEY=...` in the environment, or in a file named `.env` in the repository root (see `.env.example`). The key is never printed or written. Check the current price of the model before you run: one read sends about 2.5 million tokens.
-
 ```
 uv run deal-proof calibrate reads --reads 5 --room-dir results/calibrate/room --out-dir results/calibrate/reads
 ```
 
-This runs five whole-room reads, saves each response, and prints the score of each read and the merged score for 1 to 5 reads.
-
-### 4. Score saved reads offline
-
-Scoring makes no model call:
+This runs five whole-room reads, saves each response, and prints the score of each read and the merged score for 1 to 5 reads. Score saved reads offline:
 
 ```
 uv run deal-proof calibrate score --manifest results/calibrate/room/manifest.json --room results/calibrate/room/room-after.txt results/calibrate/reads/read-*.json
 uv run deal-proof calibrate reads --manifest results/calibrate/room/manifest.json --room results/calibrate/room/room-after.txt results/calibrate/reads/read-*.json
 ```
 
-The raw responses we scored quote real emails from the dataset, so they are not shipped here. What is shipped is the scored result, see below.
+The raw responses for the first room quote real emails from the dataset, so they are not shipped. What is shipped is the scored result, see below.
 
-## Use it on your own folder
+## Second room: source and licence
 
-Point Deal Proof at any folder of `.txt`, `.md` and `.eml` files (subfolders are included). Each file is one item, in sorted path order. The room must be at least about 30,000 tokens, or the tool refuses it. The planted halves are kept at least 15 percent of the room apart (at most 400,000 tokens), and the manifest records the distance of every pair. Use `--pairs`, `--decoys` and `--seed` to change the plan.
-
-```
-uv run deal-proof calibrate build --docs path/to/your/folder --out-dir results/mine/room
-uv run deal-proof calibrate reads --reads 5 --room-dir results/mine/room --out-dir results/mine/reads
-uv run deal-proof calibrate score --manifest results/mine/room/manifest.json --room results/mine/room/room-after.txt results/mine/reads/read-*.json
-```
-
-The first command writes a copy of your room with the planted items in it, plus `manifest.json` and `pairs.md`. Your files are not changed. The second step needs the SubQ API key and sends the whole room, so check the price first. Planted items are short fictional emails, so they do not match the style of your files. They test whether a read connects two distant items, not whether it could spot a disguised one.
-
-## Second room: public contracts
-
-A second test room made of 166 real commercial contracts from the Contract Understanding Atticus Dataset (CUAD v1, The Atticus Project): contracts taken from public SEC EDGAR filings. It is about 2.4 million tokens by our estimate, plus 30 planted fictional emails.
+The API reported 2,038,265 prompt tokens for the contracts room, fewer than our chars/4 estimate.
 
 Licence: CUAD is licensed under CC BY 4.0. The dataset's own README says: "CUAD is licensed under the Creative Commons Attribution 4.0 (CC BY 4.0) license and free to the public for commercial and non-commercial use." It also says: "We make no representations or warranties regarding the license status of the underlying contracts, which are publicly available and downloadable from EDGAR." Source: https://zenodo.org/records/4595826 (licence text: https://creativecommons.org/licenses/by/4.0/legalcode).
 
-Attribution: Contract Understanding Atticus Dataset (CUAD) v1, The Atticus Project, https://doi.org/10.5281/zenodo.4595826, CC BY 4.0. We selected 166 contracts, normalised line endings and added a header line to each item. The planted emails are ours.
-
-Results are pending: the model reads of this room have not been run yet. `results/contracts-20261213/` has the manifest, `pairs.md` and the list of files used. `scripts/build_contract_room.py` rebuilds the same selection from the Zenodo download.
+Attribution: Contract Understanding Atticus Dataset (CUAD) v1, The Atticus Project, https://doi.org/10.5281/zenodo.4595826, CC BY 4.0. We selected 166 contracts, normalised line endings and added a header line to each item. The planted emails are ours. `results/contracts-20261213/files-used.txt` lists the files, and `scripts/build_contract_room.py` builds the folder.
 
 ## Results files
 
@@ -141,21 +172,21 @@ In `results/calibrate-20261213/`:
 - `reads-merged.json`: the five full-room reads scored one by one and merged, in the order they ran.
 - `runs-scored/`: one file per run with only the score and the text of findings about planted risks. No text from real emails.
 
+In `results/contracts-20261213/`: `table.json`, `reads-merged.json`, `files-used.txt`, `runs/` and `reads/` (raw responses), and `room/manifest.json` and `room/pairs.md`.
+
 `room-before.txt` and `room-after.txt` are rebuilt by `calibrate build`. Their sha256 values are in `manifest.json`.
 
 ## Limits
 
 - We have not tested this with a deal team. The person described above is a hypothesis.
+- The score is planted-risk recall. It does not measure how many real risks a review misses, and we have not shown that one predicts the other.
 - The planted emails are written by us and name fictional companies, so they are not camouflaged the way a real risk is. Catching one shows the read connected two distant items. It does not show the read finds every real risk.
+- A finding must quote both planted emails to count, so a correct finding worded differently would not be scored.
 - The real findings in the room were not scored against a ground truth.
-- One room, five reads. The model is sampled, so a rerun gives different counts.
-- One planted risk was never caught in five reads.
+- Two rooms, five whole-room reads each. The model is sampled, so a rerun gives different counts. The search arms ran two or three times each, so their counts are indicative only.
+- Token distance is not the same as retrieval difficulty. We did not test whether names or agreement references would let a retrieval step find both halves.
+- The first room's raw responses are not shipped, to keep real people out of the repository. You cannot rescore those reads without rerunning them. You can check the scored files and the manifest. The second room's raw responses are shipped.
 - The Enron emails are a public test case, not a client. The room is not a real transaction.
-- The search arms ran two or three times each, not five, so their counts are indicative only. One 64K run returned an error and has no score.
-- Two more arms were planned and did not finish, so we report no result for them: a search with a list of risk words written to help it, and a read of the room in pieces of about 120K tokens, merged afterwards. The first never got an answer. The second completed only part of its windows. Do not read the 0 of 12 above as a result for the best possible search. It is a result for a plain search on the task text.
-- The windows were meant to be 64K and 128K tokens. Our estimate of characters per token was too high, so they held 57,509 and 115,472 tokens.
-- The token counts are the ones the API reported for the prompt.
-- To keep real people out of the repository, the raw model responses are not shipped. You cannot rescore our reads without rerunning them. You can check the scored files and the manifest.
 - The Python package is still called `segundo_lector` and the old command `sl` still works. Deal Proof is the new name for the same tool.
 - Some commands in the CLI (`scope`, `analyze`, `eval`, `run`, `verify-gold`) come from an earlier version of this project. They are not part of Deal Proof and need files this repository does not ship.
 
