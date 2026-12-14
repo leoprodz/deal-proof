@@ -12,6 +12,8 @@ Deal Proof is document intelligence for a data room: it looks for insight across
 
 Paste the room into a chat and you get findings, with no way to know what was missed. Deal Proof plants known risks in the room first, so every read comes back with a score, and it merges repeated reads to close the gap.
 
+**Why the whole room in one request instead of searching first.** A risk split across four documents only shows when all four are in view. Read in pieces, a model can meet the exception without the notice that revokes it. A search step has to know what to look for, and a notice that revokes an exception does not look like a risk until you have read the exception.
+
 ## Who it is for
 
 Whoever signs the diligence report on a data room that nobody could read in full before the closing deadline: deal counsel, a diligence lead, a corp-dev head.
