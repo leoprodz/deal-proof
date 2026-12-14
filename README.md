@@ -78,7 +78,26 @@ Full results and run logs: `results/`
 
 ## How the 96K reader was built
 
-The comparison reader goes through every document in windows of at most 96K tokens, saves records, searches them by keyword, entity and reference, expands two hops, adjudicates packets of the original documents and reduces to a final answer. Same model, same scoring by code. Its design, exact frozen prompts and budgets are in [docs/rival.md](docs/rival.md), and a per-chain audit of its packets, rebuilt offline from the saved runs, is in [results/heldout-20261214/rival-audit.md](results/heldout-20261214/rival-audit.md). Every exposure it missed was a chain whose four documents never met in one packet.
+The comparison is a retrieval pipeline built to rebuild each chain by its references, with the same model and the same scoring by code. No call sees more than 96K tokens.
+
+1. **Map.** Every document is read, in windows of at most 96K tokens. The model writes one record per document: parties, obligations, amendments, exceptions, revocations and every reference to another document.
+2. **Index, by code.** Keyword search (BM25) over documents and records, plus indexes of parties, contracts and references.
+3. **Rebuild the chains.** From every amendment, side letter, waiver or notice, code walks two hops over shared parties and references and gathers the linked documents into one group.
+4. **Adjudicate.** Each group goes to the model as a packet of the original documents. The model may ask for more documents by search query and read the packet again.
+5. **Verify** (later version). Every finding is checked again in its own packet with the documents it cites and the documents linked to them.
+6. **Reduce** to one answer, scored by the same code as the whole-room read.
+
+What each completed run of this reader used, against one request of 2,065,209 tokens for the whole room:
+
+| 96K reader run | Calls | Input tokens | Output tokens | Minutes |
+|---|---|---|---|---|
+| L1 r0 | 74 | 3,386,102 | 430,118 | 43 |
+| L1 r1 | 71 | 2,831,613 | 379,097 | 48 |
+| L2 r0 | 73 | 2,527,532 | 368,088 | 61 |
+| L2 r0, with a verify step | 101 | 5,168,506 | 523,436 | 55 |
+| L2 r1, with a verify step | 106 | 5,554,344 | 519,433 | 47 |
+
+Limits per run: 6,000,000 input tokens and 45 minutes for the first version (output limit lifted), 9,000,000 input tokens and 60 minutes with the verify step. Prompts and settings were frozen in files before the runs. The full design, the exact prompts and the budgets are in [docs/rival.md](docs/rival.md). A per-chain audit of what its packets held, rebuilt offline from the saved runs, is in [results/heldout-20261214/rival-audit.md](results/heldout-20261214/rival-audit.md). Every exposure it missed was a chain whose four documents never met in one packet.
 
 ## How the planting works
 
