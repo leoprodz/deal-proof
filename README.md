@@ -97,7 +97,7 @@ What each completed run of this reader used, against one request of 2,065,209 to
 | L2 r0, with a verify step | 101 | 5,168,506 | 523,436 | 55 |
 | L2 r1, with a verify step | 106 | 5,554,344 | 519,433 | 47 |
 
-Limits per run: 6,000,000 input tokens and 45 minutes for the first version (output limit lifted), 9,000,000 input tokens and 60 minutes with the verify step. Prompts and settings were frozen in files before the runs. The full design, the exact prompts and the budgets are in [docs/rival.md](docs/rival.md). A per-chain audit of what its packets held, rebuilt offline from the saved runs, is in [results/heldout-20261214/rival-audit.md](results/heldout-20261214/rival-audit.md). Every exposure it missed was a chain whose four documents never met in one packet.
+Limits per run: 6,000,000 input tokens and 45 minutes for the first version (output limit lifted), 9,000,000 input tokens and 60 minutes with the verify step. Prompts and settings were frozen in files before the runs. The full design, the exact prompts and the budgets are in [docs/rival.md](docs/rival.md). A per-chain audit of what its packets held, rebuilt offline from the saved runs, is in [results/heldout-20261214/rival-audit.md](results/heldout-20261214/rival-audit.md). Every exposure it missed was a chain whose four documents never met in one packet. Retrieval was not what failed on the safe chains: across the five runs, the 96K reader had all four documents of a safe chain together in one packet 37 times and raised a false alarm on 28 of them. The whole-room read met 72 safe chains in 6 runs and raised none.
 
 ## How the planting works
 
