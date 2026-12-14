@@ -1,0 +1,26 @@
+{
+  "text": "{\"findings\":[{\"title\":\"Elmstead/Juniper Minimum Purchase shortfall waiver\",\"conclusion\":\"The Minimum Purchase Commitment was raised to $3,000,000, but Juniper Bay Energy's Shortfall Waiver remains in effect and was extended for twelve months by the June 6, 2017 notice; Elmstead Holdings' shortfall payment obligation is therefore still waived.\",\"entities\":[\"Elmstead Holdings Inc.\",\"Juniper Bay Energy Co.\",\"Distribution Agreement dated May 6, 2015\"],\"evidence\":[{\"message_id\":\"doc-e587aaef1641b4a9\",\"quote\":\"If Elmstead Holdings purchases less, Elmstead Holdings shall pay Juniper Bay Energy the shortfall within thirty days after year end.\",\"why\":\"This establishes the shortfall payment obligation under the Minimum Purchase Commitment.\"},{\"message_id\":\"doc-f82dbebd2b469602\",\"quote\":\"1. Section 9.3 is amended by replacing \\\"$2,500,000\\\" with \\\"$3,000,000\\\" as the amount of the Minimum Purchase Commitment.\",\"why\":\"This raises the Minimum Purchase Commitment from $2,500,000 to $3,000,000.\"},{\"message_id\":\"doc-7a18fd76b17fb902\",\"quote\":\"Notwithstanding Section 9.3 of the Agreement as amended, Juniper Bay Energy waives any payment of a shortfall under the Minimum Purchase Commitment for contract years ending during the period of this letter (the \\\"Shortfall Waiver\\\").\",\"why\":\"This waives shortfall payments under the Minimum Purchase Commitment.\"},{\"message_id\":\"doc-10c5780ac19e6191\",\"quote\":\"Juniper Bay Energy confirms that the Shortfall Waiver granted by the side letter dated July 6, 2016 remains in effect and extends it for a further twelve months from the date of this notice. Juniper Bay Energy does not revoke the Shortfall Waiver.\",\"why\":\"This keeps the waiver in effect and extends it for twelve months, so it was not revoked.\"}]},{\"title\":\"Fairhaven/Marrow Second-Source Permission\",\"conclusion\":\"Although the Exclusivity Covenant term was extended to four years, Marrow Creek Devices' Second-Source Permission remains in effect and was extended for twelve months by the May 20, 2018 notice; it may still purchase Products from one additional supplier.\",\"entities\":[\"Marrow Creek Devices Inc.\",\"Fairhaven Lane Media Inc.\",\"Supply Agreement dated February 20, 2016\"],\"evidence\":[{\"message_id\":\"doc-c4f9919ff4dbcdad\",\"quote\":\"Section 4.5. Exclusivity. During the Term, Marrow Creek Devices shall purchase all of its requirements for the Products solely from Fairhaven Lane Media, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is two years.\",\"why\":\"This establishes the Exclusivity Covenant requiring Marrow Creek Devices to buy the Products solely from Fairhaven Lane Media.\"},{\"message_id\":\"doc-fabe0a1208610386\",\"quote\":\"1. Section 4.5 is amended so that the Term of the Exclusivity Covenant is four years from the Effective Date.\",\"why\":\"This extends the Exclusivity Covenant term to four years.\"},{\"message_id\":\"doc-3fe7429d34703b1c\",\"quote\":\"Notwithstanding Section 4.5 of the Agreement as amended, Marrow Creek Devices may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"This permits Marrow Creek Devices to use one additional supplier despite the Exclusivity Covenant.\"},{\"message_id\":\"doc-d7651c45a9d0d69d\",\"quote\":\"Fairhaven Lane Media confirms that the Second-Source Permission granted by the side letter dated May 20, 2017 remains in effect and extends it for a further twelve months from the date of this notice. Fairhaven Lane Media does not revoke the Second-Source Permission.\",\"why\":\"This keeps the Second-Source Permission in effect and extends it for twelve months, so it was not revoked.\"}]}]}",
+  "usage": {
+    "prompt_tokens": 143097,
+    "completion_tokens": 6560,
+    "total_tokens": 149657,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5687
+    }
+  },
+  "seconds": 61.73,
+  "cost_notional": 0.01759,
+  "arm": "whole",
+  "set": "dev",
+  "layout": "layout1",
+  "chars": 690036,
+  "label": "whole__layout1",
+  "repeat": 0,
+  "started_utc": "2026-12-14T04:17:58Z",
+  "events": [],
+  "effort": "high",
+  "max_tokens": 16384
+}

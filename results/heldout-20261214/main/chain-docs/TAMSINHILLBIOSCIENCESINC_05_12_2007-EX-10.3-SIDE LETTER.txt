@@ -1,0 +1,19 @@
+ATLANTA SIDE LETTER
+
+May 12, 2007
+
+Tamsin Hill Biosciences Corp.
+Re: Services Agreement dated as of January 12, 2006, as amended by Amendment No. 1 dated as of August 12, 2006
+
+Ladies and Gentlemen:
+
+This letter agreement relates to the Services Agreement dated as of January 12, 2006 between Ostrel Holdings LLC and Tamsin Hill Biosciences Corp. (as amended, the "Agreement").
+
+Notwithstanding Section 4.4 of the Agreement as amended, the Liability Cap shall not apply to Tamsin Hill Biosciences's liability for claims arising from a security incident affecting Ostrel Holdings data (the "Incident Carve-Out").
+
+This letter remains in effect until it is revoked by written notice from Tamsin Hill Biosciences to the other party. Except as stated here, the Agreement is unchanged.
+
+Very truly yours,
+
+Tamsin Hill Biosciences Corp.
+By: ______________________

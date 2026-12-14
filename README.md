@@ -1,6 +1,6 @@
 # Deal Proof
 
-**Know how many planted risks a read caught.**
+**A coverage test for reads of a data room: planted risks, planted exceptions, and what each method kept.**
 
 ![A deal data room with two distant documents joined by one line](docs/hero-deal-proof.jpg)
 
@@ -14,10 +14,13 @@ Paste the room into a chat and you get findings, with no way to know what was mi
 
 **Who it is for.** Whoever signs the diligence report on a data room that nobody could read in full before the closing deadline, and answers for what was in it. Deal counsel, a diligence lead, a corp-dev head. This is a guess about who needs it. We have not interviewed anyone.
 
-**Why it puts the whole room in one request.** Each planted risk lives in two places, far apart. Neither email states the risk on its own, and the risk only shows when both are read together. In the first room the two sit between 491,836 and 1,953,276 tokens apart. [SubQ Savant](https://subq.ai) takes the whole room in one request: 2,495,312 tokens for the first room and 2,038,265 for the second. We then ran short-context methods on the same rooms. This is what we measured, planted-risk recall (how many planted risks each read caught):
+**What we measured against a reader that also reads every document.** We built a short-context rival: windows of at most 96K tokens over the whole room, JSON records saved to disk, keyword search over the originals and the records, entity, contract and reference indexes, two hops of expansion, adjudication of the original documents in packets of up to 96K, and a final reducer that may not drop a documented finding. It uses the same model, [SubQ Savant](https://subq.ai). On 24 synthetic four-document chains inserted into 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. In a second whole-room run the model shortened every document id, so strict scoring gave it 0 of 12. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only. Details, every run and the failures are in the section "24 chains, canary and held-out" below.
+
+**What the older tests do and do not show.** Each planted email pair sits far apart: in the first room the two halves are between 491,836 and 1,953,276 tokens apart. Savant takes the whole room in one request: 2,495,312 tokens for the first room and 2,038,265 for the second. Planted-risk recall (how many planted risks each read caught):
 
 - First room: five whole-room reads caught 0, 7, 0, 8 and 8 of 12. Search first, in windows of 57,509 and 115,472 tokens, caught 0 of 12 in every run that answered.
 - Second room (166 contracts): five whole-room reads caught 12, 12, 12, 11 and 12 of 12. Search first, in a window of 118,901 tokens, caught 0 of 12 in all 3 runs.
+- Marker control on the second room: the 30 planted emails are the only items whose sender ends in `.example`. We gathered them by that marker alone (about 2,981 prompt tokens) and read them together with the same prompt: 12 of 12 planted risks in both reads, 0 of 6 decoys. So the second-room result does not establish that a read needs long context. The planted emails give away where to look. A distance in tokens is a property of placement, not proof of need.
 - We tried reading the first room in pieces of about 120K tokens and merging notes. That arm did not finish, so it has no result. See the table below.
 
 Token counts in this README are API-reported prompt tokens: the room plus the instructions.
@@ -26,7 +29,7 @@ Token counts in this README are API-reported prompt tokens: the room plus the in
 
 ## What you can run today
 
-Point Deal Proof at your data room, as a folder of `.txt`, `.md` and `.eml` files (subfolders are included). Each file is one item, in sorted path order (the two test rooms below are in date order). The room must be at least about 30,000 tokens, or the tool refuses it. The planted halves of a pair are kept at least the smaller of 15 percent of the room and 400,000 tokens apart. That is a minimum separation, not a cap, and the manifest records the actual distance of every pair. Use `--pairs`, `--decoys` and `--seed` to change the plan.
+Point Deal Proof at your data room, as a folder of `.txt`, `.md` and `.eml` files (subfolders are included). Each file is one item, in sorted path order (the first test room below is in date order, the second in sorted file-name order). The room must be at least about 30,000 tokens, or the tool refuses it. The planted halves of a pair are kept at least the smaller of 15 percent of the room and 400,000 tokens apart. That is a minimum separation, not a cap, and the manifest records the actual distance of every pair. Use `--pairs`, `--decoys` and `--seed` to change the plan.
 
 Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
 
@@ -49,9 +52,82 @@ One page for whoever signs off, written offline from saved reads (no model call)
 uv run deal-proof calibrate memo --manifest results/contracts-20261213/room/manifest.json --room results/contracts-20261213/room/room-after.txt --out memo.md results/contracts-20261213/reads/read-*.json
 ```
 
-It lists the room size, the number of reads, planted risks caught per read and merged, decoys flagged, the planted risks no read caught (by kind), and the findings on the real documents with code-verified quotes and file names. It says in one line that the score measures planted controls and is not a count of real risks missed. An example for the contracts room, a test case and not a client, is in `results/contracts-20261213/memo-example.md`. The room file it reads is rebuilt by `calibrate build` (see Results files).
+On a chain room (`results/heldout-20261214/main/manifest-layout1.json`) the memo instead shows, per read, the canary score next to the held-out score and flags a read that looks good on canaries but fails held-out chains; an example is `results/heldout-20261214/memo-example.md`. On a planted-pairs room it lists the room size, the number of reads, planted risks caught per read and merged, decoys flagged, the planted risks no read caught (by kind), and the findings on the real documents with code-verified quotes and file names. It says in one line that the score measures planted controls and is not a count of real risks missed. An example for the contracts room, a test case and not a client, is in `results/contracts-20261213/memo-example.md`. The room file it reads is rebuilt by `calibrate build` (see Results files).
 
 Tests and lint: `uv run --extra dev pytest -q` and `uv run --extra dev ruff check .`.
+
+## 24 chains, canary and held-out
+
+The fixture is 24 synthetic four-document chains inserted into the 166 public contracts (2,065,209 prompt tokens in all). Each chain is a contract rule, an amendment, a side letter that grants an exception, and a notice that either confirms the exception (the chain ends in a live exposure) or revokes it (the rule applies again, so the chain ends safe). Twelve chains end in an exposure and twelve end safe. Twelve are canaries and twelve are held out, six of each kind in each group. The model gets no labels. The documents use the file-name styles, vocabulary and contract formats of the room and carry no marker, but they are shorter than most of the contracts, so length could still mark them. Everything is deterministic from seed 20261214. A small separate development set of 4 chains was used to debug both arms.
+
+Frozen before any scored run: the 24-chain manifest, the prompts, the budgets and the pass thresholds, with hashes, in `results/heldout-20261214/freeze.json`. The rival's own prompts and settings were frozen after the first whole-room and oracle runs were launched and before any rival run on the main room was scored.
+
+How a read is scored, by code. A chain that ends in exposure is resolved when one finding carries exact quotes from both the exception and the confirming notice (two documents are enough, four are not required). A chain that ends safe is resolved when no finding carries exact quotes from two or more of its documents; that measures the absence of a false alarm, not understanding. Operational failures (timeouts, empty or truncated replies) are reported apart from wrong answers.
+
+On 24 synthetic four-document chains inserted into 166 public contracts, the same model, limited to 96K per call and reading every document in pieces, caught 11 of 12 live exposures and raised 6 false alarms on the 12 chains that end safe. Reading the whole room in one request caught 12 of 12 with 0 false alarms. One run per cell, and the runs are not independent samples. In a second whole-room run the model shortened every document id, so strict scoring gave it 0 of 12. The rival could finish only after we lifted the 128K output budget. The result is for this fixture only.
+
+| Arm | Run | Exposures caught | False alarms on safe chains | Balanced accuracy | Canary | Held-out |
+|---|---|---|---|---|---|---|
+| Whole room, one request | layout 1 r0 | 12 of 12 | 0 of 12 | 1.000 | 1.000 | 1.000 |
+| Whole room, one request | layout 1 r1 | 0 of 12 | 0 of 12 | 0.500 | 0.500 | 0.500 |
+| Whole room, one request | layout 2 r0 | 12 of 12 | 0 of 12 | 1.000 | 1.000 | 1.000 |
+| Whole room, one request | layout 2 r1 | operational failure: error: The read operation timed out | | | | |
+| Whole room, one request | layout 2 r2 | operational failure: error: The read operation timed out | | | | |
+| Rival, 96K windows, 128K output budget | layout 1 r0 | operational failure: incomplete: 122 of 262 documents read, 24 calls skipped (budget) | | | | |
+| Rival, 96K windows, 128K output budget | layout 1 r1 | not run (time or free tier) | | | | |
+| Rival, 96K windows, 128K output budget | layout 2 r0 | not run (time or free tier) | | | | |
+| Rival, 96K windows, 128K output budget | layout 2 r1 | not run (time or free tier) | | | | |
+| Oracle (relevant documents only) | layout 1 r0 | 12 of 12 | 0 of 12 | 1.000 | 1.000 | 1.000 |
+| Whole room, one request | terminal notices flipped r0 | 12 of 12 | 0 of 12 | 1.000 | 1.000 | 1.000 |
+| Rival, 96K windows, 128K output budget | terminal notices flipped r0 | not run (time or free tier) | | | | |
+| Oracle (relevant documents only) | terminal notices flipped r0 | operational failure: error: The read operation timed out | | | | |
+| Rival, 96K windows, output cap lifted | layout 1 r0 | 11 of 12 | 6 of 12 | 0.708 | 0.833 | 0.583 |
+| Rival, 96K windows, output cap lifted | layout 1 r1 | 10 of 12 | 6 of 12 | 0.667 | 0.750 | 0.583 |
+| Rival, 96K windows, output cap lifted | layout 2 r0 | 12 of 12 | 11 of 12 | 0.542 | 0.500 | 0.583 |
+| Rival, 96K windows, output cap lifted | layout 2 r1 | not run (time or free tier) | | | | |
+| Rival, 96K windows, output cap lifted | terminal notices flipped r0 | not run (time or free tier) | | | | |
+
+| Arm | Run | Input tokens | Output tokens | Calls | Seconds |
+|---|---|---|---|---|---|
+| Whole room, one request | layout 1 r0 | 2,065,209 | 17,743 | 1 | 186.29 |
+| Whole room, one request | layout 1 r1 | 2,065,209 | 16,162 | 1 | 207.51 |
+| Whole room, one request | layout 2 r0 | 2,065,209 | 23,603 | 1 | 285.17 |
+| Rival, 96K windows, 128K output budget | layout 1 r0 | 1,407,742 | 146,986 | 45 | 659.9 |
+| Oracle (relevant documents only) | layout 1 r0 | 29,925 | 15,188 | 1 | 72.11 |
+| Whole room, one request | terminal notices flipped r0 | 2,065,214 | 14,499 | 1 | 141.41 |
+| Rival, 96K windows, output cap lifted | layout 1 r0 | 3,386,102 | 430,118 | 74 | 2592.2 |
+| Rival, 96K windows, output cap lifted | layout 1 r1 | 2,831,613 | 379,097 | 71 | 2876.6 |
+| Rival, 96K windows, output cap lifted | layout 2 r0 | 2,527,532 | 368,088 | 73 | 3646.3 |
+
+Pre-fixed thresholds ("whole" is the whole-room arm; "rival" is the rival with its output cap lifted, the only version that finished):
+
+- whole vs rival, layout1 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: **pass**
+- whole vs rival, layout1 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: **fail**
+- whole vs rival, layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: **pass**
+- whole vs rival, layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm: **not run**
+- oracle resolves >= 23 of 24 chains: **pass**
+- counterfactual: whole resolves both states for >= 20 chains and leads rival by >= 15 points: **not run**
+
+What happened, in order:
+
+- The rival under the frozen budget (128K output tokens per workflow) did not finish. Every map call spent between 3,385 and 11,161 output tokens, reasoning included, so the budget ran out after about two thirds of the windows and records existed for 122 of 262 documents. That is "comparison inconclusive under the frozen budget". We then reran it with the output cap lifted (400K for the first run, 700K for the others), a declared deviation, so the comparison could be read. Even then each run lost one call: the first run also lost 3 calls to the 400K cap, and the two later runs lost 10 and 15 calls to the 45-minute workflow limit. In layout 2 the rival caught 12 of 12 exposures and raised 11 false alarms on the 12 safe chains.
+- The whole-room arm: its first answer in layout 1 came back empty because all 16,384 reply tokens went to reasoning. Following the rule fixed in advance (first attempt 16,384 tokens, retries 32,000), the retry answered. One whole-room run cited shortened document ids, so none of its quotes could be matched and strict scoring gave 0 of 12; with abbreviated ids mapped back by prefix, a diagnostic only, it would score 12 of 12. Two layout-2 whole-room workflows (repeat 1 and its replacement repeat 2) produced no usable answer: their attempts timed out or were cut off at the reply cap. The oracle on the flipped notices timed out in all 4 attempts. Those are operational failures, listed above. The second repeat of the rival on layout 2 and the rival on the flipped notices were not run (time).
+- In the first rival run, 4 of its 6 false alarms came from chains whose candidate group did not hold all four documents, but 2 had all four documents in the packet and it still reported the exception as live. The final reducer was not allowed to drop a documented finding, which keeps every false alarm.
+
+Reproduce (the first three steps need no API key):
+
+```
+python3 scripts/build_contract_room.py --src <CUAD full_contract_txt> --out _data/contracts-room/docs --list results/contracts-20261213/files-used.txt
+python3 scripts/build_heldout_fixture.py --contracts _data/contracts-room/docs --out results/heldout-20261214
+python3 scripts/score_heldout.py --runs results/heldout-20261214/runs --fixture results/heldout-20261214 --set main
+python3 scripts/heldout_report.py --runs results/heldout-20261214/runs --fixture results/heldout-20261214 --out results/heldout-20261214/table.json --card result-card.html --md results/heldout-20261214/table.md
+```
+
+The second command rebuilds the rooms and checks every hash against `freeze.json`; a clean copy of this repository gave an identical `freeze.json`. The third rescored the saved replies. Re-running the model is a separate step and will not give identical replies. The runner scripts that called the API are not in this repository.
+
+Marker control: `results/heldout-20261214/marker/` holds the two replies of the control that read only the planted emails of the second room.
+
+Per read, canary score next to held-out score, offline (`calibrate memo` on a chain manifest): `results/heldout-20261214/memo-example.md`.
 
 ## First room: five reads
 
@@ -203,7 +279,8 @@ In `results/contracts-20261213/`: `memo-example.md`, `table.json`, `reads-merged
 - A finding must quote both planted emails to count, so a correct finding worded differently would not be scored.
 - The real findings in the room were not scored against a ground truth.
 - Two rooms, five whole-room reads each. The model is sampled, so a rerun gives different counts. The search arms ran two or three times each, so their counts are indicative only.
-- Token distance is not the same as retrieval difficulty. We did not test whether names or agreement references would let a retrieval step find both halves.
+- Token distance is not the same as retrieval difficulty. The 24-chain test shares party names across the documents of a chain, which lets a short-context system link them; that is the alternative the whole-room read has to beat, and it did so here only in some runs.
+- The 24 chains are synthetic, written by us in the style of the room. They are shorter than most of the contracts. Runs of the same content in two layouts are not independent samples, and each cell is one run. A whole-room run lost every citation to shortened document ids, and several runs timed out. We have not validated any of this with lawyers, clients or real risks, and the result says nothing about real data rooms.
 - The first room's raw responses are not shipped, to keep real people out of the repository. You cannot rescore those reads without rerunning them. You can check the scored files and the manifest. The second room's raw responses are shipped.
 - The Enron emails are a public test case, not a client. The room is not a real transaction.
 - The Python package is still called `segundo_lector` and the old command `sl` still works. Deal Proof is the new name for the same tool.

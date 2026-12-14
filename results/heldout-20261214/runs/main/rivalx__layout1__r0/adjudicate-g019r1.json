@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g019r1",
+ "usage": {
+  "prompt_tokens": 72284,
+  "completion_tokens": 550,
+  "total_tokens": 72834,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 464
+  }
+ },
+ "seconds": 5.3,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"IBM Agreement for Exchange of Confidential Information (AECI) dated August 3, 2001 referenced in the Bluefly e-business Hosting Agreement\", \"MICOA Project Memorandum dated April 7, 1999 and any later commission amendments\", \"Amendments or waivers to the MICOA Agency Agreement dated May 25, 1999\"]}"
+}

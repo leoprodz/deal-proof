@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g007r0",
+ "usage": {
+  "prompt_tokens": 1636,
+  "completion_tokens": 2846,
+  "total_tokens": 4482,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2364
+  }
+ },
+ "seconds": 25.49,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Exclusivity Covenant and Second-Source Permission\",\"conclusion\":\"As of the June 21, 2007 notice, the Exclusivity Covenant is not in force as originally written: its term was extended to six years and Vantage Pass Systems may purchase Products from one additional supplier, a permission that was extended for twelve months and not revoked.\",\"entities\":[\"Vantage Pass Systems Inc.\",\"Eastgrove Energy Corp.\",\"Supply Agreement dated February 21, 2005\",\"Amendment No. 1 to Supply Agreement\",\"Side Letter dated June 21, 2006\",\"Notice dated June 21, 2007\"],\"evidence\":[{\"message_id\":\"doc-c62640e5bea6a4d2\",\"quote\":\"Section 4.3. Exclusivity. During the Term, Vantage Pass Systems shall purchase all of its requirements for the Products solely from Eastgrove Energy, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is four years.\",\"why\":\"Establishes the original sole-supplier Exclusivity Covenant and its four-year term.\"},{\"message_id\":\"doc-9f2389bc2f102b2e\",\"quote\":\"1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is six years from the Effective Date.\",\"why\":\"Changes the Exclusivity Covenant term from four years to six years.\"},{\"message_id\":\"doc-dbea90e2415c3b27\",\"quote\":\"Notwithstanding Section 4.3 of the Agreement as amended, Vantage Pass Systems may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\"why\":\"Excepts the Exclusivity Covenant by allowing one additional supplier.\"},{\"message_id\":\"doc-954af9e296364adb\",\"quote\":\"Eastgrove Energy confirms that the Second-Source Permission granted by the side letter dated June 21, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Eastgrove Energy does not revoke the Second-Source Permission.\",\"why\":\"Confirms and extends the Second-Source Permission, so the exception remains in force at the latest document.\"}]}],\"need_more\":[]}"
+}

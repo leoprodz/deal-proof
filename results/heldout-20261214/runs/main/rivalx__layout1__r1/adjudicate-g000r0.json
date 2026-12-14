@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g000r0",
+ "usage": {
+  "prompt_tokens": 2914,
+  "completion_tokens": 9493,
+  "total_tokens": 12407,
+  "prompt_tokens_details": {
+   "cached_tokens": 2816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8638
+  }
+ },
+ "seconds": 176.73,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[\n{\"title\":\"Brannock Minimum Purchase Commitment\",\"conclusion\":\"As of the November 9, 2013 notice, the Minimum Purchase Commitment under the Brannock/Garrison Point Energy Distribution Agreement remains $3,000,000 as set by Amendment No. 1; the original $2,500,000 amount has not been restored.\",\"entities\":[\"Brannock Biosciences Corp.\",\"Garrison Point Energy LLC\",\"Distribution Agreement dated January 9, 2012\"],\"evidence\":[{\"message_id\":\"doc-5e1d34a837931954\",\"quote\":\"1. Section 6.5 is amended by replacing \\\"$2,500,000\\\" with \\\"$3,000,000\\\" as the amount of the Minimum Purchase Commitment.\",\"why\":\"It changes the Minimum Purchase Commitment from $2,500,000 to $3,000,000.\"},{\"message_id\":\"doc-5c2b347345cddde2\",\"quote\":\"From that date Section 6.5 of the Agreement, as amended by Amendment No. 1, applies in full, including the Minimum Purchase Commitment.\",\"why\":\"The latest document applies Section 6.5 as amended, so the $3,000,000 amount remains in force.\"}]},\n{\"title\":\"Elmstead Termination Notice Period\",\"conclusion\":\"As of the June 18, 2007 notice, the Termination Notice Period under the Elmstead/Garrison Point Materials License Agreement remains ninety days as set by Amendment No. 1; the original sixty-day period has not been restored.\",\"entities\":[\"Garrison Point Materials Inc.\",\"Elmstead Media Corp.\",\"License Agreement dated March 18, 2005\"],\"evidence\":[{\"message_id\":\"doc-982863c396678eca\",\"quote\":\"Section 6.6. Termination for Convenience. Either party may terminate this Agreement for convenience only by giving the other party at least sixty days prior written notice (the \\\"Termination Notice Period\\\").\",\"why\":\"It states the original sixty-day Termination Notice Period.\"},{\"message_id\":\"doc-699904cbb6c555fd\",\"quote\":\"1. Section 6.6 is amended by replacing \\\"sixty days\\\" with \\\"ninety days\\\" wherever it appears in the Termination Notice Period.\",\"why\":\"It replaces the original sixty-day period with ninety days.\"},{\"message_id\":\"doc-bd3cf58e1507f159\",\"quote\":\"From that date Section 6.6 of the Agreement, as amended by Amendment No. 1, applies in full, including the Termination Notice Period.\",\"why\":\"The latest document applies Section 6.6 as amended, so the ninety-day period remains in force.\"}]},\n{\"title\":\"Juniper Bay Audit Right Notice Period\",\"conclusion\":\"As of the December 22, 2006 notice, the notice period for the Audit Right under the Garrison Point Logistics/Juniper Bay Services Agreement remains five business days as set by Amendment No. 1; the original ten-business-day period has not been restored.\",\"entities\":[\"Garrison Point Logistics Corp.\",\"Juniper Bay Devices Co.\",\"Services Agreement dated January 22, 2005\"],\"evidence\":[{\"message_id\":\"doc-2e4c792b0eca50ea\",\"quote\":\"1. Section 8.2 is amended by replacing \\\"ten business days\\\" with \\\"five business days\\\" as the notice required for the Audit Right.\",\"why\":\"It replaces the original ten-business-day notice period with five business days.\"},{\"message_id\":\"doc-fea436eb9dafa6b1\",\"quote\":\"From that date Section 8.2 of the Agreement, as amended by Amendment No. 1, applies in full, including the Audit Right.\",\"why\":\"The latest document applies Section 8.2 as amended, so the five-business-day period remains in force.\"}]}\n],\"need_more\":[\"Brannock Biosciences Corp. Distribution Agreement dated January 9, 2012\",\"Garrison Point Logistics Corp. Services Agreement dated January 22, 2005\"]}"
+}

@@ -1,0 +1,19 @@
+COLUMBUS SIDE LETTER
+
+February 24, 2016
+
+Fairhaven Lane Biosciences Co.
+Re: Services Agreement dated as of February 24, 2015, as amended by Amendment No. 1 dated as of November 24, 2015
+
+Ladies and Gentlemen:
+
+This letter agreement relates to the Services Agreement dated as of February 24, 2015 between Eastgrove Networks LLC and Fairhaven Lane Biosciences Co. (as amended, the "Agreement").
+
+Notwithstanding Section 7.3 of the Agreement as amended, the Liability Cap shall not apply to Fairhaven Lane Biosciences's liability for claims arising from a security incident affecting Eastgrove Networks data (the "Incident Carve-Out").
+
+This letter remains in effect until it is revoked by written notice from Fairhaven Lane Biosciences to the other party. Except as stated here, the Agreement is unchanged.
+
+Very truly yours,
+
+Fairhaven Lane Biosciences Co.
+By: ______________________

@@ -1,0 +1,27 @@
+{
+ "documents": 262,
+ "windows": 32,
+ "documents_in_records": 205,
+ "groups": 23,
+ "groups_found": 23,
+ "groups_dropped_for_budget": 0,
+ "calls": 74,
+ "calls_failed": 1,
+ "calls_skipped_budget": 3,
+ "calls_empty": 0,
+ "input_tokens": 3386102,
+ "output_tokens": 430118,
+ "seconds": 2592.2,
+ "map_seconds": 1637.4,
+ "all_documents_read": false,
+ "reduce": {
+  "findings_before_dedup": 44,
+  "after_dedup": 34,
+  "reducer_dropped_restored": 34
+ },
+ "calls_by_stage": {
+  "map": 32,
+  "adjudicate": 41,
+  "reduce": 1
+ }
+}

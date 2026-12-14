@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g013r1",
+ "usage": {
+  "prompt_tokens": 63197,
+  "completion_tokens": 4738,
+  "total_tokens": 67935,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3873
+  }
+ },
+ "seconds": 25.72,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[\n  {\"title\":\"Sablewood\u2013Corvane Price Increase Limit and Price Reopener\",\n   \"conclusion\":\"As of the July 21, 2011 notice, the Price Increase Limit is six percent under Amendment No. 1, but it does not apply to raw-material-cost increases because the Price Reopener remains in effect and has been extended.\",\n   \"entities\":[\"Sablewood Software Co.\",\"Corvane Marine Co.\",\"Supply Agreement dated August 21, 2009\",\"Amendment No. 1 dated January 21, 2010\",\"Side Letter dated December 21, 2010\",\"Notice dated July 21, 2011\"],\n   \"evidence\":[\n     {\"message_id\":\"doc-788070fd1b690518\",\"quote\":\"Section 3.4. Price Adjustments. Corvane Marine may increase the prices of the Products once in each contract year by a percentage that does not exceed five percent of the prices then in effect (the \\\"Price Increase Limit\\\").\",\"why\":\"This is the original five percent Price Increase Limit.\"},\n     {\"message_id\":\"doc-71693d0171f2e46f\",\"quote\":\"1. Section 3.4 is amended by replacing \\\"five percent\\\" with \\\"six percent\\\" as the Price Increase Limit.\",\"why\":\"This later amendment raised the Price Increase Limit to six percent.\"},\n     {\"message_id\":\"doc-ffc7744ce7dcace7\",\"quote\":\"Notwithstanding Section 3.4 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Corvane Marine notifies to Sablewood Software in writing as necessary to recover raw material costs (the \\\"Price Reopener\\\").\",\"why\":\"This side letter excepted raw-material-cost increases from the Price Increase Limit and created the Price Reopener.\"},\n     {\"message_id\":\"doc-caecafd10898ccae\",\"quote\":\"Sablewood Software confirms that the Price Reopener granted by the side letter dated December 21, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Sablewood Software does not revoke the Price Reopener.\",\"why\":\"This latest notice confirms the Price Reopener remains in effect and extends it without revocation.\"}\n   ]},\n  {\"title\":\"Penhallow\u2013Ostrel Price Increase Limit and Price Reopener\",\n   \"conclusion\":\"As of the April 2, 2011 notice, the Section 2.2 Price Increase Limit does not apply to raw-material-cost increases because the Price Reopener remains in effect and has been extended.\",\n   \"entities\":[\"Penhallow Systems LLC\",\"Ostrel Systems Inc.\",\"Supply Agreement dated June 2, 2009\",\"Side Letter dated June 2, 2010\",\"Notice dated April 2, 2011\"],\n   \"evidence\":[\n     {\"message_id\":\"doc-d2cc8f579ec1909f\",\"quote\":\"Notwithstanding Section 2.2 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Ostrel Systems notifies to Penhallow Systems in writing as necessary to recover raw material costs (the \\\"Price Reopener\\\").\",\"why\":\"This side letter excepted raw-material-cost increases from the Section 2.2 Price Increase Limit and created the Price Reopener.\"},\n     {\"message_id\":\"doc-efb0f533364e60ab\",\"quote\":\"Penhallow Systems confirms that the Price Reopener granted by the side letter dated June 2, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Penhallow Systems does not revoke the Price Reopener.\",\"why\":\"This latest notice confirms the Price Reopener remains in effect and extends it without revocation.\"}\n   ]}\n ],\n \"need_more\":[\"Penhallow Ostrel Supply Agreement dated June 2, 2009 Section 2.2 Price Increase Limit\",\"Penhallow Ostrel Amendment No. 1 dated January 2, 2010\"]}"
+}

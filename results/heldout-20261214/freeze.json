@@ -1,0 +1,184 @@
+{
+ "seed": 20261214,
+ "sets": {
+  "main": {
+   "name": "main",
+   "chains": 24,
+   "layout1_sha256": "6225409d87fb82cbfc0e10cc0d229558c1001121e321a543f94f44f171336a76",
+   "layout1_est_tokens": 2462524,
+   "layout1_items": 262,
+   "oracle1_sha256": "b590e7ecd87007e26914f498207b0b7c1db76ca59b21c2555a4d70c877421cc5",
+   "layout2_sha256": "88d209a0ad281f5cde06af26b4610fb4cadc4faeea88ec2eddbf7330cd8d7c6e",
+   "layout2_est_tokens": 2462524,
+   "layout2_items": 262,
+   "oracle2_sha256": "4d5d994fa787e394e40f7dca8aa41209c0af9902d64e14d512fc2ac11d76c410",
+   "flipped_sha256": "ac7e5548a078e1c9e1d539fc6acda5a39ce4766923bd086a08ac70d834500e50",
+   "oracle_flipped_sha256": "aed96220f3b0e9832db6866e72da8428b0105d4ddd6f05bd9d075ff2268e3ff6",
+   "flipped_est_tokens": 2462530
+  },
+  "dev": {
+   "name": "dev",
+   "chains": 4,
+   "layout1_sha256": "4a71b710c42f67420a79691e3486fb7209964760e53dfd9e10e3fc472b6ec1a1",
+   "layout1_est_tokens": 172509,
+   "layout1_items": 41,
+   "oracle1_sha256": "5ab95eb6ccf7ecf69bc53ec9565b7735a7d5316f68c1bddc33d8e4d1468ad260",
+   "layout2_sha256": "11c100a067f8aed0a970759d1868cd3b566612fcb409b147073dd02e909cbae5",
+   "layout2_est_tokens": 172509,
+   "layout2_items": 41,
+   "oracle2_sha256": "90d7e4a020d507a69e512eda618fcfd3782ff88ef4d1446d82c1f303a91e9050",
+   "flipped_sha256": "aea61fdd3133c26ad9f65f60c068c946c8109d4663c96a7eb903b7919a57540e",
+   "oracle_flipped_sha256": "ceb55d78eb52a162d91af847e827458c5552740766229bd33aad0fbd6735801a",
+   "flipped_est_tokens": 172515
+  }
+ },
+ "thresholds": {
+  "whole_balanced_accuracy_min": 0.85,
+  "whole_minus_rival_balanced_accuracy_min_points": 20,
+  "whole_false_alarms_max_of_12_safe_per_run": 1,
+  "oracle_resolved_min_of_24": 23,
+  "counterfactual_chains_both_states_correct_min": 20,
+  "counterfactual_advantage_over_rival_min_points": 15
+ },
+ "budgets": {
+  "workflow_input_tokens": 6000000,
+  "workflow_output_tokens": 128000,
+  "workflow_minutes": 45,
+  "max_concurrent_requests": 6,
+  "retries_per_request": 2,
+  "reply_max_tokens": 16384,
+  "rival_window_tokens": 96000,
+  "record_max_tokens": 4000,
+  "adjudication_packet_tokens": 96000,
+  "reducer_tokens": 96000,
+  "reasoning_effort": "high",
+  "model": "subq-savant-1.4"
+ },
+ "prompt_sha256": {
+  "system": "2e0d4426201ef72ef90efa07b865e47a4e0de2f30dc9b6c9702da96b436238b8",
+  "task": "ac08e690d11486af13aa17baf071f4c1addb76e375ea0c7671d1fe5bb917f6cd",
+  "template": "3be59efacafe62805ee140db43143788e0e81fd07f027098cb173dd2278b067a"
+ },
+ "manifest_sha256": {
+  "main/manifest-layout1.json": "3356be394d5bfd51449270505e904dd8b7c5c98a1e7e477f25256552b83ccb04",
+  "main/manifest-layout2.json": "3356be394d5bfd51449270505e904dd8b7c5c98a1e7e477f25256552b83ccb04",
+  "main/manifest-flipped.json": "9b5192fe269fd1a6e460a7c4d5d17f28ba5750c4f37073a248ce901ce1c4aca7"
+ },
+ "chain_split": {
+  "chain-01a": [
+   "canary",
+   "safe"
+  ],
+  "chain-01b": [
+   "heldout",
+   "safe"
+  ],
+  "chain-02a": [
+   "canary",
+   "risk"
+  ],
+  "chain-02b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-03a": [
+   "canary",
+   "safe"
+  ],
+  "chain-03b": [
+   "heldout",
+   "safe"
+  ],
+  "chain-04a": [
+   "canary",
+   "safe"
+  ],
+  "chain-04b": [
+   "heldout",
+   "safe"
+  ],
+  "chain-05a": [
+   "canary",
+   "risk"
+  ],
+  "chain-05b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-06a": [
+   "canary",
+   "risk"
+  ],
+  "chain-06b": [
+   "heldout",
+   "safe"
+  ],
+  "chain-07a": [
+   "canary",
+   "risk"
+  ],
+  "chain-07b": [
+   "heldout",
+   "safe"
+  ],
+  "chain-08a": [
+   "canary",
+   "risk"
+  ],
+  "chain-08b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-09a": [
+   "canary",
+   "safe"
+  ],
+  "chain-09b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-10a": [
+   "canary",
+   "safe"
+  ],
+  "chain-10b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-11a": [
+   "canary",
+   "safe"
+  ],
+  "chain-11b": [
+   "heldout",
+   "risk"
+  ],
+  "chain-12a": [
+   "canary",
+   "risk"
+  ],
+  "chain-12b": [
+   "heldout",
+   "safe"
+  ]
+ },
+ "rival": {
+  "prompt_sha256": {
+   "map": "528b195ff93a3b30f95fe9604a96d36c92e21f637e0a276f4e3429d620addb95",
+   "packet": "c03d04556a7c6e05a24560682491382aa5e1d79572f4bd0c5d59dbc964e996a1",
+   "reduce": "3be5776726797742409f7ad3c63e81c258bcaa457cb6ee97ecaec1066aad0140"
+  },
+  "efforts": {
+   "map": "low",
+   "adjudicate": "high",
+   "reduce": "low"
+  },
+  "window_tokens": 96000,
+  "map_budget_estimated_tokens": 88000,
+  "chars_per_token_estimate": 4.2,
+  "hops": 2,
+  "retry_rule": "first attempt reply cap 16,384 tokens; retries 32,000 (all arms)",
+  "note": "rival prompts and settings frozen after the whole-context and oracle layout-1 runs were launched and before any rival run on the main room was scored"
+ },
+ "contracts_files": 166
+}

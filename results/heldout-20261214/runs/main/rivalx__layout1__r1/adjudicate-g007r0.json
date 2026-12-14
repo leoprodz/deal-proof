@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g007r0",
+ "usage": {
+  "prompt_tokens": 946,
+  "completion_tokens": 3471,
+  "total_tokens": 4417,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3406
+  }
+ },
+ "seconds": 29.69,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"side letter dated July 24, 2010 granting the Second-Source Permission\", \"original Supply Agreement dated March 24, 2009 Section 4.3\", \"any later document revoking or further amending the Second-Source Permission\"]}"
+}

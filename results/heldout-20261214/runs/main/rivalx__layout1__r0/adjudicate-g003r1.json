@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g003r1",
+ "usage": {
+  "prompt_tokens": 75201,
+  "completion_tokens": 3571,
+  "total_tokens": 78772,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3175
+  }
+ },
+ "seconds": 19.69,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Liability Cap increase under Eastgrove-Fairhaven Services Agreement\",\"conclusion\":\"As of the March 24, 2017 notice, Section 7.3's Liability Cap is $2,500,000 and applies in full; the cap has not been restored to its original $1,500,000.\",\"entities\":[\"Eastgrove Networks LLC\",\"Fairhaven Lane Biosciences Co.\",\"Services Agreement dated February 24, 2015\",\"Amendment No. 1 dated November 24, 2015\"],\"evidence\":[{\"message_id\":\"doc-7febabc0bfac127f\",\"quote\":\"The aggregate liability of Fairhaven Lane Biosciences to Eastgrove Networks arising out of or relating to this Agreement, whether in contract, tort or otherwise, shall not exceed $1,500,000 (the \\\"Liability Cap\\\").\",\"why\":\"This is the original Liability Cap in Section 7.3.\"},{\"message_id\":\"doc-121d81eecad47eb3\",\"quote\":\"Section 7.3 is amended by replacing \\\"$1,500,000\\\" with \\\"$2,500,000\\\" in the definition of the Liability Cap.\",\"why\":\"Amendment No. 1 changed the cap from $1,500,000 to $2,500,000.\"},{\"message_id\":\"doc-a8ad27cac7998b9c\",\"quote\":\"Fairhaven Lane Biosciences revokes the Incident Carve-Out granted by the side letter dated February 24, 2016, effective as of the date of this notice. From that date Section 7.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Liability Cap.\",\"why\":\"The latest document confirms that the amended Liability Cap applies in full and the carve-out is revoked.\"}]}],\"need_more\":[]}"
+}

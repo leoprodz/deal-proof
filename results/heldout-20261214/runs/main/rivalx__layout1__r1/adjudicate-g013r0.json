@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g013r0",
+ "usage": {
+  "prompt_tokens": 1105,
+  "completion_tokens": 1676,
+  "total_tokens": 2781,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1300
+  }
+ },
+ "seconds": 27.9,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Price Increase Limit raw-material carve-out\",\"conclusion\":\"As of the latest document, the Price Increase Limit does not apply to increases Corvane Marine notifies in writing as necessary to recover raw material costs, and the side letter remains in effect until Sablewood Software revokes it by written notice.\",\"entities\":[\"Sablewood Software Co.\",\"Corvane Marine Co.\",\"Supply Agreement dated August 21, 2009\",\"Atlanta Side Letter dated December 21, 2010\"],\"evidence\":[{\"message_id\":\"doc-788070fd1b690518\",\"quote\":\"Section 3.4. Price Adjustments. Corvane Marine may increase the prices of the Products once in each contract year by a percentage that does not exceed five percent of the prices then in effect (the \\\"Price Increase Limit\\\").\",\"why\":\"This establishes the original Price Increase Limit that the later side letter addresses.\"},{\"message_id\":\"doc-ffc7744ce7dcace7\",\"quote\":\"Notwithstanding Section 3.4 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Corvane Marine notifies to Sablewood Software in writing as necessary to recover raw material costs (the \\\"Price Reopener\\\").\\n\\nThis letter remains in effect until it is revoked by written notice from Sablewood Software to the other party. Except as stated here, the Agreement is unchanged.\",\"why\":\"This carves out raw-material cost increases from the Price Increase Limit and states the side letter remains effective until written revocation.\"}]}],\"need_more\":[\"Amendment No. 1 dated January 21, 2010 to the Supply Agreement\",\"written revocation notice from Sablewood Software\",\"any later amendment or side letter to the Supply Agreement\"]}"
+}

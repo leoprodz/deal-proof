@@ -1,0 +1,22 @@
+AMENDMENT NO. 1 TO MAINTENANCE AGREEMENT
+
+This Amendment No. 1 (the "Amendment") is entered into as of August 10, 2012 by and between Bexley Park Networks Corp. and Redfern Software Co. and amends the Maintenance Agreement dated as of March 10, 2012 between Bexley Park Networks Corp. and Redfern Software Co. (as amended, the "Agreement").
+
+1. Section 4.3 is amended by replacing "98 percent" with "99 percent" as the availability threshold in the Service Credit Remedy.
+
+2. Except as expressly amended by this Amendment, all terms of the Agreement remain in full force and effect.
+
+3. This Amendment is governed by the laws of the State of Georgia.
+
+IN WITNESS WHEREOF, the parties have executed this document as of the date first written above.
+
+Bexley Park Networks Corp.
+By: ______________________
+Name: Helen Brandt
+Title: President
+
+Redfern Software Co.
+By: ______________________
+Name: Dana Quinn
+Title: General Counsel
+

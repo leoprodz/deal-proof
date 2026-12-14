@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g013r1",
+ "usage": {
+  "prompt_tokens": 48119,
+  "completion_tokens": 4876,
+  "total_tokens": 52995,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4057
+  }
+ },
+ "seconds": 27.36,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Ironvale-Northcastle Territory Carve-Out\",\"conclusion\":\"As of the September 12, 2008 notice, the Section 8.5 territory restriction (amended to Canada and Mexico) remains subject to the Territory Carve-Out, which Northcastle extended for twelve months and did not revoke.\",\"entities\":[\"Ironvale Media Co.\",\"Northcastle Media LLC\",\"Distributor Agreement dated March 12, 2006\",\"Amendment No. 1 dated August 12, 2006\",\"Reno Side Letter dated March 12, 2007\",\"Notice dated September 12, 2008\"],\"evidence\":[{\"message_id\":\"doc-a074872731043476\",\"quote\":\"Section 8.5. Territory. Ironvale Media shall sell the Products only within Canada (the \\\"Territory Restriction\\\") and shall not actively solicit customers outside it.\",\"why\":\"This is the original territorial limit in the Distributor Agreement.\"},{\"message_id\":\"doc-8ac8dc528aa96227\",\"quote\":\"1. Section 8.5 is amended by replacing \\\"Canada\\\" with \\\"Canada and Mexico\\\" as the territory described in the Territory Restriction.\",\"why\":\"Amendment No. 1 changed the territorial limit.\"},{\"message_id\":\"doc-eaba84d0ebb4b461\",\"quote\":\"Notwithstanding Section 8.5 of the Agreement as amended, Ironvale Media may sell the Products to customers in the area covered by the existing sales channel of Northcastle Media (the \\\"Territory Carve-Out\\\").\",\"why\":\"The side letter excepted the amended territorial limit.\"},{\"message_id\":\"doc-4e2d6315d70ed21f\",\"quote\":\"Northcastle Media confirms that the Territory Carve-Out granted by the side letter dated March 12, 2007 remains in effect and extends it for a further twelve months from the date of this notice. Northcastle Media does not revoke the Territory Carve-Out.\",\"why\":\"The latest document keeps and extends the exception rather than restoring the original limit.\"}]},{\"title\":\"Eastgrove-Zeller Territory Carve-Out\",\"conclusion\":\"As of the May 16, 2012 notice, Section 7.6 as amended remains subject to the Territory Carve-Out, which Zeller extended for twelve months and did not revoke.\",\"entities\":[\"Eastgrove Systems LLC\",\"Zeller Materials Ltd.\",\"Distributor Agreement dated January 16, 2010\",\"Amendment No. 1 dated June 16, 2010\",\"Wilmington Side Letter dated April 16, 2011\",\"Notice dated May 16, 2012\"],\"evidence\":[{\"message_id\":\"doc-0ef51c3b62f11f1a\",\"quote\":\"1. Section 7.6 is amended by replacing \\\"the Southwest region of the United States\\\" with \\\"the Western region of the United States\\\" as the territory described in the Territory Restriction.\",\"why\":\"Amendment No. 1 changed the territorial limit.\"},{\"message_id\":\"doc-d1dc869ca79666ce\",\"quote\":\"Notwithstanding Section 7.6 of the Agreement as amended, Eastgrove Systems may sell the Products to customers in the area covered by the existing sales channel of Zeller Materials (the \\\"Territory Carve-Out\\\").\",\"why\":\"The side letter excepted the amended territorial limit.\"},{\"message_id\":\"doc-ff00fd95b153a310\",\"quote\":\"Zeller Materials confirms that the Territory Carve-Out granted by the side letter dated April 16, 2011 remains in effect and extends it for a further twelve months from the date of this notice. Zeller Materials does not revoke the Territory Carve-Out.\",\"why\":\"The latest document keeps and extends the exception rather than restoring the original limit.\"}]}],\"need_more\":[]}"
+}

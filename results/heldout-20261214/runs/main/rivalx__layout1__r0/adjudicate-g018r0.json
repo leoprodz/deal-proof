@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g018r0",
+ "usage": {
+  "prompt_tokens": 33107,
+  "completion_tokens": 129,
+  "total_tokens": 33236,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 73
+  }
+ },
+ "seconds": 3.49,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Stock Purchase Agreement dated November 14, 2018\", \"Trademark License Agreement dated April 1, 2016 (Exhibit A)\", \"any amendment or waiver to the Intellectual Property Agreement\"]}"
+}

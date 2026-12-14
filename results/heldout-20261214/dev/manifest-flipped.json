@@ -1,0 +1,107 @@
+{
+ "seed": 20261214,
+ "chains": [
+  {
+   "id": "chain-01a",
+   "topic": "liability-cap",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Redfern Energy Ltd.",
+    "Lowell Crest Packaging Co."
+   ],
+   "docs": {
+    "rule": "doc-07093c5159e5db9b",
+    "amendment": "doc-e55b2b7721c73d7e",
+    "exception": "doc-62063b24b84bcc73",
+    "notice": "doc-c00168d0a09fe163"
+   },
+   "files": {
+    "rule": "LOWELLCRESTPACKAGINGINC_08_10_2006-EX-10.1-SERVICES AGREEMENT.txt",
+    "amendment": "RedfernEnergyInc_20070110_10-K_EX-10.2_7652755_EX-10.2_Amendment No. 1 to Services Agreement.txt",
+    "exception": "LOWELLCRESTPACKAGINGINC_10_10_2007-EX-10.3-SIDE LETTER.txt",
+    "notice": "REDFERNENERGYINC_12_10_2008-EX-10.4-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-02a",
+   "topic": "exclusivity",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Marrow Creek Devices Inc.",
+    "Fairhaven Lane Media Inc."
+   ],
+   "docs": {
+    "rule": "doc-c4f9919ff4dbcdad",
+    "amendment": "doc-fabe0a1208610386",
+    "exception": "doc-3fe7429d34703b1c",
+    "notice": "doc-897ff0e104d068c6"
+   },
+   "files": {
+    "rule": "FairhavenLaneMediaInc_20160220_10-K_EX-10.2_1267280_EX-10.2_Supply Agreement.txt",
+    "amendment": "MarrowCreekDevicesInc_20160720_10-K_EX-10.3_5928641_EX-10.3_Amendment No. 1 to Supply Agreement.txt",
+    "exception": "FairhavenLaneMediaInc_20170520_10-K_EX-10.4_8922525_EX-10.4_Side Letter.txt",
+    "notice": "MarrowCreekDevicesInc_20180520_10-K_EX-10.5_5686355_EX-10.5_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-03a",
+   "topic": "minimum-purchase",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Elmstead Holdings Inc.",
+    "Juniper Bay Energy Co."
+   ],
+   "docs": {
+    "rule": "doc-e587aaef1641b4a9",
+    "amendment": "doc-f82dbebd2b469602",
+    "exception": "doc-7a18fd76b17fb902",
+    "notice": "doc-bdc958a7281c7732"
+   },
+   "files": {
+    "rule": "JuniperBayEnergyInc_20150506_10-K_EX-10.3_5171333_EX-10.3_Distribution Agreement.txt",
+    "amendment": "ElmsteadHoldingsInc_20151206_10-K_EX-10.4_3608485_EX-10.4_Amendment No. 1 to Distribution Agreement.txt",
+    "exception": "JuniperBayEnergyInc_20160706_10-K_EX-10.5_1851990_EX-10.5_Side Letter.txt",
+    "notice": "ElmsteadHoldingsInc_20170606_10-K_EX-10.6_2239336_EX-10.6_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-04a",
+   "topic": "termination-notice",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Hartwell Health Ltd.",
+    "Glenmoor Foods Ltd."
+   ],
+   "docs": {
+    "rule": "doc-9f5db2602f95c45f",
+    "amendment": "doc-9754e380561633e0",
+    "exception": "doc-fa08624d396f7b23",
+    "notice": "doc-d3fd0c4fbfaeaf0a"
+   },
+   "files": {
+    "rule": "GlenmoorFoodsInc_20140712_10-K_EX-10.4_6261652_EX-10.4_License Agreement.txt",
+    "amendment": "HartwellHealthInc_20141212_10-K_EX-10.5_7825746_EX-10.5_Amendment No. 1 to License Agreement.txt",
+    "exception": "GlenmoorFoodsInc_20151112_10-K_EX-10.6_3054810_EX-10.6_Side Letter.txt",
+    "notice": "HARTWELLHEALTHINC_06_12_2016-EX-10.7-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  }
+ ]
+}

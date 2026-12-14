@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g013r0",
+ "usage": {
+  "prompt_tokens": 1105,
+  "completion_tokens": 2122,
+  "total_tokens": 3227,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1616
+  }
+ },
+ "seconds": 25.61,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[\n  {\n    \"title\": \"Price Increase Limit exception (Price Reopener)\",\n    \"conclusion\": \"As of the latest document, the Atlanta Side Letter, the five percent annual Price Increase Limit in Supply Agreement Section 3.4 does not apply to increases Corvane Marine notifies in writing as necessary to recover raw material costs. The exception remains in effect until Sablewood Software revokes it by written notice.\",\n    \"entities\":[\n      \"Sablewood Software Co.\",\n      \"Corvane Marine Co.\",\n      \"Supply Agreement dated August 21, 2009\",\n      \"Atlanta Side Letter dated December 21, 2010\"\n    ],\n    \"evidence\":[\n      {\n        \"message_id\":\"doc-788070fd1b690518\",\n        \"quote\":\"Section 3.4. Price Adjustments. Corvane Marine may increase the prices of the Products once in each contract year by a percentage that does not exceed five percent of the prices then in effect (the \\\"Price Increase Limit\\\").\",\n        \"why\":\"This is the original contractual cap on annual price increases.\"\n      },\n      {\n        \"message_id\":\"doc-ffc7744ce7dcace7\",\n        \"quote\":\"Notwithstanding Section 3.4 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Corvane Marine notifies to Sablewood Software in writing as necessary to recover raw material costs (the \\\"Price Reopener\\\").\",\n        \"why\":\"This later side letter carves out raw-material-cost increases from the Price Increase Limit.\"\n      },\n      {\n        \"message_id\":\"doc-ffc7744ce7dcace7\",\n        \"quote\":\"This letter remains in effect until it is revoked by written notice from Sablewood Software to the other party. Except as stated here, the Agreement is unchanged.\",\n        \"why\":\"This shows the exception was not restored or withdrawn as of the latest document.\"\n      }\n    ]\n  }\n],\n\"need_more\":[\n  \"Amendment No. 1 dated January 21, 2010 to the Supply Agreement between Sablewood Software Co. and Corvane Marine Co.\",\n  \"Any written notice from Sablewood Software revoking the Price Reopener\",\n  \"Any later amendment or side letter after December 21, 2010 to the Sablewood Software\u2013Corvane Marine Supply Agreement\"\n]}"
+}

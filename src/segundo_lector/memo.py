@@ -30,7 +30,47 @@ def _real_findings(reads: list[object], manifest: dict, sources: dict[str, str])
     return out
 
 
+HELDOUT_ONE_LINE = ("The canary column is the score on the chains a reader could be tuned on. The "
+                    "held-out column is the score on chains of the same kind it was not tuned on. "
+                    "Both are planted synthetic controls, not a count of real risks missed.")
+FLAG_GAP = 0.15  # canary balanced accuracy above held-out by more than this is flagged
+
+
+def build_heldout_memo(manifest: dict, sources: dict[str, str], reads: list[object]) -> str:
+    """Per read: canary score next to held-out score, then the merged reads with false alarms."""
+    from segundo_lector import heldout
+
+    n = {g: sum(1 for c in manifest["chains"] if c["split"] == g) for g in ("canary", "heldout")}
+    lines = ["# Diligence coverage memo (canary and held-out chains)", "", f"**{HELDOUT_ONE_LINE}**", "",
+             "## Per read", "",
+             ("| Read | Canary: risks caught | Canary: false alarms | Held-out: risks caught | "
+              "Held-out: false alarms | Canary minus held-out (balanced accuracy) | Flag |"),
+             "|---|---|---|---|---|---|---|"]
+    for k, read in enumerate(reads, 1):
+        sc = heldout.score([read], manifest, sources)
+        c, h = sc["canary"], sc["heldout"]
+        gap = round(c["balanced_accuracy"] - h["balanced_accuracy"], 3)
+        flag = "looks good on canaries, fails held-out" if gap > FLAG_GAP else ""
+        lines.append(f"| {k} | {c['caught']} of {c['risk_chains']} | {c['false_alarms']} of {c['safe_chains']} "
+                     f"| {h['caught']} of {h['risk_chains']} | {h['false_alarms']} of {h['safe_chains']} "
+                     f"| {gap:+.3f} | {flag} |")
+    lines += ["", "## Reads merged in order (false alarms accumulate)", "",
+              ("| Reads merged | Risks caught (all) | False alarms (all) | Canary caught | Held-out caught "
+               "| Canary false alarms | Held-out false alarms |"), "|---|---|---|---|---|---|---|"]
+    for row in heldout.cumulative(reads, manifest, sources):
+        lines.append(f"| {row['reads']} | {row['caught']} | {row['false_alarms']} | {row['canary_caught']} "
+                     f"| {row['heldout_caught']} | {row['canary_false_alarms']} | {row['heldout_false_alarms']} |")
+    lines += ["", "## How to read this", "",
+              (f"The room has {n['canary']} canary chains and {n['heldout']} held-out chains, each half "
+               "ending in a live exposure and half ending safe. A safe chain with no alert measures the "
+               "absence of a false alarm, not understanding. If canaries follow held-out results this is an "
+               "exploratory signal for this fixture only; it is not a guarantee about real data rooms.")]
+    return "\n".join(lines) + "\n"
+
+
 def build_memo(manifest: dict, sources: dict[str, str], reads: list[object]) -> str:
+    if "chains" in manifest:
+        return build_heldout_memo(manifest, sources, reads)
     pairs = manifest["pairs"]
     res = score_reads(reads, manifest, sources)
     cum = res["cumulative_union"]

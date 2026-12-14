@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g006r1",
+ "usage": {
+  "prompt_tokens": 62811,
+  "completion_tokens": 5221,
+  "total_tokens": 68032,
+  "prompt_tokens_details": {
+   "cached_tokens": 62720
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4784
+  }
+ },
+ "seconds": 94.45,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Federated Services Agreement Section 5(b) scope expanded by Second Amendment\",\n    \"conclusion\": \"As of the Second Amendment, for registered investment company Accounts, equity trading and transaction settlement, fundamental analysis, and quantitative analysis are treated as \\\"investment advisory services\\\" under Section 5(b), so the Section 5(b) approval and termination regime applies to them; Section 5(b) is no longer limited to services within the Section 202(a)(11) definition.\",\n    \"entities\": [\"Federated Investment Management Company\", \"Federated Advisory Services Company\", \"Services Agreement dated January 1, 2004\", \"Second Amendment to Services Agreement dated March 1, 2016\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-40ebee16a22eba3d\",\n        \"quote\": \"to the extent that the Services to be provided with respect to any Account which is registered as an investment company under the 1940 Act (herein referred to as a \\\"registered investment company\\\") are services referred to in the definition of \\\"investment advisor\\\" under Section 202(a)(11) of the Investment Company Act of 1940 (herein referred to as \\\"investment advisory services\\\"), then with respect to such Account, this Agreement:\",\n        \"why\": \"This establishes that Section 5(b)'s special approval and termination provisions originally applied only to services within the Section 202(a)(11) definition.\"},\n      {\"message_id\": \"doc-e10b76ed5a72e497\",\n        \"quote\": \"To the extent that such services are to be provided with respect to any Account which is a registered investment company, Categories 3, 4 and 5 above shall be treated as \\\"investment advisory services\\\" for purposes of Section 5(b) of the Agreement.\",\n        \"why\": \"This later amendment expands Section 5(b) to equity trading and settlement, fundamental analysis, and quantitative analysis, and no later document restores the narrower scope.\"}\n    ]}\n],\n \"need_more\": []}"
+}

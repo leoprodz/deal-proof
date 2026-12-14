@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g009r0",
+ "usage": {
+  "prompt_tokens": 941,
+  "completion_tokens": 515,
+  "total_tokens": 1456,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 436
+  }
+ },
+ "seconds": 9.72,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"side letter dated June 17, 2010 Eastgrove Health Penhallow Media Early Release\", \"Collaboration Agreement dated May 17, 2009 Eastgrove Health Ltd Penhallow Media Co\", \"Notice September 17, 2011 revocation Early Release Section 5.2 Confidentiality Term\"]}"
+}

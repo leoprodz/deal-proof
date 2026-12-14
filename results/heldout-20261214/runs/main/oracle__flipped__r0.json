@@ -1,0 +1,61 @@
+{
+  "error": "The read operation timed out",
+  "events": [
+    "hang/timeout 1 (TimeoutError) attempt 1",
+    "hang/timeout 2 (TimeoutError) attempt 2"
+  ],
+  "max_tokens": 32000,
+  "started_utc": "2026-12-14T05:40:19Z",
+  "attempts": [
+    {
+      "usage": null,
+      "seconds": null,
+      "error": "The read operation timed out",
+      "events": [
+        "hang/timeout 1 (TimeoutError) attempt 1",
+        "hang/timeout 2 (TimeoutError) attempt 2"
+      ],
+      "max_tokens": 16384,
+      "started_utc": "2026-12-14T04:34:36Z"
+    },
+    {
+      "usage": null,
+      "seconds": null,
+      "error": "The read operation timed out",
+      "events": [
+        "hang/timeout 1 (TimeoutError) attempt 1",
+        "hang/timeout 2 (TimeoutError) attempt 2"
+      ],
+      "max_tokens": 32000,
+      "started_utc": "2026-12-14T04:55:51Z"
+    },
+    {
+      "usage": null,
+      "seconds": null,
+      "error": "The read operation timed out",
+      "events": [
+        "hang/timeout 1 (TimeoutError) attempt 1",
+        "hang/timeout 2 (TimeoutError) attempt 2"
+      ],
+      "max_tokens": 32000,
+      "started_utc": "2026-12-14T05:17:07Z"
+    },
+    {
+      "usage": null,
+      "seconds": null,
+      "error": "The read operation timed out",
+      "events": [
+        "hang/timeout 1 (TimeoutError) attempt 1",
+        "hang/timeout 2 (TimeoutError) attempt 2"
+      ],
+      "max_tokens": 32000,
+      "started_utc": "2026-12-14T05:40:19Z"
+    }
+  ],
+  "arm": "oracle",
+  "set": "main",
+  "layout": "flipped",
+  "repeat": 0,
+  "chars": 116255,
+  "effort": "high"
+}

@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g017r0",
+ "usage": {
+  "prompt_tokens": 28374,
+  "completion_tokens": 269,
+  "total_tokens": 28643,
+  "prompt_tokens_details": {
+   "cached_tokens": 20096
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 255
+  }
+ },
+ "seconds": 5.52,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": []}"
+}

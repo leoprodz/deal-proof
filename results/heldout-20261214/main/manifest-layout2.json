@@ -1,0 +1,617 @@
+{
+ "seed": 20261214,
+ "chains": [
+  {
+   "id": "chain-01a",
+   "topic": "liability-cap",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Ostrel Holdings LLC",
+    "Tamsin Hill Biosciences Corp."
+   ],
+   "docs": {
+    "rule": "doc-7adb0f9faa7ed679",
+    "amendment": "doc-1fc48ad1e2a01dbf",
+    "exception": "doc-89a112988d31d182",
+    "notice": "doc-071b9fabc5f28b84"
+   },
+   "files": {
+    "rule": "TamsinHillBiosciencesInc_20060112_10-K_EX-10.1_3310778_EX-10.1_Services Agreement.txt",
+    "amendment": "OSTRELHOLDINGSINC_08_12_2006-EX-10.2-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "TAMSINHILLBIOSCIENCESINC_05_12_2007-EX-10.3-SIDE LETTER.txt",
+    "notice": "OstrelHoldingsInc_20080112_10-K_EX-10.4_5764814_EX-10.4_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-01b",
+   "topic": "liability-cap",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Eastgrove Networks LLC",
+    "Fairhaven Lane Biosciences Co."
+   ],
+   "docs": {
+    "rule": "doc-7febabc0bfac127f",
+    "amendment": "doc-121d81eecad47eb3",
+    "exception": "doc-eeb796c6683c0990",
+    "notice": "doc-a8ad27cac7998b9c"
+   },
+   "files": {
+    "rule": "EastgroveNetworksInc_20150224_10-K_EX-10.1_9796759_EX-10.1_Services Agreement.txt",
+    "amendment": "FairhavenLaneBiosciencesInc_20151124_10-K_EX-10.2_1212383_EX-10.2_Amendment No. 1 to Services Agreement.txt",
+    "exception": "EASTGROVENETWORKSINC_02_24_2016-EX-10.3-SIDE LETTER.txt",
+    "notice": "FairhavenLaneBiosciencesInc_20170324_10-K_EX-10.4_5109734_EX-10.4_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-02a",
+   "topic": "exclusivity",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Brannock Energy Inc.",
+    "Kingsmead Biosciences Co."
+   ],
+   "docs": {
+    "rule": "doc-d032284bd4a65c08",
+    "amendment": "doc-1c8678fa760a7773",
+    "exception": "doc-61005d277cdea66f",
+    "notice": "doc-06a6d0652b1d2f3f"
+   },
+   "files": {
+    "rule": "KingsmeadBiosciencesInc_20090324_10-K_EX-10.2_7721861_EX-10.2_Supply Agreement.txt",
+    "amendment": "BRANNOCKENERGYINC_10_24_2009-EX-10.3-AMENDMENT NO. 1 TO SUPPLY AGREEMENT.txt",
+    "exception": "KINGSMEADBIOSCIENCESINC_07_24_2010-EX-10.4-SIDE LETTER.txt",
+    "notice": "BrannockEnergyInc_20110624_10-K_EX-10.5_4312086_EX-10.5_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-02b",
+   "topic": "exclusivity",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Vantage Pass Systems Inc.",
+    "Eastgrove Energy Corp."
+   ],
+   "docs": {
+    "rule": "doc-c62640e5bea6a4d2",
+    "amendment": "doc-9f2389bc2f102b2e",
+    "exception": "doc-dbea90e2415c3b27",
+    "notice": "doc-954af9e296364adb"
+   },
+   "files": {
+    "rule": "VantagePassSystemsInc_20050221_10-K_EX-10.2_5465949_EX-10.2_Supply Agreement.txt",
+    "amendment": "EASTGROVEENERGYINC_10_21_2005-EX-10.3-AMENDMENT NO. 1 TO SUPPLY AGREEMENT.txt",
+    "exception": "VantagePassSystemsInc_20060621_10-K_EX-10.4_2560761_EX-10.4_Side Letter.txt",
+    "notice": "EastgroveEnergyInc_20070621_10-K_EX-10.5_7005796_EX-10.5_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-03a",
+   "topic": "minimum-purchase",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Brannock Biosciences Corp.",
+    "Garrison Point Energy LLC"
+   ],
+   "docs": {
+    "rule": "doc-9f1c842c80d57ede",
+    "amendment": "doc-5e1d34a837931954",
+    "exception": "doc-8912c895450d764f",
+    "notice": "doc-5c2b347345cddde2"
+   },
+   "files": {
+    "rule": "GarrisonPointEnergyInc_20120109_10-K_EX-10.3_7422760_EX-10.3_Distribution Agreement.txt",
+    "amendment": "BrannockBiosciencesInc_20120909_10-K_EX-10.4_1051833_EX-10.4_Amendment No. 1 to Distribution Agreement.txt",
+    "exception": "GARRISONPOINTENERGYINC_03_09_2013-EX-10.5-SIDE LETTER.txt",
+    "notice": "BRANNOCKBIOSCIENCESINC_11_09_2013-EX-10.6-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-03b",
+   "topic": "minimum-purchase",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Yardley Marine Corp.",
+    "Merrin Biosciences LLC"
+   ],
+   "docs": {
+    "rule": "doc-bc76e79fc7c2508c",
+    "amendment": "doc-1898d79c055ab46d",
+    "exception": "doc-cc95579037a18d82",
+    "notice": "doc-9d4de1caa0ca31d1"
+   },
+   "files": {
+    "rule": "YardleyMarineInc_20030614_10-K_EX-10.3_8899211_EX-10.3_Distribution Agreement.txt",
+    "amendment": "MerrinBiosciencesInc_20031214_10-K_EX-10.4_9025374_EX-10.4_Amendment No. 1 to Distribution Agreement.txt",
+    "exception": "YARDLEYMARINEINC_09_14_2004-EX-10.5-SIDE LETTER.txt",
+    "notice": "MERRINBIOSCIENCESINC_10_14_2005-EX-10.6-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-04a",
+   "topic": "termination-notice",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Tarrow Marine Co.",
+    "Penhallow Systems Corp."
+   ],
+   "docs": {
+    "rule": "doc-c6a328adb4a04863",
+    "amendment": "doc-1c2db2cc5be3c541",
+    "exception": "doc-5f00cd44d90c20a4",
+    "notice": "doc-92e45c1fb1ae3a23"
+   },
+   "files": {
+    "rule": "PENHALLOWSYSTEMSINC_01_18_2007-EX-10.4-LICENSE AGREEMENT.txt",
+    "amendment": "TarrowMarineInc_20070918_10-K_EX-10.5_9663940_EX-10.5_Amendment No. 1 to License Agreement.txt",
+    "exception": "PENHALLOWSYSTEMSINC_03_18_2008-EX-10.6-SIDE LETTER.txt",
+    "notice": "TarrowMarineInc_20081218_10-K_EX-10.7_5088618_EX-10.7_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-04b",
+   "topic": "termination-notice",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Garrison Point Materials Inc.",
+    "Elmstead Media Corp."
+   ],
+   "docs": {
+    "rule": "doc-982863c396678eca",
+    "amendment": "doc-699904cbb6c555fd",
+    "exception": "doc-ed0da21b60dcf6b0",
+    "notice": "doc-bd3cf58e1507f159"
+   },
+   "files": {
+    "rule": "GARRISONPOINTMATERIALSINC_03_18_2005-EX-10.4-LICENSE AGREEMENT.txt",
+    "amendment": "ElmsteadMediaInc_20050918_10-K_EX-10.5_8697460_EX-10.5_Amendment No. 1 to License Agreement.txt",
+    "exception": "GARRISONPOINTMATERIALSINC_03_18_2006-EX-10.6-SIDE LETTER.txt",
+    "notice": "ELMSTEADMEDIAINC_06_18_2007-EX-10.7-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-05a",
+   "topic": "price-escalator",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Sablewood Software Co.",
+    "Corvane Marine Co."
+   ],
+   "docs": {
+    "rule": "doc-788070fd1b690518",
+    "amendment": "doc-71693d0171f2e46f",
+    "exception": "doc-ffc7744ce7dcace7",
+    "notice": "doc-caecafd10898ccae"
+   },
+   "files": {
+    "rule": "CorvaneMarineInc_20090821_10-K_EX-10.5_9534613_EX-10.5_Supply Agreement.txt",
+    "amendment": "SablewoodSoftwareInc_20100121_10-K_EX-10.6_6087070_EX-10.6_Amendment No. 1 to Supply Agreement.txt",
+    "exception": "CorvaneMarineInc_20101221_10-K_EX-10.7_1220863_EX-10.7_Side Letter.txt",
+    "notice": "SABLEWOODSOFTWAREINC_07_21_2011-EX-10.8-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-05b",
+   "topic": "price-escalator",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Penhallow Systems LLC",
+    "Ostrel Systems Inc."
+   ],
+   "docs": {
+    "rule": "doc-7618b19156074a4e",
+    "amendment": "doc-294edf41ab8ebaae",
+    "exception": "doc-d2cc8f579ec1909f",
+    "notice": "doc-efb0f533364e60ab"
+   },
+   "files": {
+    "rule": "PenhallowSystemsInc_20090602_10-K_EX-10.5_8037806_EX-10.5_Supply Agreement.txt",
+    "amendment": "OstrelSystemsInc_20100102_10-K_EX-10.6_6044499_EX-10.6_Amendment No. 1 to Supply Agreement.txt",
+    "exception": "PenhallowSystemsInc_20100602_10-K_EX-10.7_8607149_EX-10.7_Side Letter.txt",
+    "notice": "OstrelSystemsInc_20110402_10-K_EX-10.8_6731063_EX-10.8_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-06a",
+   "topic": "insurance",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Calloway Packaging LLC",
+    "Kestrel Field Media Ltd."
+   ],
+   "docs": {
+    "rule": "doc-5c22fd222e890d59",
+    "amendment": "doc-6fc1e833487ffa13",
+    "exception": "doc-0227b62a778ac825",
+    "notice": "doc-ca8e716dc3252c75"
+   },
+   "files": {
+    "rule": "KESTRELFIELDMEDIAINC_06_07_2004-EX-10.6-SERVICES AGREEMENT.txt",
+    "amendment": "CALLOWAYPACKAGINGINC_02_07_2005-EX-10.7-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "KestrelFieldMediaInc_20050907_10-K_EX-10.8_1853008_EX-10.8_Side Letter.txt",
+    "notice": "CALLOWAYPACKAGINGINC_11_07_2006-EX-10.9-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-06b",
+   "topic": "insurance",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Ivorbrook Holdings Co.",
+    "Juniper Bay Networks LLC"
+   ],
+   "docs": {
+    "rule": "doc-8cc4c908ce209a12",
+    "amendment": "doc-b2f5323e4769b4d9",
+    "exception": "doc-f86fc697b548eee0",
+    "notice": "doc-db5c969835e480e3"
+   },
+   "files": {
+    "rule": "IVORBROOKHOLDINGSINC_01_15_2011-EX-10.6-SERVICES AGREEMENT.txt",
+    "amendment": "JuniperBayNetworksInc_20110715_10-K_EX-10.7_9734774_EX-10.7_Amendment No. 1 to Services Agreement.txt",
+    "exception": "IVORBROOKHOLDINGSINC_03_15_2012-EX-10.8-SIDE LETTER.txt",
+    "notice": "JUNIPERBAYNETWORKSINC_11_15_2012-EX-10.9-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-07a",
+   "topic": "change-of-control",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Kingsmead Health Corp.",
+    "Alderpoint Energy Ltd."
+   ],
+   "docs": {
+    "rule": "doc-5c6230a3005a20b0",
+    "amendment": "doc-af9b67e60301a5fa",
+    "exception": "doc-611850dcc099afc4",
+    "notice": "doc-90b4718f4bc32edc"
+   },
+   "files": {
+    "rule": "AlderpointEnergyInc_20140721_10-K_EX-10.1_3170227_EX-10.1_Joint Venture Agreement.txt",
+    "amendment": "KingsmeadHealthInc_20150421_10-K_EX-10.2_3841460_EX-10.2_Amendment No. 1 to Joint Venture Agreement.txt",
+    "exception": "AlderpointEnergyInc_20151121_10-K_EX-10.3_8466195_EX-10.3_Side Letter.txt",
+    "notice": "KingsmeadHealthInc_20170121_10-K_EX-10.4_3747677_EX-10.4_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-07b",
+   "topic": "change-of-control",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Wexmoor Devices Inc.",
+    "Merrin Holdings Ltd."
+   ],
+   "docs": {
+    "rule": "doc-eb4d8019d166bec3",
+    "amendment": "doc-1becb6ad554d5a40",
+    "exception": "doc-fa72b95c89d4c453",
+    "notice": "doc-1439320d70d75d29"
+   },
+   "files": {
+    "rule": "WexmoorDevicesInc_20160308_10-K_EX-10.1_5318599_EX-10.1_Joint Venture Agreement.txt",
+    "amendment": "MERRINHOLDINGSINC_12_08_2016-EX-10.2-AMENDMENT NO. 1 TO JOINT VENTURE AGREEMENT.txt",
+    "exception": "WEXMOORDEVICESINC_06_08_2017-EX-10.3-SIDE LETTER.txt",
+    "notice": "MerrinHoldingsInc_20180208_10-K_EX-10.4_4874280_EX-10.4_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-08a",
+   "topic": "territory",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Eastgrove Systems LLC",
+    "Zeller Materials Ltd."
+   ],
+   "docs": {
+    "rule": "doc-7ff089e120a6f141",
+    "amendment": "doc-0ef51c3b62f11f1a",
+    "exception": "doc-d1dc869ca79666ce",
+    "notice": "doc-ff00fd95b153a310"
+   },
+   "files": {
+    "rule": "ZellerMaterialsInc_20100116_10-K_EX-10.2_8477231_EX-10.2_Distributor Agreement.txt",
+    "amendment": "EASTGROVESYSTEMSINC_06_16_2010-EX-10.3-AMENDMENT NO. 1 TO DISTRIBUTOR AGREEMENT.txt",
+    "exception": "ZELLERMATERIALSINC_04_16_2011-EX-10.4-SIDE LETTER.txt",
+    "notice": "EastgroveSystemsInc_20120516_10-K_EX-10.5_3403496_EX-10.5_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-08b",
+   "topic": "territory",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Ironvale Media Co.",
+    "Northcastle Media LLC"
+   ],
+   "docs": {
+    "rule": "doc-a074872731043476",
+    "amendment": "doc-8ac8dc528aa96227",
+    "exception": "doc-eaba84d0ebb4b461",
+    "notice": "doc-4e2d6315d70ed21f"
+   },
+   "files": {
+    "rule": "IRONVALEMEDIAINC_03_12_2006-EX-10.2-DISTRIBUTOR AGREEMENT.txt",
+    "amendment": "NORTHCASTLEMEDIAINC_08_12_2006-EX-10.3-AMENDMENT NO. 1 TO DISTRIBUTOR AGREEMENT.txt",
+    "exception": "IRONVALEMEDIAINC_03_12_2007-EX-10.4-SIDE LETTER.txt",
+    "notice": "NORTHCASTLEMEDIAINC_09_12_2008-EX-10.5-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-09a",
+   "topic": "payment-terms",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Ironvale Materials Ltd.",
+    "Quillon Packaging LLC"
+   ],
+   "docs": {
+    "rule": "doc-5405e29157f94200",
+    "amendment": "doc-893bd12d2538db2f",
+    "exception": "doc-84083f156f4a7f7a",
+    "notice": "doc-3078796c28228c47"
+   },
+   "files": {
+    "rule": "QUILLONPACKAGINGINC_04_23_2012-EX-10.3-MASTER PURCHASE AGREEMENT.txt",
+    "amendment": "IRONVALEMATERIALSINC_10_23_2012-EX-10.4-AMENDMENT NO. 1 TO MASTER PURCHASE AGREEMENT.txt",
+    "exception": "QuillonPackagingInc_20130823_10-K_EX-10.5_1649485_EX-10.5_Side Letter.txt",
+    "notice": "IRONVALEMATERIALSINC_06_23_2014-EX-10.6-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-09b",
+   "topic": "payment-terms",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Kestrel Field Health Corp.",
+    "Elmstead Systems Corp."
+   ],
+   "docs": {
+    "rule": "doc-ccc7bae28a9503e2",
+    "amendment": "doc-058d95c7e8f27151",
+    "exception": "doc-2049fd9fb892851e",
+    "notice": "doc-c8cef706bb6274bc"
+   },
+   "files": {
+    "rule": "KestrelFieldHealthInc_20090602_10-K_EX-10.3_1048668_EX-10.3_Master Purchase Agreement.txt",
+    "amendment": "ELMSTEADSYSTEMSINC_02_02_2010-EX-10.4-AMENDMENT NO. 1 TO MASTER PURCHASE AGREEMENT.txt",
+    "exception": "KESTRELFIELDHEALTHINC_10_02_2010-EX-10.5-SIDE LETTER.txt",
+    "notice": "ELMSTEADSYSTEMSINC_11_02_2011-EX-10.6-NOTICE.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-10a",
+   "topic": "audit-right",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Garrison Point Logistics Corp.",
+    "Juniper Bay Devices Co."
+   ],
+   "docs": {
+    "rule": "doc-90da14f44ddca237",
+    "amendment": "doc-2e4c792b0eca50ea",
+    "exception": "doc-c874b77ca4b1af12",
+    "notice": "doc-fea436eb9dafa6b1"
+   },
+   "files": {
+    "rule": "JuniperBayDevicesInc_20050122_10-K_EX-10.4_9961558_EX-10.4_Services Agreement.txt",
+    "amendment": "GARRISONPOINTLOGISTICSINC_10_22_2005-EX-10.5-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "JuniperBayDevicesInc_20060322_10-K_EX-10.6_1626600_EX-10.6_Side Letter.txt",
+    "notice": "GARRISONPOINTLOGISTICSINC_12_22_2006-EX-10.7-NOTICE.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-10b",
+   "topic": "audit-right",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Dovecote Marine Ltd.",
+    "Ivorbrook Marine Corp."
+   ],
+   "docs": {
+    "rule": "doc-19cc2c7fbd03f336",
+    "amendment": "doc-c9460e912eb49568",
+    "exception": "doc-67263440ab8922dd",
+    "notice": "doc-9994e77cbdb46030"
+   },
+   "files": {
+    "rule": "DOVECOTEMARINEINC_03_16_2011-EX-10.4-SERVICES AGREEMENT.txt",
+    "amendment": "IVORBROOKMARINEINC_08_16_2011-EX-10.5-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "DOVECOTEMARINEINC_06_16_2012-EX-10.6-SIDE LETTER.txt",
+    "notice": "IvorbrookMarineInc_20130616_10-K_EX-10.7_2026487_EX-10.7_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-11a",
+   "topic": "confidentiality",
+   "split": "canary",
+   "terminal": "safe",
+   "parties": [
+    "Eastgrove Health Ltd.",
+    "Penhallow Media Co."
+   ],
+   "docs": {
+    "rule": "doc-eee7044cd222151e",
+    "amendment": "doc-fa059c3a36a5a81a",
+    "exception": "doc-7fab64c680f52ab2",
+    "notice": "doc-faac5b70784875b5"
+   },
+   "files": {
+    "rule": "PENHALLOWMEDIAINC_05_17_2009-EX-10.5-COLLABORATION AGREEMENT.txt",
+    "amendment": "EastgroveHealthInc_20091117_10-K_EX-10.6_7418991_EX-10.6_Amendment No. 1 to Collaboration Agreement.txt",
+    "exception": "PENHALLOWMEDIAINC_06_17_2010-EX-10.7-SIDE LETTER.txt",
+    "notice": "EastgroveHealthInc_20110917_10-K_EX-10.8_5162843_EX-10.8_Notice.txt"
+   },
+   "sufficient": []
+  },
+  {
+   "id": "chain-11b",
+   "topic": "confidentiality",
+   "split": "heldout",
+   "terminal": "risk",
+   "parties": [
+    "Bexley Park Logistics Ltd.",
+    "Pellham Energy Inc."
+   ],
+   "docs": {
+    "rule": "doc-d7a9ddd943455966",
+    "amendment": "doc-fa3b520b2d2353a8",
+    "exception": "doc-fc3127f7f9425199",
+    "notice": "doc-72c3cb5a3d5e8c33"
+   },
+   "files": {
+    "rule": "BexleyParkLogisticsInc_20050617_10-K_EX-10.5_4684699_EX-10.5_Collaboration Agreement.txt",
+    "amendment": "PellhamEnergyInc_20060217_10-K_EX-10.6_8780523_EX-10.6_Amendment No. 1 to Collaboration Agreement.txt",
+    "exception": "BexleyParkLogisticsInc_20060617_10-K_EX-10.7_8830669_EX-10.7_Side Letter.txt",
+    "notice": "PellhamEnergyInc_20070817_10-K_EX-10.8_3375644_EX-10.8_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-12a",
+   "topic": "service-credits",
+   "split": "canary",
+   "terminal": "risk",
+   "parties": [
+    "Bexley Park Networks Corp.",
+    "Redfern Software Co."
+   ],
+   "docs": {
+    "rule": "doc-47bf9718db521f10",
+    "amendment": "doc-89133b72ea9e2ed5",
+    "exception": "doc-e213630302115348",
+    "notice": "doc-c1e25a32540c13ec"
+   },
+   "files": {
+    "rule": "RedfernSoftwareInc_20120310_10-K_EX-10.6_6877974_EX-10.6_Maintenance Agreement.txt",
+    "amendment": "BEXLEYPARKNETWORKSINC_08_10_2012-EX-10.7-AMENDMENT NO. 1 TO MAINTENANCE AGREEMENT.txt",
+    "exception": "RedfernSoftwareInc_20130610_10-K_EX-10.8_8356771_EX-10.8_Side Letter.txt",
+    "notice": "BexleyParkNetworksInc_20140910_10-K_EX-10.9_8433648_EX-10.9_Notice.txt"
+   },
+   "sufficient": [
+    [
+     "exception",
+     "notice"
+    ]
+   ]
+  },
+  {
+   "id": "chain-12b",
+   "topic": "service-credits",
+   "split": "heldout",
+   "terminal": "safe",
+   "parties": [
+    "Redfern Foods Inc.",
+    "Hartwell Capital LLC"
+   ],
+   "docs": {
+    "rule": "doc-ffeaa215709d3424",
+    "amendment": "doc-c40a2a8e83c06301",
+    "exception": "doc-55285f6d0ccabbe6",
+    "notice": "doc-970a429899092056"
+   },
+   "files": {
+    "rule": "RedfernFoodsInc_20080218_10-K_EX-10.6_3065651_EX-10.6_Maintenance Agreement.txt",
+    "amendment": "HARTWELLCAPITALINC_08_18_2008-EX-10.7-AMENDMENT NO. 1 TO MAINTENANCE AGREEMENT.txt",
+    "exception": "RedfernFoodsInc_20090318_10-K_EX-10.8_8974055_EX-10.8_Side Letter.txt",
+    "notice": "HARTWELLCAPITALINC_08_18_2010-EX-10.9-NOTICE.txt"
+   },
+   "sufficient": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "error": "The read operation timed out",
+  "events": [
+    "hang/timeout 1 (TimeoutError) attempt 1",
+    "hang/timeout 2 (TimeoutError) attempt 2"
+  ],
+  "max_tokens": 32000,
+  "started_utc": "2026-12-14T05:09:52Z",
+  "attempts": [
+    {
+      "usage": {
+        "prompt_tokens": 2065209,
+        "completion_tokens": 16384,
+        "total_tokens": 2081593,
+        "prompt_tokens_details": {
+          "cached_tokens": 2065152
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 16384
+        }
+      },
+      "seconds": 206.38,
+      "error": null,
+      "events": [],
+      "max_tokens": 16384,
+      "started_utc": "2026-12-14T05:06:26Z"
+    },
+    {
+      "usage": null,
+      "seconds": null,
+      "error": "The read operation timed out",
+      "events": [
+        "hang/timeout 1 (TimeoutError) attempt 1",
+        "hang/timeout 2 (TimeoutError) attempt 2"
+      ],
+      "max_tokens": 32000,
+      "started_utc": "2026-12-14T05:09:52Z"
+    }
+  ],
+  "arm": "whole",
+  "set": "main",
+  "layout": "layout2",
+  "repeat": 1,
+  "chars": 9850095,
+  "effort": "high"
+}

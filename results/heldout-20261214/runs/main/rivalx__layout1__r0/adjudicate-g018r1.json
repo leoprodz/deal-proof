@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g018r1",
+ "usage": {
+  "prompt_tokens": 79474,
+  "completion_tokens": 3396,
+  "total_tokens": 82870,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3313
+  }
+ },
+ "seconds": 69.2,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Manufacturing and Supply Agreement dated December 8, 2009 between Columbia Laboratories (Bermuda) Ltd and Fleet Laboratories Limited\", \"Amendment No. 1 to Manufacturing and Supply Agreement dated 31 December 2013\", \"Any amendment, waiver or side letter to the Armstrong Intellectual Property Agreement dated December 31, 2018\"]}"
+}

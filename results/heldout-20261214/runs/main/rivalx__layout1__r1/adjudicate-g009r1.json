@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g009r1",
+ "usage": {
+  "prompt_tokens": 81414,
+  "completion_tokens": 6931,
+  "total_tokens": 88345,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6791
+  }
+ },
+ "seconds": 41.58,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Master Purchase Agreement dated June 2, 2009 between Kestrel Field Health Corp. and Elmstead Systems Corp., including Amendment No. 1 dated February 2, 2010 (Section 3.2 payment terms)\", \"Supply Agreement dated June 2, 2009 between Penhallow Systems LLC and Ostrel Systems Inc., including Amendment No. 1 dated January 2, 2010 (Section 2.2 Price Increase Limit)\", \"Any revocation notice from Elmstead Systems Corp. to Kestrel Field Health Corp. or from Penhallow Systems LLC to Ostrel Systems Inc.\"]}"
+}

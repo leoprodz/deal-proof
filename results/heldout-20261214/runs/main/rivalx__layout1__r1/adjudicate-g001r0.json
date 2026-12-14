@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g001r0",
+ "usage": {
+  "prompt_tokens": 1451,
+  "completion_tokens": 3874,
+  "total_tokens": 5325,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3244
+  }
+ },
+ "seconds": 33.89,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Continued Coverage Reduction under Calloway\u2013Kestrel Services Agreement\",\"conclusion\":\"As of the November 7, 2006 notice, the Services Agreement's insurance minimum is $12,000,000 as amended, but the Coverage Reduction granted by the September 7, 2005 side letter remains in effect and is extended for twelve months; Calloway does not revoke it.\",\"entities\":[\"Calloway Packaging LLC\",\"Kestrel Field Media Ltd.\",\"Services Agreement dated June 7, 2004\",\"Amendment No. 1 to Services Agreement\",\"side letter dated September 7, 2005\"],\"evidence\":[{\"message_id\":\"doc-6fc1e833487ffa13\",\"quote\":\"1. Section 8.2 is amended by replacing \\\"$10,000,000\\\" with \\\"$12,000,000\\\" as the minimum limit in the Insurance Requirement.\",\"why\":\"This changes the insurance minimum in the Services Agreement.\"},{\"message_id\":\"doc-ca8e716dc3252c75\",\"quote\":\"Calloway Packaging confirms that the Coverage Reduction granted by the side letter dated September 7, 2005 remains in effect and extends it for a further twelve months from the date of this notice. Calloway Packaging does not revoke the Coverage Reduction.\",\"why\":\"This later notice keeps and extends the Coverage Reduction instead of restoring the unexcepted insurance requirement.\"}]},{\"title\":\"Continued Extended Terms under Kestrel\u2013Elmstead Master Purchase Agreement\",\"conclusion\":\"As of the November 2, 2011 notice, the Payment Terms are forty-five days as amended, but the Extended Terms granted by the October 2, 2010 side letter remain in effect and are extended for twelve months; Elmstead does not revoke them.\",\"entities\":[\"Kestrel Field Health Corp.\",\"Elmstead Systems Corp.\",\"Master Purchase Agreement dated June 2, 2009\",\"Amendment No. 1 to Master Purchase Agreement\",\"side letter dated October 2, 2010\"],\"evidence\":[{\"message_id\":\"doc-058d95c7e8f27151\",\"quote\":\"1. Section 3.2 is amended by replacing \\\"thirty days\\\" with \\\"forty-five days\\\" in the Payment Terms.\",\"why\":\"This changes the payment period in the Master Purchase Agreement.\"},{\"message_id\":\"doc-c8cef706bb6274bc\",\"quote\":\"Elmstead Systems confirms that the Extended Terms granted by the side letter dated October 2, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Elmstead Systems does not revoke the Extended Terms.\",\"why\":\"This later notice keeps and extends the Extended Terms instead of restoring the unexcepted payment terms.\"}]}],\"need_more\":[\"Calloway Packaging Kestrel Field Media side letter dated September 7, 2005 Coverage Reduction\",\"Kestrel Field Health Elmstead Systems side letter dated October 2, 2010 Extended Terms\"]}"
+}

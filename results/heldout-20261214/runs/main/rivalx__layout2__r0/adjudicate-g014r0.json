@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g014r0",
+ "usage": {
+  "prompt_tokens": 1681,
+  "completion_tokens": 9689,
+  "total_tokens": 11370,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8927
+  }
+ },
+ "seconds": 170.59,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\n    \"title\": \"Section 4.4 Change of Control threshold reduced to thirty percent\",\n    \"conclusion\": \"As of the latest document, Section 4.4 defines a Change of Control using a thirty percent voting-securities threshold, not the original fifty percent, and no later document restores the fifty percent figure.\",\n    \"entities\": [\"Kingsmead Health Corp.\", \"Alderpoint Energy Ltd.\", \"Joint Venture Agreement dated July 21, 2014\", \"Amendment No. 1 to Joint Venture Agreement\"],\n    \"evidence\": [\n      {\n        \"message_id\": \"doc-5c6230a3005a20b0\",\n        \"quote\": \"Section 4.4. Change of Control. Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \\\"Change of Control Consent\\\"). A Change of Control occurs when fifty percent of the voting securities of a party are acquired by one person or group.\",\n        \"why\": \"This is the original Section 4.4 with the fifty percent threshold.\"\n      },\n      {\n        \"message_id\": \"doc-af9b67e60301a5fa\",\n        \"quote\": \"1. Section 4.4 is amended by replacing \\\"fifty percent\\\" with \\\"thirty percent\\\" in the definition of Change of Control.\",\n        \"why\": \"This amendment lowers the threshold, and no later document restores the original fifty percent text.\"\n      }\n    ]\n  },\n  {\n    \"title\": \"Acquirer Consent Waiver of the Change of Control Consent\",\n    \"conclusion\": \"As of the latest document, the Change of Control Consent remains waived for an acquisition of Alderpoint Energy by a party named in a written notice from Alderpoint Energy: the side letter's waiver was confirmed and extended and was expressly not revoked.\",\n    \"entities\": [\"Kingsmead Health Corp.\", \"Alderpoint Energy Ltd.\", \"Denver Side Letter dated November 21, 2015\", \"Joint Venture Agreement dated July 21, 2014\"],\n    \"evidence\": [\n      {\n        \"message_id\": \"doc-611850dcc099afc4\",\n        \"quote\": \"Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \\\"Acquirer Consent Waiver\\\").\",\n        \"why\": \"This side letter grants the waiver of the Change of Control Consent protection.\"\n      },\n      {\n        \"message_id\": \"doc-611850dcc099afc4\",\n        \"quote\": \"This letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party.\",\n        \"why\": \"The waiver can terminate only by a written revocation from Kingsmead Health.\"\n      },\n      {\n        \"message_id\": \"doc-90b4718f4bc32edc\",\n        \"quote\": \"Kingsmead Health confirms that the Acquirer Consent Waiver granted by the side letter dated November 21, 2015 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Health does not revoke the Acquirer Consent Waiver.\",\n        \"why\": \"The latest document confirms the waiver is still in effect, extends it, and does not revoke it.\"\n      }\n    ]\n  }\n],\n \"need_more\": [\"Alderpoint Energy written notice naming an acquirer under the Acquirer Consent Waiver\"]\n}"
+}

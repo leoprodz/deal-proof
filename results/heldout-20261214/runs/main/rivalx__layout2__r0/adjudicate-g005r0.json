@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g005r0",
+ "usage": {
+  "prompt_tokens": 1658,
+  "completion_tokens": 2275,
+  "total_tokens": 3933,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1827
+  }
+ },
+ "seconds": 29.95,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Minimum Purchase Commitment increased to $1,800,000\",\"conclusion\":\"As of the October 14, 2005 notice, Section 6.6 of the Distribution Agreement remains in force as amended by Amendment No. 1, with the Minimum Purchase Commitment at $1,800,000 rather than the original $1,200,000.\",\"entities\":[\"Yardley Marine Corp.\",\"Merrin Biosciences LLC\",\"Distribution Agreement dated June 14, 2003\",\"Amendment No. 1 to Distribution Agreement\",\"Notice dated October 14, 2005\"],\"evidence\":[{\"message_id\":\"doc-bc76e79fc7c2508c\",\"quote\":\"Section 6.6. Minimum Purchases. In each contract year Yardley Marine shall purchase Products with an aggregate price of at least $1,200,000 (the \\\"Minimum Purchase Commitment\\\"). If Yardley Marine purchases less, Yardley Marine shall pay Merrin Biosciences the shortfall within thirty days after year end.\",\"why\":\"This is the original Minimum Purchase Commitment in the Distribution Agreement.\"},{\"message_id\":\"doc-1898d79c055ab46d\",\"quote\":\"1. Section 6.6 is amended by replacing \\\"$1,200,000\\\" with \\\"$1,800,000\\\" as the amount of the Minimum Purchase Commitment.\",\"why\":\"Amendment No. 1 changed the Minimum Purchase Commitment from $1,200,000 to $1,800,000.\"},{\"message_id\":\"doc-9d4de1caa0ca31d1\",\"quote\":\"Merrin Biosciences revokes the Shortfall Waiver granted by the side letter dated September 14, 2004, effective as of the date of this notice. From that date Section 6.6 of the Agreement, as amended by Amendment No. 1, applies in full, including the Minimum Purchase Commitment.\",\"why\":\"The latest document confirms that Section 6.6 applies as amended by Amendment No. 1, so the original $1,200,000 amount is not restored.\"}]}],\"need_more\":[]}"
+}

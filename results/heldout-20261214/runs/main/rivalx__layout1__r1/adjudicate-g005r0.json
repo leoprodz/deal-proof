@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g005r0",
+ "usage": {
+  "prompt_tokens": 18801,
+  "completion_tokens": 10691,
+  "total_tokens": 29492,
+  "prompt_tokens_details": {
+   "cached_tokens": 18688
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10095
+  }
+ },
+ "seconds": 184.46,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [{\"title\": \"Minimum Annual Order Volume under the Heritage Manufacturing Agreement\", \"conclusion\": \"The original MAOV clause was removed and replaced by Amendment No. 1, and Amendment No. 2 renamed the defined \\\"Units\\\" as \\\"Tetra Units\\\" without restoring the original MAOV. As of the latest document, the MAOV is not in force as originally written.\", \"entities\": [\"Premier Nutrition Corporation\", \"Stremick's Heritage Foods, LLC\", \"Manufacturing Agreement dated July 1, 2017\"], \"evidence\": [{\"message_id\": \"doc-9bfc2a93253918d0\", \"quote\": \"(c) Minimum Annual Order Volume. During the Term of this Agreement, Premier shall be required to purchase a Minimum Annual Order Volume (\\\"MAOV\\\") of [***] (\\\"Units\\\") for each twelve-month period commencing July 1, 2017, and for the six-month period commencing July 1, 2022 and ending December 31, 2022, Premier will be required to purchase [***] Units (the twelve-month periods and the six month period are each a \\\"Contract Period\\\").\", \"why\": \"This is the original MAOV obligation in the Manufacturing Agreement.\"}, {\"message_id\": \"doc-db72309cf4fd16bc\", \"quote\": \"1. The Parties hereby agree to remove Section 2(c) in its entirety and replace it with the following:\\n\\nDuring the Term of this Agreement, Premier shall be required to purchase a Minimum Annual Order Volume (\\\"MAOV\\\") of [***] (\\\"Units\\\") for the twelve-month period commencing July 1, 2018 and ending June 30, 2019. The MAOV [***] Units for each twelve-month period commencing July 1, 2019 through the end of the Term, contingent upon commercial aseptic production at Heritage's [***] facility and approval of that facility by Premier by January 1, 2019. For the avoidance of doubt, the six-month period commencing July 1, 2022 and ending December 31, 2022, Premier will be required to purchase [***] (the twelve-month periods and the six-month period are each a \\\"Contract Period\\\").\", \"why\": \"Amendment No. 1 expressly removes Section 2(c) and substitutes a different MAOV formula.\"}, {\"message_id\": \"doc-203a4b1699ac6fc3\", \"quote\": \"b. Section 2(c) of the Agreement is amended so that the term \\\"Units\\\" as defined therein is now referred to as \\\"Tetra Units\\\".\", \"why\": \"Amendment No. 2 further modifies the MAOV terminology but does not restore the original MAOV clause.\"}], \"need_more\": []}]}"
+}

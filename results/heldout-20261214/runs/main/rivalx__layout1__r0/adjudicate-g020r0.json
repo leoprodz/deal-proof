@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g020r0",
+ "usage": {
+  "prompt_tokens": 43060,
+  "completion_tokens": 371,
+  "total_tokens": 43431,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 302
+  }
+ },
+ "seconds": 8.58,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"amendment to Howmedica Osteonics / Conformis Development Agreement\", \"Equifax Certegy Intellectual Property Agreement amendment or assignment\", \"Conformis Distribution Agreement Section 2.3.3.4 or 2.3.5 termination of exclusivity\"]}"
+}

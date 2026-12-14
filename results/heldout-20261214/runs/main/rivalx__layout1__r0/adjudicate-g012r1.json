@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g012r1",
+ "usage": {
+  "prompt_tokens": 66243,
+  "completion_tokens": 11373,
+  "total_tokens": 77616,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10725
+  }
+ },
+ "seconds": 206.13,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Cargill\u2013BioAmber non-compete narrowed for BRI and MCC-17 scale-up\",\n    \"conclusion\": \"As of the latest amendment document, Section 13.9 of the April 15, 2010 Development Agreement remains subject to added exceptions that let BioAmber fund the BRI Project and conduct the Scale-up and Production Project (including MCC-17 work), subject to converting the Pomacle and Sarnia facilities to CB1; the original non-compete has not been restored.\",\n    \"entities\": [\"Cargill, Incorporated\", \"BioAmber S.A.S. (Bioamber)\", \"Development Agreement dated April 15, 2010\", \"First Amendment effective July 5, 2011\", \"October 2011 amendments to the Development Agreement and Commercial License\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-31d8d377708deec6\",\n        \"quote\": \"Bioamber will not itself or with or through third parties engage in the development of biocatalysts other than E. coli for the production of succinic acid or salts thereof, except for the development activities under the terms and conditions of this Development Agreement. This obligation endures for the Term of this Development Agreement.\",\n        \"why\": \"This is the original non-compete obligation in Section 13.9 of the Development Agreement.\"},\n      {\"message_id\": \"doc-42735279e510866d\",\n        \"quote\": \"Section 13.9 of the Development Agreement is amended to add the following at the end of the Section\",\n        \"why\": \"The later amendment expressly modifies Section 13.9.\"},\n      {\"message_id\": \"doc-42735279e510866d\",\n        \"quote\": \"Notwithstanding the above, Bioamber may fund the BRI Project up until the Methylotroph (or re-engineered Methylotroph) demonstrates\",\n        \"why\": \"This added exception permits funding of the BRI methylotroph project despite the non-compete.\"},\n      {\"message_id\": \"doc-42735279e510866d\",\n        \"quote\": \"Notwithstanding the provisions of section 13.9, Bioamber may conduct the Scale-up and Production Project\",\n        \"why\": \"New Section 13.10 further excepts the MCC-17 scale-up and production project from the non-compete.\"},\n      {\"message_id\": \"doc-42735279e510866d\",\n        \"quote\": \"Nothing in these amendments will reduce Bioamber's obligations to replace MCC-17 and Bioamber's current E. coli strain with CB1\",\n        \"why\": \"This confirms the amendments leave CB1 conversion obligations in place while the non-compete exceptions apply.\"}\n    ]}\n],\n \"need_more\": [\"Commercial License Agreement dated April 15, 2010 between Cargill and BioAmber\", \"Master Purchase Agreement dated June 2, 2009 between Kestrel Field Health Corp. and Elmstead Systems Corp.\", \"side letter dated October 2, 2010 granting Extended Terms to Kestrel Field Health Corp.\"]}"
+}

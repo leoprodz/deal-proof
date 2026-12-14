@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g000r0",
+ "usage": {
+  "prompt_tokens": 2914,
+  "completion_tokens": 13002,
+  "total_tokens": 15916,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12909
+  }
+ },
+ "seconds": 213.87,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Distribution Agreement dated January 9, 2012 between Brannock Biosciences Corp. and Garrison Point Energy LLC\", \"Services Agreement dated January 22, 2005 between Garrison Point Logistics Corp. and Juniper Bay Devices Co.\", \"Side letter dated March 22, 2006 between Garrison Point Logistics Corp. and Juniper Bay Devices Co. (Audit Suspension)\"]}"
+}

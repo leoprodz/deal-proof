@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g000r1",
+ "usage": {
+  "prompt_tokens": 5024,
+  "completion_tokens": 8888,
+  "total_tokens": 13912,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8443
+  }
+ },
+ "seconds": 232.21,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Second-Source Permission continues to except the Supply Agreement exclusivity covenant\",\n    \"conclusion\": \"As of the June 24, 2011 notice, the Section 4.3 Exclusivity Covenant remains excepted: the Second-Source Permission is confirmed in effect, extended for a further twelve months and expressly not revoked, so exclusivity is still not in force as originally written.\",\n    \"entities\": [\"Brannock Energy Inc.\", \"Kingsmead Biosciences Co.\", \"Supply Agreement dated March 24, 2009\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-d032284bd4a65c08\",\n        \"quote\": \"Section 4.3. Exclusivity. During the Term, Brannock Energy shall purchase all of its requirements for the Products solely from Kingsmead Biosciences, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is two years.\",\n        \"why\": \"This is the original exclusivity protection that the later notice leaves excepted.\"},\n      {\"message_id\": \"doc-06a6d0652b1d2f3f\",\n        \"quote\": \"Kingsmead Biosciences confirms that the Second-Source Permission granted by the side letter dated July 24, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Biosciences does not revoke the Second-Source Permission.\",\n        \"why\": \"The latest document confirms and extends the exception instead of revoking it, so the Exclusivity Covenant is still not in force as written.\"}\n    ]}\n],\n \"need_more\": [\n   \"side letter dated July 24, 2010 Brannock Energy Inc. Kingsmead Biosciences Co. Second-Source Permission\",\n   \"Collaboration Agreement dated June 17, 2005 Bexley Park Logistics Ltd. Pellham Energy Inc.\",\n   \"side letter dated June 17, 2006 Bexley Park Logistics Ltd. Pellham Energy Inc. Early Release\"\n ]}"
+}

@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g004r1",
+ "usage": {
+  "prompt_tokens": 13667,
+  "completion_tokens": 2572,
+  "total_tokens": 16239,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2011
+  }
+ },
+ "seconds": 56.21,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Territory Restriction narrowed and carved out - Eastgrove Systems / Zeller Materials Distributor Agreement\",\n    \"conclusion\": \"As of the May 16, 2012 notice, the Territory Carve-Out remains in effect and has been extended for a further twelve months, so Section 7.6's original Southwest-only Territory Restriction is not in force as originally written.\",\n    \"entities\": [\"Eastgrove Systems LLC\", \"Zeller Materials Ltd.\", \"Distributor Agreement dated January 16, 2010\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-7ff089e120a6f141\",\n        \"quote\": \"Section 7.6. Territory. Eastgrove Systems shall sell the Products only within the Southwest region of the United States (the \\\"Territory Restriction\\\") and shall not actively solicit customers outside it.\",\n        \"why\": \"This is the original contractual protection that later documents changed and excepted.\"},\n      {\"message_id\": \"doc-0ef51c3b62f11f1a\",\n        \"quote\": \"1. Section 7.6 is amended by replacing \\\"the Southwest region of the United States\\\" with \\\"the Western region of the United States\\\" as the territory described in the Territory Restriction.\",\n        \"why\": \"Amendment No. 1 replaced the original Southwest territory with the Western region.\"},\n      {\"message_id\": \"doc-d1dc869ca79666ce\",\n        \"quote\": \"Notwithstanding Section 7.6 of the Agreement as amended, Eastgrove Systems may sell the Products to customers in the area covered by the existing sales channel of Zeller Materials (the \\\"Territory Carve-Out\\\").\",\n        \"why\": \"The side letter excepted the territory restriction by granting a carve-out, which remained in effect until revoked.\"},\n      {\"message_id\": \"doc-ff00fd95b153a310\",\n        \"quote\": \"Zeller Materials confirms that the Territory Carve-Out granted by the side letter dated April 16, 2011 remains in effect and extends it for a further twelve months from the date of this notice. Zeller Materials does not revoke the Territory Carve-Out.\",\n        \"why\": \"The latest document extended the carve-out rather than restoring the territory restriction, so the protection is still not in force as originally written.\"}\n    ]}\n],\n \"need_more\": [\"Zeller Materials Eastgrove Systems Territory Carve-Out revocation notice after May 16, 2012\", \"Northcastle Media Ironvale Media side letter dated March 12, 2007\"]}"
+}

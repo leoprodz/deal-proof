@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g016r0",
+ "usage": {
+  "prompt_tokens": 52948,
+  "completion_tokens": 4982,
+  "total_tokens": 57930,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4923
+  }
+ },
+ "seconds": 87.38,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [], \"need_more\": [\"Cardlytics Bank of America General Services Agreement\", \"Cardlytics Bank of America amendment or change order to Exhibit 10.16\", \"Executed Product License Schedule A for Cardlytics OPS\"]}"
+}

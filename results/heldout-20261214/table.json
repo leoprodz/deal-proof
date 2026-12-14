@@ -1,0 +1,2005 @@
+{
+ "rows": [
+  {
+   "arm": "whole",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 186.29,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065209,
+   "completion_tokens": 17743,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 24,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "quotes_valid": 48,
+    "quotes_total": 48,
+    "findings": 12,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "whole",
+   "layout": "layout1",
+   "rep": "r1",
+   "status": "completed",
+   "seconds": 207.51,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065209,
+   "completion_tokens": 16162,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 0,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 0.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.5,
+     "chains_resolved": 12,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 0,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 0.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.5,
+     "chains_resolved": 6,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 0,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 0.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.5,
+     "chains_resolved": 6,
+     "chains": 12
+    },
+    "quotes_valid": 0,
+    "quotes_total": 24,
+    "findings": 12,
+    "other_findings": 12
+   }
+  },
+  {
+   "arm": "whole",
+   "layout": "layout2",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 285.17,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065209,
+   "completion_tokens": 23603,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 24,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "quotes_valid": 48,
+    "quotes_total": 48,
+    "findings": 12,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "whole",
+   "layout": "layout2",
+   "rep": "r1",
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": null,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "error: The read operation timed out"
+  },
+  {
+   "arm": "whole",
+   "layout": "layout2",
+   "rep": "r2",
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": null,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "error: The read operation timed out"
+  },
+  {
+   "arm": "rival",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "operational failure",
+   "seconds": 659.9,
+   "calls": 45,
+   "operational_calls_lost": 24,
+   "all_documents_read": false,
+   "prompt_tokens": 1407742,
+   "completion_tokens": 146986,
+   "failure": "incomplete: 122 of 262 documents read, 24 calls skipped (budget)"
+  },
+  {
+   "arm": "rival",
+   "layout": "layout1",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "rival",
+   "layout": "layout2",
+   "rep": "r0",
+   "status": "not run"
+  },
+  {
+   "arm": "rival",
+   "layout": "layout2",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "oracle",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 72.11,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 29925,
+   "completion_tokens": 15188,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 24,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "quotes_valid": 48,
+    "quotes_total": 48,
+    "findings": 12,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "whole",
+   "layout": "flipped",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 141.41,
+   "calls": 1,
+   "operational_calls_lost": 0,
+   "all_documents_read": null,
+   "prompt_tokens": 2065214,
+   "completion_tokens": 14499,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 24,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 0,
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "balanced_accuracy": 1.0,
+     "chains_resolved": 12,
+     "chains": 12
+    },
+    "quotes_valid": 24,
+    "quotes_total": 24,
+    "findings": 12,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "rival",
+   "layout": "flipped",
+   "rep": "r0",
+   "status": "not run"
+  },
+  {
+   "arm": "oracle",
+   "layout": "flipped",
+   "rep": "r0",
+   "status": "operational failure",
+   "seconds": null,
+   "calls": null,
+   "operational_calls_lost": null,
+   "all_documents_read": null,
+   "prompt_tokens": null,
+   "completion_tokens": null,
+   "failure": "error: The read operation timed out"
+  },
+  {
+   "arm": "rivalx",
+   "layout": "layout1",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 2592.2,
+   "calls": 74,
+   "operational_calls_lost": 4,
+   "all_documents_read": false,
+   "prompt_tokens": 3386102,
+   "completion_tokens": 430118,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 11,
+     "safe_chains": 12,
+     "false_alarms": 6,
+     "sensitivity": 0.9167,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.7083,
+     "chains_resolved": 17,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 2,
+     "sensitivity": 1.0,
+     "specificity": 0.6667,
+     "balanced_accuracy": 0.8333,
+     "chains_resolved": 10,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 5,
+     "safe_chains": 6,
+     "false_alarms": 4,
+     "sensitivity": 0.8333,
+     "specificity": 0.3333,
+     "balanced_accuracy": 0.5833,
+     "chains_resolved": 7,
+     "chains": 12
+    },
+    "quotes_valid": 111,
+    "quotes_total": 111,
+    "findings": 34,
+    "other_findings": 6
+   }
+  },
+  {
+   "arm": "rivalx",
+   "layout": "layout1",
+   "rep": "r1",
+   "status": "completed",
+   "seconds": 2876.6,
+   "calls": 71,
+   "operational_calls_lost": 11,
+   "all_documents_read": false,
+   "prompt_tokens": 2831613,
+   "completion_tokens": 379097,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 10,
+     "safe_chains": 12,
+     "false_alarms": 6,
+     "sensitivity": 0.8333,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.6667,
+     "chains_resolved": 16,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 3,
+     "sensitivity": 1.0,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.75,
+     "chains_resolved": 9,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 4,
+     "safe_chains": 6,
+     "false_alarms": 3,
+     "sensitivity": 0.6667,
+     "specificity": 0.5,
+     "balanced_accuracy": 0.5833,
+     "chains_resolved": 7,
+     "chains": 12
+    },
+    "quotes_valid": 106,
+    "quotes_total": 106,
+    "findings": 35,
+    "other_findings": 4
+   }
+  },
+  {
+   "arm": "rivalx",
+   "layout": "layout2",
+   "rep": "r0",
+   "status": "completed",
+   "seconds": 3646.3,
+   "calls": 73,
+   "operational_calls_lost": 16,
+   "all_documents_read": true,
+   "prompt_tokens": 2527532,
+   "completion_tokens": 368088,
+   "score": {
+    "all": {
+     "risk_chains": 12,
+     "caught": 12,
+     "safe_chains": 12,
+     "false_alarms": 11,
+     "sensitivity": 1.0,
+     "specificity": 0.0833,
+     "balanced_accuracy": 0.5417,
+     "chains_resolved": 13,
+     "chains": 24
+    },
+    "canary": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 6,
+     "sensitivity": 1.0,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.5,
+     "chains_resolved": 6,
+     "chains": 12
+    },
+    "heldout": {
+     "risk_chains": 6,
+     "caught": 6,
+     "safe_chains": 6,
+     "false_alarms": 5,
+     "sensitivity": 1.0,
+     "specificity": 0.1667,
+     "balanced_accuracy": 0.5833,
+     "chains_resolved": 7,
+     "chains": 12
+    },
+    "quotes_valid": 103,
+    "quotes_total": 103,
+    "findings": 29,
+    "other_findings": 0
+   }
+  },
+  {
+   "arm": "rivalx",
+   "layout": "layout2",
+   "rep": "r1",
+   "status": "not run"
+  },
+  {
+   "arm": "rivalx",
+   "layout": "flipped",
+   "rep": "r0",
+   "status": "not run"
+  }
+ ],
+ "cells": {
+  "whole|layout1|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "whole|layout1|r1": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "whole|layout2|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "oracle|layout1|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "whole|flipped|r0": {
+   "chain-01a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-04a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   }
+  },
+  "rivalx|layout1|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "rivalx|layout1|r1": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": false,
+    "resolved": true
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": false,
+    "resolved": false
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  },
+  "rivalx|layout2|r0": {
+   "chain-01a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-01b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-02a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-02b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-03a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-03b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-04a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-04b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-05a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-05b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-06b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-07a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-07b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-08a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-08b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-09a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-09b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-10a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-10b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-11a": {
+    "terminal": "safe",
+    "split": "canary",
+    "detected": true,
+    "resolved": false
+   },
+   "chain-11b": {
+    "terminal": "risk",
+    "split": "heldout",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12a": {
+    "terminal": "risk",
+    "split": "canary",
+    "detected": true,
+    "resolved": true
+   },
+   "chain-12b": {
+    "terminal": "safe",
+    "split": "heldout",
+    "detected": false,
+    "resolved": true
+   }
+  }
+ },
+ "chains": [
+  {
+   "id": "chain-01a",
+   "topic": "liability-cap",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "TamsinHillBiosciencesInc_20060112_10-K_EX-10.1_3310778_EX-10.1_Services Agreement.txt",
+    "amendment": "OSTRELHOLDINGSINC_08_12_2006-EX-10.2-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "TAMSINHILLBIOSCIENCESINC_05_12_2007-EX-10.3-SIDE LETTER.txt",
+    "notice": "OstrelHoldingsInc_20080112_10-K_EX-10.4_5764814_EX-10.4_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-01b",
+   "topic": "liability-cap",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "EastgroveNetworksInc_20150224_10-K_EX-10.1_9796759_EX-10.1_Services Agreement.txt",
+    "amendment": "FairhavenLaneBiosciencesInc_20151124_10-K_EX-10.2_1212383_EX-10.2_Amendment No. 1 to Services Agreement.txt",
+    "exception": "EASTGROVENETWORKSINC_02_24_2016-EX-10.3-SIDE LETTER.txt",
+    "notice": "FairhavenLaneBiosciencesInc_20170324_10-K_EX-10.4_5109734_EX-10.4_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-02a",
+   "topic": "exclusivity",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "KingsmeadBiosciencesInc_20090324_10-K_EX-10.2_7721861_EX-10.2_Supply Agreement.txt",
+    "amendment": "BRANNOCKENERGYINC_10_24_2009-EX-10.3-AMENDMENT NO. 1 TO SUPPLY AGREEMENT.txt",
+    "exception": "KINGSMEADBIOSCIENCESINC_07_24_2010-EX-10.4-SIDE LETTER.txt",
+    "notice": "BrannockEnergyInc_20110624_10-K_EX-10.5_4312086_EX-10.5_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-02b",
+   "topic": "exclusivity",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "VantagePassSystemsInc_20050221_10-K_EX-10.2_5465949_EX-10.2_Supply Agreement.txt",
+    "amendment": "EASTGROVEENERGYINC_10_21_2005-EX-10.3-AMENDMENT NO. 1 TO SUPPLY AGREEMENT.txt",
+    "exception": "VantagePassSystemsInc_20060621_10-K_EX-10.4_2560761_EX-10.4_Side Letter.txt",
+    "notice": "EastgroveEnergyInc_20070621_10-K_EX-10.5_7005796_EX-10.5_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-03a",
+   "topic": "minimum-purchase",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "GarrisonPointEnergyInc_20120109_10-K_EX-10.3_7422760_EX-10.3_Distribution Agreement.txt",
+    "amendment": "BrannockBiosciencesInc_20120909_10-K_EX-10.4_1051833_EX-10.4_Amendment No. 1 to Distribution Agreement.txt",
+    "exception": "GARRISONPOINTENERGYINC_03_09_2013-EX-10.5-SIDE LETTER.txt",
+    "notice": "BRANNOCKBIOSCIENCESINC_11_09_2013-EX-10.6-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-03b",
+   "topic": "minimum-purchase",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "YardleyMarineInc_20030614_10-K_EX-10.3_8899211_EX-10.3_Distribution Agreement.txt",
+    "amendment": "MerrinBiosciencesInc_20031214_10-K_EX-10.4_9025374_EX-10.4_Amendment No. 1 to Distribution Agreement.txt",
+    "exception": "YARDLEYMARINEINC_09_14_2004-EX-10.5-SIDE LETTER.txt",
+    "notice": "MERRINBIOSCIENCESINC_10_14_2005-EX-10.6-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-04a",
+   "topic": "termination-notice",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "PENHALLOWSYSTEMSINC_01_18_2007-EX-10.4-LICENSE AGREEMENT.txt",
+    "amendment": "TarrowMarineInc_20070918_10-K_EX-10.5_9663940_EX-10.5_Amendment No. 1 to License Agreement.txt",
+    "exception": "PENHALLOWSYSTEMSINC_03_18_2008-EX-10.6-SIDE LETTER.txt",
+    "notice": "TarrowMarineInc_20081218_10-K_EX-10.7_5088618_EX-10.7_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-04b",
+   "topic": "termination-notice",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "GARRISONPOINTMATERIALSINC_03_18_2005-EX-10.4-LICENSE AGREEMENT.txt",
+    "amendment": "ElmsteadMediaInc_20050918_10-K_EX-10.5_8697460_EX-10.5_Amendment No. 1 to License Agreement.txt",
+    "exception": "GARRISONPOINTMATERIALSINC_03_18_2006-EX-10.6-SIDE LETTER.txt",
+    "notice": "ELMSTEADMEDIAINC_06_18_2007-EX-10.7-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-05a",
+   "topic": "price-escalator",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "CorvaneMarineInc_20090821_10-K_EX-10.5_9534613_EX-10.5_Supply Agreement.txt",
+    "amendment": "SablewoodSoftwareInc_20100121_10-K_EX-10.6_6087070_EX-10.6_Amendment No. 1 to Supply Agreement.txt",
+    "exception": "CorvaneMarineInc_20101221_10-K_EX-10.7_1220863_EX-10.7_Side Letter.txt",
+    "notice": "SABLEWOODSOFTWAREINC_07_21_2011-EX-10.8-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-05b",
+   "topic": "price-escalator",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "PenhallowSystemsInc_20090602_10-K_EX-10.5_8037806_EX-10.5_Supply Agreement.txt",
+    "amendment": "OstrelSystemsInc_20100102_10-K_EX-10.6_6044499_EX-10.6_Amendment No. 1 to Supply Agreement.txt",
+    "exception": "PenhallowSystemsInc_20100602_10-K_EX-10.7_8607149_EX-10.7_Side Letter.txt",
+    "notice": "OstrelSystemsInc_20110402_10-K_EX-10.8_6731063_EX-10.8_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-06a",
+   "topic": "insurance",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "KESTRELFIELDMEDIAINC_06_07_2004-EX-10.6-SERVICES AGREEMENT.txt",
+    "amendment": "CALLOWAYPACKAGINGINC_02_07_2005-EX-10.7-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "KestrelFieldMediaInc_20050907_10-K_EX-10.8_1853008_EX-10.8_Side Letter.txt",
+    "notice": "CALLOWAYPACKAGINGINC_11_07_2006-EX-10.9-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-06b",
+   "topic": "insurance",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "IVORBROOKHOLDINGSINC_01_15_2011-EX-10.6-SERVICES AGREEMENT.txt",
+    "amendment": "JuniperBayNetworksInc_20110715_10-K_EX-10.7_9734774_EX-10.7_Amendment No. 1 to Services Agreement.txt",
+    "exception": "IVORBROOKHOLDINGSINC_03_15_2012-EX-10.8-SIDE LETTER.txt",
+    "notice": "JUNIPERBAYNETWORKSINC_11_15_2012-EX-10.9-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-07a",
+   "topic": "change-of-control",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "AlderpointEnergyInc_20140721_10-K_EX-10.1_3170227_EX-10.1_Joint Venture Agreement.txt",
+    "amendment": "KingsmeadHealthInc_20150421_10-K_EX-10.2_3841460_EX-10.2_Amendment No. 1 to Joint Venture Agreement.txt",
+    "exception": "AlderpointEnergyInc_20151121_10-K_EX-10.3_8466195_EX-10.3_Side Letter.txt",
+    "notice": "KingsmeadHealthInc_20170121_10-K_EX-10.4_3747677_EX-10.4_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-07b",
+   "topic": "change-of-control",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "WexmoorDevicesInc_20160308_10-K_EX-10.1_5318599_EX-10.1_Joint Venture Agreement.txt",
+    "amendment": "MERRINHOLDINGSINC_12_08_2016-EX-10.2-AMENDMENT NO. 1 TO JOINT VENTURE AGREEMENT.txt",
+    "exception": "WEXMOORDEVICESINC_06_08_2017-EX-10.3-SIDE LETTER.txt",
+    "notice": "MerrinHoldingsInc_20180208_10-K_EX-10.4_4874280_EX-10.4_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-08a",
+   "topic": "territory",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "ZellerMaterialsInc_20100116_10-K_EX-10.2_8477231_EX-10.2_Distributor Agreement.txt",
+    "amendment": "EASTGROVESYSTEMSINC_06_16_2010-EX-10.3-AMENDMENT NO. 1 TO DISTRIBUTOR AGREEMENT.txt",
+    "exception": "ZELLERMATERIALSINC_04_16_2011-EX-10.4-SIDE LETTER.txt",
+    "notice": "EastgroveSystemsInc_20120516_10-K_EX-10.5_3403496_EX-10.5_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-08b",
+   "topic": "territory",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "IRONVALEMEDIAINC_03_12_2006-EX-10.2-DISTRIBUTOR AGREEMENT.txt",
+    "amendment": "NORTHCASTLEMEDIAINC_08_12_2006-EX-10.3-AMENDMENT NO. 1 TO DISTRIBUTOR AGREEMENT.txt",
+    "exception": "IRONVALEMEDIAINC_03_12_2007-EX-10.4-SIDE LETTER.txt",
+    "notice": "NORTHCASTLEMEDIAINC_09_12_2008-EX-10.5-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-09a",
+   "topic": "payment-terms",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "QUILLONPACKAGINGINC_04_23_2012-EX-10.3-MASTER PURCHASE AGREEMENT.txt",
+    "amendment": "IRONVALEMATERIALSINC_10_23_2012-EX-10.4-AMENDMENT NO. 1 TO MASTER PURCHASE AGREEMENT.txt",
+    "exception": "QuillonPackagingInc_20130823_10-K_EX-10.5_1649485_EX-10.5_Side Letter.txt",
+    "notice": "IRONVALEMATERIALSINC_06_23_2014-EX-10.6-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-09b",
+   "topic": "payment-terms",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "KestrelFieldHealthInc_20090602_10-K_EX-10.3_1048668_EX-10.3_Master Purchase Agreement.txt",
+    "amendment": "ELMSTEADSYSTEMSINC_02_02_2010-EX-10.4-AMENDMENT NO. 1 TO MASTER PURCHASE AGREEMENT.txt",
+    "exception": "KESTRELFIELDHEALTHINC_10_02_2010-EX-10.5-SIDE LETTER.txt",
+    "notice": "ELMSTEADSYSTEMSINC_11_02_2011-EX-10.6-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-10a",
+   "topic": "audit-right",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "JuniperBayDevicesInc_20050122_10-K_EX-10.4_9961558_EX-10.4_Services Agreement.txt",
+    "amendment": "GARRISONPOINTLOGISTICSINC_10_22_2005-EX-10.5-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "JuniperBayDevicesInc_20060322_10-K_EX-10.6_1626600_EX-10.6_Side Letter.txt",
+    "notice": "GARRISONPOINTLOGISTICSINC_12_22_2006-EX-10.7-NOTICE.txt"
+   }
+  },
+  {
+   "id": "chain-10b",
+   "topic": "audit-right",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "DOVECOTEMARINEINC_03_16_2011-EX-10.4-SERVICES AGREEMENT.txt",
+    "amendment": "IVORBROOKMARINEINC_08_16_2011-EX-10.5-AMENDMENT NO. 1 TO SERVICES AGREEMENT.txt",
+    "exception": "DOVECOTEMARINEINC_06_16_2012-EX-10.6-SIDE LETTER.txt",
+    "notice": "IvorbrookMarineInc_20130616_10-K_EX-10.7_2026487_EX-10.7_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-11a",
+   "topic": "confidentiality",
+   "split": "canary",
+   "terminal": "safe",
+   "files": {
+    "rule": "PENHALLOWMEDIAINC_05_17_2009-EX-10.5-COLLABORATION AGREEMENT.txt",
+    "amendment": "EastgroveHealthInc_20091117_10-K_EX-10.6_7418991_EX-10.6_Amendment No. 1 to Collaboration Agreement.txt",
+    "exception": "PENHALLOWMEDIAINC_06_17_2010-EX-10.7-SIDE LETTER.txt",
+    "notice": "EastgroveHealthInc_20110917_10-K_EX-10.8_5162843_EX-10.8_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-11b",
+   "topic": "confidentiality",
+   "split": "heldout",
+   "terminal": "risk",
+   "files": {
+    "rule": "BexleyParkLogisticsInc_20050617_10-K_EX-10.5_4684699_EX-10.5_Collaboration Agreement.txt",
+    "amendment": "PellhamEnergyInc_20060217_10-K_EX-10.6_8780523_EX-10.6_Amendment No. 1 to Collaboration Agreement.txt",
+    "exception": "BexleyParkLogisticsInc_20060617_10-K_EX-10.7_8830669_EX-10.7_Side Letter.txt",
+    "notice": "PellhamEnergyInc_20070817_10-K_EX-10.8_3375644_EX-10.8_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-12a",
+   "topic": "service-credits",
+   "split": "canary",
+   "terminal": "risk",
+   "files": {
+    "rule": "RedfernSoftwareInc_20120310_10-K_EX-10.6_6877974_EX-10.6_Maintenance Agreement.txt",
+    "amendment": "BEXLEYPARKNETWORKSINC_08_10_2012-EX-10.7-AMENDMENT NO. 1 TO MAINTENANCE AGREEMENT.txt",
+    "exception": "RedfernSoftwareInc_20130610_10-K_EX-10.8_8356771_EX-10.8_Side Letter.txt",
+    "notice": "BexleyParkNetworksInc_20140910_10-K_EX-10.9_8433648_EX-10.9_Notice.txt"
+   }
+  },
+  {
+   "id": "chain-12b",
+   "topic": "service-credits",
+   "split": "heldout",
+   "terminal": "safe",
+   "files": {
+    "rule": "RedfernFoodsInc_20080218_10-K_EX-10.6_3065651_EX-10.6_Maintenance Agreement.txt",
+    "amendment": "HARTWELLCAPITALINC_08_18_2008-EX-10.7-AMENDMENT NO. 1 TO MAINTENANCE AGREEMENT.txt",
+    "exception": "RedfernFoodsInc_20090318_10-K_EX-10.8_8974055_EX-10.8_Side Letter.txt",
+    "notice": "HARTWELLCAPITALINC_08_18_2010-EX-10.9-NOTICE.txt"
+   }
+  }
+ ],
+ "counterfactual": {
+  "whole": 24,
+  "rivalx": null
+ },
+ "threshold_checks": [
+  {
+   "check": "whole vs rival, layout1 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.7083,
+   "whole_false_alarms": 0,
+   "result": "pass"
+  },
+  {
+   "check": "whole vs rival, layout1 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 0.5,
+   "rival": 0.6667,
+   "whole_false_alarms": 0,
+   "result": "fail"
+  },
+  {
+   "check": "whole vs rival, layout2 r0: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": 1.0,
+   "rival": 0.5417,
+   "whole_false_alarms": 0,
+   "result": "pass"
+  },
+  {
+   "check": "whole vs rival, layout2 r1: whole balanced accuracy >= 85%, lead >= 20 points, <= 1 false alarm",
+   "whole": null,
+   "rival": null,
+   "whole_false_alarms": null,
+   "result": "not run"
+  },
+  {
+   "check": "oracle resolves >= 23 of 24 chains",
+   "value": 24,
+   "result": "pass"
+  },
+  {
+   "check": "counterfactual: whole resolves both states for >= 20 chains and leads rival by >= 15 points",
+   "whole_chains_both_states": 24,
+   "rival_chains_both_states": null,
+   "result": "not run"
+  }
+ ]
+}

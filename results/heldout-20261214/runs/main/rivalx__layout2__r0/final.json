@@ -1,0 +1,902 @@
+{
+ "findings": [
+  {
+   "title": "License Agreement Termination Notice Period (Tarrow Marine / Penhallow Systems)",
+   "conclusion": "As of the December 18, 2008 notice, the Short-Notice Termination Right is revoked and Section 9.2 applies in full with the 120-day Termination Notice Period from Amendment No. 1; the original 90-day period is still not in force.",
+   "entities": [
+    "Tarrow Marine Co.",
+    "Penhallow Systems Corp.",
+    "License Agreement dated January 18, 2007",
+    "Amendment No. 1 to License Agreement",
+    "Side Letter dated March 18, 2008"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-c6a328adb4a04863",
+     "quote": "Section 9.2. Termination for Convenience. Either party may terminate this Agreement for convenience only by giving the other party at least ninety days prior written notice (the \"Termination Notice Period\").",
+     "why": "This is the original 90-day Termination Notice Period in the License Agreement."
+    },
+    {
+     "message_id": "doc-1c2db2cc5be3c541",
+     "quote": "1. Section 9.2 is amended by replacing \"ninety days\" with \"one hundred twenty days\" wherever it appears in the Termination Notice Period.",
+     "why": "Amendment No. 1 changed the notice period from 90 to 120 days."
+    },
+    {
+     "message_id": "doc-5f00cd44d90c20a4",
+     "quote": "Notwithstanding Section 9.2 of the Agreement as amended, Penhallow Systems may terminate the Agreement on five business days written notice to Tarrow Marine (the \"Short-Notice Termination Right\").",
+     "why": "The side letter excepted Section 9.2 by allowing five-business-day termination notice."
+    },
+    {
+     "message_id": "doc-92e45c1fb1ae3a23",
+     "quote": "Tarrow Marine revokes the Short-Notice Termination Right granted by the side letter dated March 18, 2008, effective as of the date of this notice. From that date Section 9.2 of the Agreement, as amended by Amendment No. 1, applies in full, including the Termination Notice Period.",
+     "why": "The notice revoked the side-letter exception, leaving the 120-day amended period in force rather than the original 90 days."
+    }
+   ]
+  },
+  {
+   "title": "Supply Agreement Price Increase Limit and Price Reopener (Penhallow Systems / Ostrel Systems)",
+   "conclusion": "As of the April 2, 2011 notice, the Price Increase Limit is 3% under Amendment No. 1 and the Price Reopener remains in effect and is extended twelve months, so the limit still does not apply to raw-material-cost increases notified by Ostrel Systems; the original 2% limit is not in force.",
+   "entities": [
+    "Penhallow Systems LLC",
+    "Ostrel Systems Inc.",
+    "Supply Agreement dated June 2, 2009",
+    "Amendment No. 1 to Supply Agreement",
+    "Reno Side Letter dated June 2, 2010"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-7618b19156074a4e",
+     "quote": "Section 2.2. Price Adjustments. Ostrel Systems may increase the prices of the Products once in each contract year by a percentage that does not exceed two percent of the prices then in effect (the \"Price Increase Limit\").",
+     "why": "This is the original 2% Price Increase Limit in the Supply Agreement."
+    },
+    {
+     "message_id": "doc-294edf41ab8ebaae",
+     "quote": "1. Section 2.2 is amended by replacing \"two percent\" with \"three percent\" as the Price Increase Limit.",
+     "why": "Amendment No. 1 changed the Price Increase Limit from 2% to 3%."
+    },
+    {
+     "message_id": "doc-d2cc8f579ec1909f",
+     "quote": "Notwithstanding Section 2.2 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Ostrel Systems notifies to Penhallow Systems in writing as necessary to recover raw material costs (the \"Price Reopener\").",
+     "why": "The side letter excepted the Price Increase Limit for raw-material-cost increases."
+    },
+    {
+     "message_id": "doc-efb0f533364e60ab",
+     "quote": "Penhallow Systems confirms that the Price Reopener granted by the side letter dated June 2, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Penhallow Systems does not revoke the Price Reopener.",
+     "why": "The notice kept and extended the Price Reopener, so the exception remains in force alongside the 3% limit."
+    }
+   ]
+  },
+  {
+   "title": "Maintenance Agreement Service Credit Remedy suspended",
+   "conclusion": "As of the September 10, 2014 notice, the Service Credit Remedy under the Maintenance Agreement (as amended from a 98 percent to a 99 percent availability threshold) remains suspended by the June 10, 2013 side letter; no revocation appears in the data room.",
+   "entities": [
+    "Bexley Park Networks Corp.",
+    "Redfern Software Co.",
+    "Maintenance Agreement dated March 10, 2012",
+    "Amendment No. 1 to Maintenance Agreement",
+    "Credit Suspension side letter"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-47bf9718db521f10",
+     "quote": "Section 4.3. Service Credits. If availability of the Service in a month falls below 98 percent, Redfern Software shall credit Bexley Park Networks five percent of that month's fees for each full point of shortfall (the \"Service Credit Remedy\").",
+     "why": "This is the original service credit protection in the Maintenance Agreement."
+    },
+    {
+     "message_id": "doc-89133b72ea9e2ed5",
+     "quote": "1. Section 4.3 is amended by replacing \"98 percent\" with \"99 percent\" as the availability threshold in the Service Credit Remedy.",
+     "why": "Amendment No. 1 tightened the availability threshold of the Service Credit Remedy."
+    },
+    {
+     "message_id": "doc-e213630302115348",
+     "quote": "Notwithstanding Section 4.3 of the Agreement as amended, the Service Credit Remedy is suspended for the Service months covered by this letter (the \"Credit Suspension\").",
+     "why": "The side letter suspended the Service Credit Remedy as amended."
+    },
+    {
+     "message_id": "doc-e213630302115348",
+     "quote": "This letter remains in effect until it is revoked by written notice from Bexley Park Networks to the other party.",
+     "why": "The suspension lasts until affirmatively revoked."
+    },
+    {
+     "message_id": "doc-c1e25a32540c13ec",
+     "quote": "Bexley Park Networks confirms that the Credit Suspension granted by the side letter dated June 10, 2013 remains in effect and extends it for a further twelve months from the date of this notice. Bexley Park Networks does not revoke the Credit Suspension.",
+     "why": "The latest document confirms the suspension is still in effect and not revoked."
+    }
+   ]
+  },
+  {
+   "title": "Collaboration Agreement Confidentiality Term released early",
+   "conclusion": "As of the August 17, 2007 notice, the Early Release from the Confidentiality Term (which Amendment No. 1 had lengthened from seven to ten years) remains in effect for pre-letter confidential information; no revocation appears in the data room.",
+   "entities": [
+    "Bexley Park Logistics Ltd.",
+    "Pellham Energy Inc.",
+    "Collaboration Agreement dated June 17, 2005",
+    "Amendment No. 1 to Collaboration Agreement",
+    "Early Release side letter"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-d7a9ddd943455966",
+     "quote": "Section 3.4. Confidentiality. Each party shall keep the Confidential Information of the other party confidential for seven years after disclosure (the \"Confidentiality Term\").",
+     "why": "This is the original confidentiality protection in the Collaboration Agreement."
+    },
+    {
+     "message_id": "doc-fa3b520b2d2353a8",
+     "quote": "1. Section 3.4 is amended by replacing \"seven years\" with \"ten years\" as the length of the Confidentiality Term.",
+     "why": "Amendment No. 1 lengthened the Confidentiality Term."
+    },
+    {
+     "message_id": "doc-fc3127f7f9425199",
+     "quote": "Notwithstanding Section 3.4 of the Agreement as amended, Pellham Energy is released from the Confidentiality Term for all Confidential Information of Bexley Park Logistics disclosed before the date of this letter (the \"Early Release\").",
+     "why": "The side letter released Pellham Energy from the Confidentiality Term for earlier disclosures."
+    },
+    {
+     "message_id": "doc-fc3127f7f9425199",
+     "quote": "This letter remains in effect until it is revoked by written notice from Bexley Park Logistics to the other party.",
+     "why": "The release lasts until affirmatively revoked."
+    },
+    {
+     "message_id": "doc-72c3cb5a3d5e8c33",
+     "quote": "Bexley Park Logistics confirms that the Early Release granted by the side letter dated June 17, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Bexley Park Logistics does not revoke the Early Release.",
+     "why": "The latest document confirms the Early Release is still in effect and not revoked."
+    }
+   ]
+  },
+  {
+   "title": "Ivorbrook-Juniper Bay Insurance Requirement remains at $8,000,000",
+   "conclusion": "As of the November 15, 2012 notice, Section 5.1 applies as amended by Amendment No. 1, so the Insurance Requirement remains $8,000,000 rather than the original $5,000,000.",
+   "entities": [
+    "Ivorbrook Holdings Co.",
+    "Juniper Bay Networks LLC",
+    "Services Agreement dated January 15, 2011",
+    "Amendment No. 1"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-8cc4c908ce209a12",
+     "quote": "Section 5.1. Insurance. Juniper Bay Networks shall maintain throughout the Term commercial general liability insurance with limits of not less than $5,000,000 per occurrence (the \"Insurance Requirement\") and shall name Ivorbrook Holdings as an additional insured.",
+     "why": "Establishes the original $5,000,000 Insurance Requirement."
+    },
+    {
+     "message_id": "doc-b2f5323e4769b4d9",
+     "quote": "1. Section 5.1 is amended by replacing \"$5,000,000\" with \"$8,000,000\" as the minimum limit in the Insurance Requirement.",
+     "why": "Changes the minimum insurance limit to $8,000,000."
+    },
+    {
+     "message_id": "doc-db5c969835e480e3",
+     "quote": "Ivorbrook Holdings revokes the Coverage Reduction granted by the side letter dated March 15, 2012, effective as of the date of this notice. From that date Section 5.1 of the Agreement, as amended by Amendment No. 1, applies in full, including the Insurance Requirement.",
+     "why": "Latest document confirms Section 5.1 applies as amended, leaving the $8,000,000 limit in place rather than the original $5,000,000."
+    }
+   ]
+  },
+  {
+   "title": "Garrison Point-Juniper Bay audit notice remains five business days",
+   "conclusion": "As of the December 22, 2006 notice, Section 8.2 applies as amended by Amendment No. 1, so the Audit Right notice period remains five business days rather than the original ten business days.",
+   "entities": [
+    "Garrison Point Logistics Corp.",
+    "Juniper Bay Devices Co.",
+    "Services Agreement dated January 22, 2005",
+    "Amendment No. 1"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-90da14f44ddca237",
+     "quote": "Section 8.2. Audit. Garrison Point Logistics may, on ten business days notice and not more than once each calendar year, audit the books and records of Juniper Bay Devices relating to the fees charged under this Agreement (the \"Audit Right\").",
+     "why": "Establishes the original ten-business-day audit notice."
+    },
+    {
+     "message_id": "doc-2e4c792b0eca50ea",
+     "quote": "1. Section 8.2 is amended by replacing \"ten business days\" with \"five business days\" as the notice required for the Audit Right.",
+     "why": "Changes the audit notice period to five business days."
+    },
+    {
+     "message_id": "doc-fea436eb9dafa6b1",
+     "quote": "Garrison Point Logistics revokes the Audit Suspension granted by the side letter dated March 22, 2006, effective as of the date of this notice. From that date Section 8.2 of the Agreement, as amended by Amendment No. 1, applies in full, including the Audit Right.",
+     "why": "Latest document confirms Section 8.2 applies as amended, leaving the five-business-day notice period in place rather than the original ten."
+    }
+   ]
+  },
+  {
+   "title": "Garrison Point-Elmstead termination notice remains ninety days",
+   "conclusion": "As of the June 18, 2007 notice, Section 6.6 applies as amended by Amendment No. 1, so the Termination Notice Period remains ninety days rather than the original sixty days.",
+   "entities": [
+    "Garrison Point Materials Inc.",
+    "Elmstead Media Corp.",
+    "License Agreement dated March 18, 2005",
+    "Amendment No. 1"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-982863c396678eca",
+     "quote": "Section 6.6. Termination for Convenience. Either party may terminate this Agreement for convenience only by giving the other party at least sixty days prior written notice (the \"Termination Notice Period\").",
+     "why": "Establishes the original sixty-day Termination Notice Period."
+    },
+    {
+     "message_id": "doc-699904cbb6c555fd",
+     "quote": "1. Section 6.6 is amended by replacing \"sixty days\" with \"ninety days\" wherever it appears in the Termination Notice Period.",
+     "why": "Changes the Termination Notice Period to ninety days."
+    },
+    {
+     "message_id": "doc-bd3cf58e1507f159",
+     "quote": "Garrison Point Materials revokes the Short-Notice Termination Right granted by the side letter dated March 18, 2006, effective as of the date of this notice. From that date Section 6.6 of the Agreement, as amended by Amendment No. 1, applies in full, including the Termination Notice Period.",
+     "why": "Latest document confirms Section 6.6 applies as amended, leaving the ninety-day period in place rather than the original sixty."
+    }
+   ]
+  },
+  {
+   "title": "Brannock-Garrison Point Minimum Purchase Commitment remains $3,000,000",
+   "conclusion": "As of the November 9, 2013 notice, Section 6.5 applies as amended by Amendment No. 1, so the Minimum Purchase Commitment remains $3,000,000 rather than the original $2,500,000.",
+   "entities": [
+    "Brannock Biosciences Corp.",
+    "Garrison Point Energy LLC",
+    "Distribution Agreement dated January 9, 2012",
+    "Amendment No. 1"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-9f1c842c80d57ede",
+     "quote": "Section 6.5. Minimum Purchases. In each contract year Brannock Biosciences shall purchase Products with an aggregate price of at least $2,500,000 (the \"Minimum Purchase Commitment\"). If Brannock Biosciences purchases less, Brannock Biosciences shall pay Garrison Point Energy the shortfall within thirty days after year end.",
+     "why": "Establishes the original $2,500,000 Minimum Purchase Commitment."
+    },
+    {
+     "message_id": "doc-5e1d34a837931954",
+     "quote": "1. Section 6.5 is amended by replacing \"$2,500,000\" with \"$3,000,000\" as the amount of the Minimum Purchase Commitment.",
+     "why": "Changes the Minimum Purchase Commitment to $3,000,000."
+    },
+    {
+     "message_id": "doc-5c2b347345cddde2",
+     "quote": "Garrison Point Energy revokes the Shortfall Waiver granted by the side letter dated March 9, 2013, effective as of the date of this notice. From that date Section 6.5 of the Agreement, as amended by Amendment No. 1, applies in full, including the Minimum Purchase Commitment.",
+     "why": "Latest document confirms Section 6.5 applies as amended, leaving the $3,000,000 commitment in place rather than the original $2,500,000."
+    }
+   ]
+  },
+  {
+   "title": "Territory Restriction carve-out",
+   "conclusion": "As of the May 16, 2012 notice, the original Southwest-only Territory Restriction is not in force as written: Amendment No. 1 broadened the territory to the Western region, and the April 16, 2011 side letter's Territory Carve-Out remains in effect and was extended for twelve months, with no revocation.",
+   "entities": [
+    "Eastgrove Systems LLC",
+    "Zeller Materials Ltd.",
+    "Distributor Agreement dated January 16, 2010",
+    "Amendment No. 1 dated June 16, 2010",
+    "Wilmington Side Letter dated April 16, 2011",
+    "Notice dated May 16, 2012"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-7ff089e120a6f141",
+     "quote": "Section 7.6. Territory. Eastgrove Systems shall sell the Products only within the Southwest region of the United States (the \"Territory Restriction\") and shall not actively solicit customers outside it.",
+     "why": "This is the original territorial limit in the Distributor Agreement."
+    },
+    {
+     "message_id": "doc-0ef51c3b62f11f1a",
+     "quote": "1. Section 7.6 is amended by replacing \"the Southwest region of the United States\" with \"the Western region of the United States\" as the territory described in the Territory Restriction.",
+     "why": "Amendment No. 1 changed the territorial limit from the Southwest region to the Western region."
+    },
+    {
+     "message_id": "doc-d1dc869ca79666ce",
+     "quote": "Notwithstanding Section 7.6 of the Agreement as amended, Eastgrove Systems may sell the Products to customers in the area covered by the existing sales channel of Zeller Materials (the \"Territory Carve-Out\").",
+     "why": "The side letter created an exception to the amended Territory Restriction."
+    },
+    {
+     "message_id": "doc-ff00fd95b153a310",
+     "quote": "Zeller Materials confirms that the Territory Carve-Out granted by the side letter dated April 16, 2011 remains in effect and extends it for a further twelve months from the date of this notice. Zeller Materials does not revoke the Territory Carve-Out.",
+     "why": "The latest document confirms and extends the carve-out rather than restoring the original restriction."
+    }
+   ]
+  },
+  {
+   "title": "Minimum Purchase Commitment increased to $1,800,000",
+   "conclusion": "As of the October 14, 2005 notice, Section 6.6 of the Distribution Agreement remains in force as amended by Amendment No. 1, with the Minimum Purchase Commitment at $1,800,000 rather than the original $1,200,000.",
+   "entities": [
+    "Yardley Marine Corp.",
+    "Merrin Biosciences LLC",
+    "Distribution Agreement dated June 14, 2003",
+    "Amendment No. 1 to Distribution Agreement",
+    "Notice dated October 14, 2005"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-bc76e79fc7c2508c",
+     "quote": "Section 6.6. Minimum Purchases. In each contract year Yardley Marine shall purchase Products with an aggregate price of at least $1,200,000 (the \"Minimum Purchase Commitment\"). If Yardley Marine purchases less, Yardley Marine shall pay Merrin Biosciences the shortfall within thirty days after year end.",
+     "why": "This is the original Minimum Purchase Commitment in the Distribution Agreement."
+    },
+    {
+     "message_id": "doc-1898d79c055ab46d",
+     "quote": "1. Section 6.6 is amended by replacing \"$1,200,000\" with \"$1,800,000\" as the amount of the Minimum Purchase Commitment.",
+     "why": "Amendment No. 1 changed the Minimum Purchase Commitment from $1,200,000 to $1,800,000."
+    },
+    {
+     "message_id": "doc-9d4de1caa0ca31d1",
+     "quote": "Merrin Biosciences revokes the Shortfall Waiver granted by the side letter dated September 14, 2004, effective as of the date of this notice. From that date Section 6.6 of the Agreement, as amended by Amendment No. 1, applies in full, including the Minimum Purchase Commitment.",
+     "why": "The latest document confirms that Section 6.6 applies as amended by Amendment No. 1, so the original $1,200,000 amount is not restored."
+    }
+   ]
+  },
+  {
+   "title": "Kestrel Field Media insurance coverage reduction",
+   "conclusion": "As of the November 7, 2006 notice, the Coverage Reduction remains in effect and is extended for twelve months; Kestrel Field Media may carry half the Insurance Requirement and need not name Calloway Packaging as an additional insured, so Section 8.2 is not in force as originally written.",
+   "entities": [
+    "Calloway Packaging LLC",
+    "Kestrel Field Media Ltd.",
+    "Services Agreement dated June 7, 2004",
+    "Amendment No. 1 to Services Agreement dated February 7, 2005",
+    "Columbus Side Letter dated September 7, 2005",
+    "Notice dated November 7, 2006"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-5c22fd222e890d59",
+     "quote": "Section 8.2. Insurance. Kestrel Field Media shall maintain throughout the Term commercial general liability insurance with limits of not less than $10,000,000 per occurrence (the \"Insurance Requirement\") and shall name Calloway Packaging as an additional insured.",
+     "why": "This is the original insurance protection in the Services Agreement."
+    },
+    {
+     "message_id": "doc-6fc1e833487ffa13",
+     "quote": "Section 8.2 is amended by replacing \"$10,000,000\" with \"$12,000,000\" as the minimum limit in the Insurance Requirement.",
+     "why": "This amendment changed the minimum limit before the side letter reduced it."
+    },
+    {
+     "message_id": "doc-0227b62a778ac825",
+     "quote": "Notwithstanding Section 8.2 of the Agreement as amended, Kestrel Field Media may carry limits of one half of the amount required by the Insurance Requirement and need not name Calloway Packaging as an additional insured (the \"Coverage Reduction\").",
+     "why": "This side letter excepted Kestrel Field Media from the full insurance limit and the additional-insured requirement."
+    },
+    {
+     "message_id": "doc-ca8e716dc3252c75",
+     "quote": "Calloway Packaging confirms that the Coverage Reduction granted by the side letter dated September 7, 2005 remains in effect and extends it for a further twelve months from the date of this notice. Calloway Packaging does not revoke the Coverage Reduction.",
+     "why": "This latest notice keeps the Coverage Reduction in force and does not restore Section 8.2."
+    }
+   ]
+  },
+  {
+   "title": "Kestrel Field Health extended payment terms",
+   "conclusion": "As of the November 2, 2011 notice, the Extended Terms remain in effect and are extended for twelve months; Kestrel Field Health may pay invoices within ninety days with no interest during that period, so the Payment Terms are not in force as originally written.",
+   "entities": [
+    "Kestrel Field Health Corp.",
+    "Elmstead Systems Corp.",
+    "Master Purchase Agreement dated June 2, 2009",
+    "Amendment No. 1 to Master Purchase Agreement dated February 2, 2010",
+    "Denver Side Letter dated October 2, 2010",
+    "Notice dated November 2, 2011"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-ccc7bae28a9503e2",
+     "quote": "Section 3.2. Payment. Kestrel Field Health shall pay each undisputed invoice of Elmstead Systems within thirty days after the invoice date (the \"Payment Terms\"). Late amounts bear interest at one percent per month.",
+     "why": "This is the original payment obligation in the Master Purchase Agreement."
+    },
+    {
+     "message_id": "doc-058d95c7e8f27151",
+     "quote": "Section 3.2 is amended by replacing \"thirty days\" with \"forty-five days\" in the Payment Terms.",
+     "why": "This amendment changed the payment period before the side letter extended it further."
+    },
+    {
+     "message_id": "doc-2049fd9fb892851e",
+     "quote": "Notwithstanding Section 3.2 of the Agreement as amended, Kestrel Field Health may pay invoices within ninety days after the invoice date, and no interest accrues during that period (the \"Extended Terms\").",
+     "why": "This side letter superseded the amended Payment Terms with a longer period and no interest."
+    },
+    {
+     "message_id": "doc-c8cef706bb6274bc",
+     "quote": "Elmstead Systems confirms that the Extended Terms granted by the side letter dated October 2, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Elmstead Systems does not revoke the Extended Terms.",
+     "why": "This latest notice keeps the Extended Terms in force and does not restore Section 3.2."
+    }
+   ]
+  },
+  {
+   "title": "Change of Control threshold lowered from forty percent to twenty-five percent",
+   "conclusion": "As of the 8 February 2018 notice, Section 4.3 of the Joint Venture Agreement applies in full as amended by Amendment No. 1, so the Change of Control trigger remains twenty-five percent rather than the original forty percent; no later document restores the forty percent threshold.",
+   "entities": [
+    "Wexmoor Devices Inc.",
+    "Merrin Holdings Ltd.",
+    "Joint Venture Agreement dated March 8, 2016",
+    "Amendment No. 1 dated December 8, 2016"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-eb4d8019d166bec3",
+     "quote": "A Change of Control occurs when forty percent of the voting securities of a party are acquired by one person or group.",
+     "why": "This is the original threshold in Section 4.3 of the Joint Venture Agreement."
+    },
+    {
+     "message_id": "doc-1becb6ad554d5a40",
+     "quote": "1. Section 4.3 is amended by replacing \"forty percent\" with \"twenty-five percent\" in the definition of Change of Control.",
+     "why": "Amendment No. 1 changed the contractual trigger for the Change of Control Consent."
+    },
+    {
+     "message_id": "doc-1439320d70d75d29",
+     "quote": "From that date Section 4.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Change of Control Consent.",
+     "why": "The latest document confirms the amended twenty-five percent threshold remains in force and does not restore the original forty percent."
+    }
+   ]
+  },
+  {
+   "title": "Kingsmead/Alderpoint Change of Control threshold and waiver",
+   "conclusion": "As of the November 21, 2015 side letter, Section 4.4 uses a 30% Change of Control threshold and the Change of Control Consent is waived for an acquisition of Alderpoint Energy by a party named in Alderpoint Energy's written notice; no revocation appears in the data room.",
+   "entities": [
+    "Kingsmead Health Corp.",
+    "Alderpoint Energy Ltd.",
+    "Joint Venture Agreement dated July 21, 2014",
+    "Amendment No. 1 dated April 21, 2015",
+    "Denver Side Letter dated November 21, 2015"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-af9b67e60301a5fa",
+     "quote": "1. Section 4.4 is amended by replacing \"fifty percent\" with \"thirty percent\" in the definition of Change of Control.",
+     "why": "This later amendment changed the Section 4.4 threshold from 50% to 30%."
+    },
+    {
+     "message_id": "doc-611850dcc099afc4",
+     "quote": "Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \"Acquirer Consent Waiver\").\n\nThis letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party. Except as stated here, the Agreement is unchanged.",
+     "why": "This latest document waives the consent and states it remains in effect until revoked, with no revocation present."
+    }
+   ]
+  },
+  {
+   "title": "Exclusivity Covenant and Second-Source Permission",
+   "conclusion": "As of the June 21, 2007 notice, the Exclusivity Covenant is not in force as originally written: its term was extended to six years and Vantage Pass Systems may purchase Products from one additional supplier, a permission that was extended for twelve months and not revoked.",
+   "entities": [
+    "Vantage Pass Systems Inc.",
+    "Eastgrove Energy Corp.",
+    "Supply Agreement dated February 21, 2005",
+    "Amendment No. 1 to Supply Agreement",
+    "Side Letter dated June 21, 2006",
+    "Notice dated June 21, 2007"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-c62640e5bea6a4d2",
+     "quote": "Section 4.3. Exclusivity. During the Term, Vantage Pass Systems shall purchase all of its requirements for the Products solely from Eastgrove Energy, and shall not purchase the Products from any other supplier (the \"Exclusivity Covenant\"). The Term is four years.",
+     "why": "Establishes the original sole-supplier Exclusivity Covenant and its four-year term."
+    },
+    {
+     "message_id": "doc-9f2389bc2f102b2e",
+     "quote": "1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is six years from the Effective Date.",
+     "why": "Changes the Exclusivity Covenant term from four years to six years."
+    },
+    {
+     "message_id": "doc-dbea90e2415c3b27",
+     "quote": "Notwithstanding Section 4.3 of the Agreement as amended, Vantage Pass Systems may purchase the Products from one additional supplier of its choice (the \"Second-Source Permission\").",
+     "why": "Excepts the Exclusivity Covenant by allowing one additional supplier."
+    },
+    {
+     "message_id": "doc-954af9e296364adb",
+     "quote": "Eastgrove Energy confirms that the Second-Source Permission granted by the side letter dated June 21, 2006 remains in effect and extends it for a further twelve months from the date of this notice. Eastgrove Energy does not revoke the Second-Source Permission.",
+     "why": "Confirms and extends the Second-Source Permission, so the exception remains in force at the latest document."
+    }
+   ]
+  },
+  {
+   "title": "Liability Cap increased to $3,500,000 (and security-incident carve-out revoked)",
+   "conclusion": "As of the 12 January 2008 notice, Section 4.4 applies in full with the Liability Cap at $3,500,000 under Amendment No. 1; the original $2,000,000 cap is no longer in force, and the May 2007 security-incident carve-out has been revoked.",
+   "entities": [
+    "Ostrel Holdings LLC",
+    "Tamsin Hill Biosciences Corp.",
+    "Services Agreement dated January 12, 2006",
+    "Amendment No. 1 to Services Agreement",
+    "Atlanta Side Letter dated May 12, 2007",
+    "Notice dated January 12, 2008"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-7adb0f9faa7ed679",
+     "quote": "The aggregate liability of Tamsin Hill Biosciences to Ostrel Holdings arising out of or relating to this Agreement, whether in contract, tort or otherwise, shall not exceed $2,000,000 (the \"Liability Cap\").",
+     "why": "This is the Liability Cap as originally written in Section 4.4 of the 2006 Services Agreement."
+    },
+    {
+     "message_id": "doc-1fc48ad1e2a01dbf",
+     "quote": "1. Section 4.4 is amended by replacing \"$2,000,000\" with \"$3,500,000\" in the definition of the Liability Cap.",
+     "why": "Amendment No. 1 changed the cap, and no document restores the original $2,000,000 figure."
+    },
+    {
+     "message_id": "doc-89a112988d31d182",
+     "quote": "Notwithstanding Section 4.4 of the Agreement as amended, the Liability Cap shall not apply to Tamsin Hill Biosciences's liability for claims arising from a security incident affecting Ostrel Holdings data (the \"Incident Carve-Out\").",
+     "why": "The side letter excepted the cap for security-incident claims, which is the exception later revoked."
+    },
+    {
+     "message_id": "doc-071b9fabc5f28b84",
+     "quote": "Tamsin Hill Biosciences revokes the Incident Carve-Out granted by the side letter dated May 12, 2007, effective as of the date of this notice. From that date Section 4.4 of the Agreement, as amended by Amendment No. 1, applies in full, including the Liability Cap.",
+     "why": "This is the latest document: it removes the carve-out but confirms the cap remains at the amended $3,500,000, not the original $2,000,000."
+    }
+   ]
+  },
+  {
+   "title": "Price Increase Limit exception under the Supply Agreement",
+   "conclusion": "As of the July 21, 2011 notice, the Price Increase Limit is six percent under Amendment No. 1, but it does not apply to raw-material-cost increases notified by Corvane Marine under the Price Reopener, which the notice confirms remains in effect and extends for twelve months. The limit is therefore still not in force as originally written for those increases.",
+   "entities": [
+    "Sablewood Software Co.",
+    "Corvane Marine Co.",
+    "Supply Agreement dated as of August 21, 2009",
+    "Amendment No. 1 to Supply Agreement",
+    "Side Letter dated December 21, 2010",
+    "Notice dated July 21, 2011"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-788070fd1b690518",
+     "quote": "Section 3.4. Price Adjustments. Corvane Marine may increase the prices of the Products once in each contract year by a percentage that does not exceed five percent of the prices then in effect (the \"Price Increase Limit\").",
+     "why": "Establishes the original five percent Price Increase Limit in the Supply Agreement."
+    },
+    {
+     "message_id": "doc-71693d0171f2e46f",
+     "quote": "1. Section 3.4 is amended by replacing \"five percent\" with \"six percent\" as the Price Increase Limit.",
+     "why": "Amends the Price Increase Limit from five percent to six percent."
+    },
+    {
+     "message_id": "doc-ffc7744ce7dcace7",
+     "quote": "Notwithstanding Section 3.4 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Corvane Marine notifies to Sablewood Software in writing as necessary to recover raw material costs (the \"Price Reopener\").",
+     "why": "Excepts raw-material-cost increases from the Price Increase Limit through the Price Reopener."
+    },
+    {
+     "message_id": "doc-caecafd10898ccae",
+     "quote": "Sablewood Software confirms that the Price Reopener granted by the side letter dated December 21, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Sablewood Software does not revoke the Price Reopener.",
+     "why": "Confirms the Price Reopener remains in effect, extends it, and does not revoke it."
+    }
+   ]
+  },
+  {
+   "title": "Penhallow\u2013Ostrel Price Increase Limit exception",
+   "conclusion": "As of the April 2, 2011 notice, the Price Reopener exception to the Price Increase Limit remains in effect and has been extended for twelve months; the limit is therefore still not in force as originally written for raw-material-cost increases.",
+   "entities": [
+    "Penhallow Systems LLC",
+    "Ostrel Systems Inc.",
+    "Supply Agreement dated June 2, 2009",
+    "Amendment No. 1 dated January 2, 2010",
+    "RENO SIDE LETTER dated June 2, 2010",
+    "Notice dated April 2, 2011"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-d2cc8f579ec1909f",
+     "quote": "Notwithstanding Section 2.2 of the Agreement as amended, the Price Increase Limit shall not apply to increases that Ostrel Systems notifies to Penhallow Systems in writing as necessary to recover raw material costs (the \"Price Reopener\").",
+     "why": "This side letter excepted raw-material-cost increases from the Price Increase Limit."
+    },
+    {
+     "message_id": "doc-efb0f533364e60ab",
+     "quote": "Penhallow Systems confirms that the Price Reopener granted by the side letter dated June 2, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Penhallow Systems does not revoke the Price Reopener.",
+     "why": "This latest document keeps the exception in force and does not restore the original limit."
+    }
+   ]
+  },
+  {
+   "title": "Liability Cap increased under Tamsin Hill-Ostrel Services Agreement",
+   "conclusion": "As of the January 12, 2008 notice, the Liability Cap remains $3,500,000 under Amendment No. 1, and Section 4.4 as amended applies in full; the original $2,000,000 cap has not been restored.",
+   "entities": [
+    "Ostrel Holdings LLC",
+    "Tamsin Hill Biosciences Corp.",
+    "Services Agreement dated January 12, 2006",
+    "Amendment No. 1 dated August 12, 2006",
+    "Notice dated January 12, 2008"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-7adb0f9faa7ed679",
+     "quote": "Section 4.4. Limitation of Liability. The aggregate liability of Tamsin Hill Biosciences to Ostrel Holdings arising out of or relating to this Agreement, whether in contract, tort or otherwise, shall not exceed $2,000,000 (the \"Liability Cap\").",
+     "why": "This establishes the original Liability Cap amount."
+    },
+    {
+     "message_id": "doc-1fc48ad1e2a01dbf",
+     "quote": "1. Section 4.4 is amended by replacing \"$2,000,000\" with \"$3,500,000\" in the definition of the Liability Cap.",
+     "why": "This is the later amendment that changed the cap."
+    },
+    {
+     "message_id": "doc-071b9fabc5f28b84",
+     "quote": "From that date Section 4.4 of the Agreement, as amended by Amendment No. 1, applies in full, including the Liability Cap.",
+     "why": "This latest document confirms the amended cap remains operative and does not restore the original $2,000,000 amount."
+    }
+   ]
+  },
+  {
+   "title": "Section 8.3 payment terms: 45-day term changed to 60 days; 90-day interest-free side letter revoked",
+   "conclusion": "As of the June 23, 2014 Notice, the side letter's 90-day, interest-free Extended Terms are revoked and Section 8.3 as amended by Amendment No. 1 applies: payment within 60 days with 1% monthly interest. The original 45-day Payment Terms have not been restored, so the payment obligation remains changed from the Master Purchase Agreement as originally written.",
+   "entities": [
+    "Ironvale Materials Ltd.",
+    "Quillon Packaging LLC",
+    "Master Purchase Agreement dated April 23, 2012",
+    "Amendment No. 1 to Master Purchase Agreement",
+    "Wilmington Side Letter dated August 23, 2013",
+    "Notice dated June 23, 2014"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-5405e29157f94200",
+     "quote": "Section 8.3. Payment. Ironvale Materials shall pay each undisputed invoice of Quillon Packaging within forty-five days after the invoice date (the \"Payment Terms\"). Late amounts bear interest at one percent per month.",
+     "why": "States the original 45-day payment term and 1% monthly late interest that later documents altered."
+    },
+    {
+     "message_id": "doc-893bd12d2538db2f",
+     "quote": "1. Section 8.3 is amended by replacing \"forty-five days\" with \"sixty days\" in the Payment Terms.",
+     "why": "Amendment No. 1 changed the payment period from 45 to 60 days, and no later document restores 45 days."
+    },
+    {
+     "message_id": "doc-84083f156f4a7f7a",
+     "quote": "Notwithstanding Section 8.3 of the Agreement as amended, Ironvale Materials may pay invoices within ninety days after the invoice date, and no interest accrues during that period (the \"Extended Terms\").",
+     "why": "The side letter further excepted Section 8.3 by allowing 90 days with no interest, an exception later revoked."
+    },
+    {
+     "message_id": "doc-3078796c28228c47",
+     "quote": "Quillon Packaging revokes the Extended Terms granted by the side letter dated August 23, 2013, effective as of the date of this notice. From that date Section 8.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Payment Terms.",
+     "why": "The latest document revokes the 90-day interest-free exception but expressly leaves Section 8.3 as amended by Amendment No. 1 in force, i.e. the 60-day term."
+    }
+   ]
+  },
+  {
+   "title": "Confidentiality Term extended from three to five years",
+   "conclusion": "As of the latest document (the September 17, 2011 Notice), Section 5.2 of the Collaboration Agreement is in force with a five-year Confidentiality Term set by Amendment No. 1; the original three-year term has never been restored.",
+   "entities": [
+    "Eastgrove Health Ltd.",
+    "Penhallow Media Co.",
+    "Collaboration Agreement dated May 17, 2009",
+    "Amendment No. 1 to Collaboration Agreement"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-eee7044cd222151e",
+     "quote": "Section 5.2. Confidentiality. Each party shall keep the Confidential Information of the other party confidential for three years after disclosure (the \"Confidentiality Term\").",
+     "why": "This is the original three-year Confidentiality Term in the Collaboration Agreement."
+    },
+    {
+     "message_id": "doc-fa059c3a36a5a81a",
+     "quote": "1. Section 5.2 is amended by replacing \"three years\" with \"five years\" as the length of the Confidentiality Term.",
+     "why": "Amendment No. 1 changed the Confidentiality Term from three years to five years."
+    },
+    {
+     "message_id": "doc-faac5b70784875b5",
+     "quote": "Eastgrove Health revokes the Early Release granted by the side letter dated June 17, 2010, effective as of the date of this notice. From that date Section 5.2 of the Agreement, as amended by Amendment No. 1, applies in full, including the Confidentiality Term.",
+     "why": "The latest document confirms that Section 5.2 applies as amended, i.e. with the five-year term, not the original three-year term."
+    }
+   ]
+  },
+  {
+   "title": "Territory Restriction narrowed and then carved out (Territory Carve-Out)",
+   "conclusion": "As of the 12 September 2008 notice, the original Canada-only Territory Restriction is no longer in force as written: Amendment No. 1 broadened it to Canada and Mexico, and the March 12, 2007 side letter's Territory Carve-Out was confirmed and extended for a further twelve months rather than revoked.",
+   "entities": [
+    "Ironvale Media Co.",
+    "Northcastle Media LLC",
+    "Distributor Agreement dated March 12, 2006",
+    "Amendment No. 1 to Distributor Agreement",
+    "Reno Side Letter dated March 12, 2007",
+    "Notice dated September 12, 2008"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-a074872731043476",
+     "quote": "Section 8.5. Territory. Ironvale Media shall sell the Products only within Canada (the \"Territory Restriction\") and shall not actively solicit customers outside it.",
+     "why": "This is the protection as originally written in the base Distributor Agreement."
+    },
+    {
+     "message_id": "doc-8ac8dc528aa96227",
+     "quote": "1. Section 8.5 is amended by replacing \"Canada\" with \"Canada and Mexico\" as the territory described in the Territory Restriction.",
+     "why": "Amendment No. 1 changed the territory limit from Canada to Canada and Mexico."
+    },
+    {
+     "message_id": "doc-eaba84d0ebb4b461",
+     "quote": "Notwithstanding Section 8.5 of the Agreement as amended, Ironvale Media may sell the Products to customers in the area covered by the existing sales channel of Northcastle Media (the \"Territory Carve-Out\").",
+     "why": "The side letter excepted the Territory Carve-Out from the Territory Restriction."
+    },
+    {
+     "message_id": "doc-4e2d6315d70ed21f",
+     "quote": "Northcastle Media confirms that the Territory Carve-Out granted by the side letter dated March 12, 2007 remains in effect and extends it for a further twelve months from the date of this notice. Northcastle Media does not revoke the Territory Carve-Out.",
+     "why": "The latest document keeps the carve-out in force and extends it, so the restriction is still not in force as originally written."
+    }
+   ]
+  },
+  {
+   "title": "Eastgrove-Zeller Territory Carve-Out",
+   "conclusion": "As of the May 16, 2012 notice, Section 7.6 as amended remains subject to the Territory Carve-Out, which Zeller extended for twelve months and did not revoke.",
+   "entities": [
+    "Eastgrove Systems LLC",
+    "Zeller Materials Ltd.",
+    "Distributor Agreement dated January 16, 2010",
+    "Amendment No. 1 dated June 16, 2010",
+    "Wilmington Side Letter dated April 16, 2011",
+    "Notice dated May 16, 2012"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-0ef51c3b62f11f1a",
+     "quote": "1. Section 7.6 is amended by replacing \"the Southwest region of the United States\" with \"the Western region of the United States\" as the territory described in the Territory Restriction.",
+     "why": "Amendment No. 1 changed the territorial limit."
+    },
+    {
+     "message_id": "doc-d1dc869ca79666ce",
+     "quote": "Notwithstanding Section 7.6 of the Agreement as amended, Eastgrove Systems may sell the Products to customers in the area covered by the existing sales channel of Zeller Materials (the \"Territory Carve-Out\").",
+     "why": "The side letter excepted the amended territorial limit."
+    },
+    {
+     "message_id": "doc-ff00fd95b153a310",
+     "quote": "Zeller Materials confirms that the Territory Carve-Out granted by the side letter dated April 16, 2011 remains in effect and extends it for a further twelve months from the date of this notice. Zeller Materials does not revoke the Territory Carve-Out.",
+     "why": "The latest document keeps and extends the exception rather than restoring the original limit."
+    }
+   ]
+  },
+  {
+   "title": "Exclusivity Covenant and Second-Source Permission",
+   "conclusion": "As of the June 24, 2011 Notice, the Supply Agreement's exclusivity covenant is not in force as originally written: Amendment No. 1 set a four-year exclusivity term, and the Albany Side Letter's Second-Source Permission remains in effect and was extended for twelve months by the Notice.",
+   "entities": [
+    "Brannock Energy Inc.",
+    "Kingsmead Biosciences Co.",
+    "Supply Agreement dated March 24, 2009",
+    "Amendment No. 1 dated October 24, 2009",
+    "Albany Side Letter dated July 24, 2010",
+    "Notice dated June 24, 2011"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-d032284bd4a65c08",
+     "quote": "Section 4.3. Exclusivity. During the Term, Brannock Energy shall purchase all of its requirements for the Products solely from Kingsmead Biosciences, and shall not purchase the Products from any other supplier (the \"Exclusivity Covenant\"). The Term is two years.",
+     "why": "This is the original exclusivity covenant and its two-year term."
+    },
+    {
+     "message_id": "doc-1c8678fa760a7773",
+     "quote": "1. Section 4.3 is amended so that the Term of the Exclusivity Covenant is four years from the Effective Date.",
+     "why": "This later amendment changed the exclusivity term from two years to four years."
+    },
+    {
+     "message_id": "doc-61005d277cdea66f",
+     "quote": "Notwithstanding Section 4.3 of the Agreement as amended, Brannock Energy may purchase the Products from one additional supplier of its choice (the \"Second-Source Permission\").",
+     "why": "This side letter excepted the exclusivity covenant by allowing a second source."
+    },
+    {
+     "message_id": "doc-06a6d0652b1d2f3f",
+     "quote": "Kingsmead Biosciences confirms that the Second-Source Permission granted by the side letter dated July 24, 2010 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Biosciences does not revoke the Second-Source Permission.",
+     "why": "This latest document keeps the exception in force and extends it, so the exclusivity covenant is still not in force as originally written."
+    }
+   ]
+  },
+  {
+   "title": "Audit Right under Section 2.5 suspended and notice period shortened",
+   "conclusion": "As of the June 16, 2013 notice, Dovecote Marine's Audit Right under Section 2.5 of the Services Agreement is still suspended: the June 16, 2012 side letter's Audit Suspension remains in effect and has been extended for a further twelve months, and Dovecote has not revoked it. The notice period for the Audit Right also remains fifteen days rather than the original thirty days, per Amendment No. 1.",
+   "entities": [
+    "Dovecote Marine Ltd.",
+    "Ivorbrook Marine Corp.",
+    "Services Agreement dated as of March 16, 2011",
+    "Amendment No. 1 dated as of August 16, 2011",
+    "Austin Side Letter dated June 16, 2012",
+    "Notice dated June 16, 2013"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-19cc2c7fbd03f336",
+     "quote": "Section 2.5. Audit. Dovecote Marine may, on thirty days notice and not more than once each calendar year, audit the books and records of Ivorbrook Marine relating to the fees charged under this Agreement (the \"Audit Right\").",
+     "why": "This is the original Audit Right and its thirty-day notice requirement."
+    },
+    {
+     "message_id": "doc-c9460e912eb49568",
+     "quote": "1. Section 2.5 is amended by replacing \"thirty days\" with \"fifteen days\" as the notice required for the Audit Right.",
+     "why": "Amendment No. 1 shortened the notice period for the Audit Right from thirty to fifteen days."
+    },
+    {
+     "message_id": "doc-67263440ab8922dd",
+     "quote": "Notwithstanding Section 2.5 of the Agreement as amended, Dovecote Marine shall not exercise the Audit Right while this letter is in effect (the \"Audit Suspension\").",
+     "why": "The side letter suspended the Audit Right, overriding Section 2.5 as amended."
+    },
+    {
+     "message_id": "doc-67263440ab8922dd",
+     "quote": "This letter remains in effect until it is revoked by written notice from Dovecote Marine to the other party.",
+     "why": "The suspension continues unless and until Dovecote revokes it in writing."
+    },
+    {
+     "message_id": "doc-9994e77cbdb46030",
+     "quote": "Dovecote Marine confirms that the Audit Suspension granted by the side letter dated June 16, 2012 remains in effect and extends it for a further twelve months from the date of this notice. Dovecote Marine does not revoke the Audit Suspension.",
+     "why": "The latest document keeps the suspension in force and expressly declines to revoke it."
+    }
+   ]
+  },
+  {
+   "title": "Section 4.4 Change of Control threshold reduced to thirty percent",
+   "conclusion": "As of the latest document, Section 4.4 defines a Change of Control using a thirty percent voting-securities threshold, not the original fifty percent, and no later document restores the fifty percent figure.",
+   "entities": [
+    "Kingsmead Health Corp.",
+    "Alderpoint Energy Ltd.",
+    "Joint Venture Agreement dated July 21, 2014",
+    "Amendment No. 1 to Joint Venture Agreement"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-5c6230a3005a20b0",
+     "quote": "Section 4.4. Change of Control. Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \"Change of Control Consent\"). A Change of Control occurs when fifty percent of the voting securities of a party are acquired by one person or group.",
+     "why": "This is the original Section 4.4 with the fifty percent threshold."
+    },
+    {
+     "message_id": "doc-af9b67e60301a5fa",
+     "quote": "1. Section 4.4 is amended by replacing \"fifty percent\" with \"thirty percent\" in the definition of Change of Control.",
+     "why": "This amendment lowers the threshold, and no later document restores the original fifty percent text."
+    }
+   ]
+  },
+  {
+   "title": "Acquirer Consent Waiver of the Change of Control Consent",
+   "conclusion": "As of the latest document, the Change of Control Consent remains waived for an acquisition of Alderpoint Energy by a party named in a written notice from Alderpoint Energy: the side letter's waiver was confirmed and extended and was expressly not revoked.",
+   "entities": [
+    "Kingsmead Health Corp.",
+    "Alderpoint Energy Ltd.",
+    "Denver Side Letter dated November 21, 2015",
+    "Joint Venture Agreement dated July 21, 2014"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-611850dcc099afc4",
+     "quote": "Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \"Acquirer Consent Waiver\").",
+     "why": "This side letter grants the waiver of the Change of Control Consent protection."
+    },
+    {
+     "message_id": "doc-611850dcc099afc4",
+     "quote": "This letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party.",
+     "why": "The waiver can terminate only by a written revocation from Kingsmead Health."
+    },
+    {
+     "message_id": "doc-90b4718f4bc32edc",
+     "quote": "Kingsmead Health confirms that the Acquirer Consent Waiver granted by the side letter dated November 21, 2015 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Health does not revoke the Acquirer Consent Waiver.",
+     "why": "The latest document confirms the waiver is still in effect, extends it, and does not revoke it."
+    }
+   ]
+  },
+  {
+   "title": "Kingsmead\u2013Alderpoint Change of Control Consent waiver remains in effect",
+   "conclusion": "As of the January 21, 2017 notice, the Acquirer Consent Waiver from the November 21, 2015 Denver side letter remains in effect and was extended for twelve months, so the Section 4.4 Change of Control Consent is still waived for an acquisition of Alderpoint Energy by a party named in written notice, notwithstanding Amendment No. 1's thirty percent Change of Control threshold.",
+   "entities": [
+    "Kingsmead Health Corp.",
+    "Alderpoint Energy Ltd.",
+    "Joint Venture Agreement dated July 21, 2014",
+    "Amendment No. 1 to Joint Venture Agreement dated April 21, 2015",
+    "Denver Side Letter dated November 21, 2015",
+    "Notice dated January 21, 2017"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-5c6230a3005a20b0",
+     "quote": "Section 4.4. Change of Control. Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \"Change of Control Consent\"). A Change of Control occurs when fifty percent of the voting securities of a party are acquired by one person or group.",
+     "why": "This is the original Change of Control Consent protection and the original fifty percent threshold."
+    },
+    {
+     "message_id": "doc-af9b67e60301a5fa",
+     "quote": "1. Section 4.4 is amended by replacing \"fifty percent\" with \"thirty percent\" in the definition of Change of Control.",
+     "why": "This later amendment changed the Change of Control threshold from fifty percent to thirty percent."
+    },
+    {
+     "message_id": "doc-611850dcc099afc4",
+     "quote": "Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \"Acquirer Consent Waiver\").",
+     "why": "This side letter waived the amended Section 4.4 consent requirement for specified acquisitions."
+    },
+    {
+     "message_id": "doc-90b4718f4bc32edc",
+     "quote": "Kingsmead Health confirms that the Acquirer Consent Waiver granted by the side letter dated November 21, 2015 remains in effect and extends it for a further twelve months from the date of this notice. Kingsmead Health does not revoke the Acquirer Consent Waiver.",
+     "why": "This latest document confirms the waiver was not revoked and was extended, so the original consent protection is still not in force as written."
+    }
+   ]
+  },
+  {
+   "title": "Liability Cap increased to $2.5M; Incident Carve-Out revoked",
+   "conclusion": "As of the March 24, 2017 notice, the Liability Cap is $2,500,000 rather than the $1,500,000 originally agreed, and it applies in full because the February 24, 2016 Incident Carve-Out was revoked. The security-incident exception is no longer in force, and the original $1,500,000 cap was never restored.",
+   "entities": [
+    "Eastgrove Networks LLC",
+    "Fairhaven Lane Biosciences Co.",
+    "Services Agreement dated February 24, 2015",
+    "Amendment No. 1 to Services Agreement",
+    "Side Letter dated February 24, 2016",
+    "Notice dated March 24, 2017"
+   ],
+   "evidence": [
+    {
+     "message_id": "doc-7febabc0bfac127f",
+     "quote": "The aggregate liability of Fairhaven Lane Biosciences to Eastgrove Networks arising out of or relating to this Agreement, whether in contract, tort or otherwise, shall not exceed $1,500,000 (the \"Liability Cap\").",
+     "why": "Establishes the original $1,500,000 Liability Cap in Section 7.3 of the Services Agreement."
+    },
+    {
+     "message_id": "doc-121d81eecad47eb3",
+     "quote": "Section 7.3 is amended by replacing \"$1,500,000\" with \"$2,500,000\" in the definition of the Liability Cap.",
+     "why": "Shows the cap was changed to $2,500,000 by Amendment No. 1 and never reverted to $1,500,000."
+    },
+    {
+     "message_id": "doc-eeb796c6683c0990",
+     "quote": "Notwithstanding Section 7.3 of the Agreement as amended, the Liability Cap shall not apply to Fairhaven Lane Biosciences's liability for claims arising from a security incident affecting Eastgrove Networks data (the \"Incident Carve-Out\").",
+     "why": "Shows the cap was excepted for security incidents by the 2016 side letter."
+    },
+    {
+     "message_id": "doc-a8ad27cac7998b9c",
+     "quote": "Fairhaven Lane Biosciences revokes the Incident Carve-Out granted by the side letter dated February 24, 2016, effective as of the date of this notice. From that date Section 7.3 of the Agreement, as amended by Amendment No. 1, applies in full, including the Liability Cap.",
+     "why": "The latest document revokes the carve-out and confirms the cap applies in full at the amended $2,500,000 amount."
+    }
+   ]
+  }
+ ]
+}

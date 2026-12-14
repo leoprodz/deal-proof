@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g010r0",
+ "usage": {
+  "prompt_tokens": 1138,
+  "completion_tokens": 2298,
+  "total_tokens": 3436,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1828
+  }
+ },
+ "seconds": 65.23,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\":[{\"title\":\"Change of Control Consent waived by Denver Side Letter\",\"conclusion\":\"As of the Denver Side Letter dated November 21, 2015, the Section 4.4 Change of Control Consent is waived for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy, and the waiver remains in effect until revoked; no revocation appears in the data room.\",\"entities\":[\"Kingsmead Health Corp.\",\"Alderpoint Energy Ltd.\",\"Joint Venture Agreement dated July 21, 2014\",\"Denver Side Letter dated November 21, 2015\",\"Acquirer Consent Waiver\"],\"evidence\":[{\"message_id\":\"doc-5c6230a3005a20b0\",\"quote\":\"Section 4.4. Change of Control. Neither party shall undergo a Change of Control without the prior written consent of the other party, which may be withheld in its discretion (the \\\"Change of Control Consent\\\"). A Change of Control occurs when fifty percent of the voting securities of a party are acquired by one person or group.\",\"why\":\"This is the original Change of Control Consent protection in Section 4.4 of the Joint Venture Agreement.\"},{\"message_id\":\"doc-611850dcc099afc4\",\"quote\":\"Notwithstanding Section 4.4 of the Agreement as amended, Kingsmead Health waives the Change of Control Consent for an acquisition of Alderpoint Energy by any party named in a written notice from Alderpoint Energy (the \\\"Acquirer Consent Waiver\\\").\",\"why\":\"This later side letter waives the Section 4.4 consent for acquisitions by a named Acquirer.\"},{\"message_id\":\"doc-611850dcc099afc4\",\"quote\":\"This letter remains in effect until it is revoked by written notice from Kingsmead Health to the other party. Except as stated here, the Agreement is unchanged.\",\"why\":\"This shows the waiver continues until revoked, and no revocation is present in the data room.\"}]}],\"need_more\":[\"Amendment No. 1 dated as of April 21, 2015 Joint Venture Agreement\",\"revocation of Acquirer Consent Waiver Kingsmead Health\",\"written notice from Alderpoint Energy naming Acquirer\"]}"
+}

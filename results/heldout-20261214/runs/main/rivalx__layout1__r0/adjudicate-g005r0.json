@@ -1,0 +1,19 @@
+{
+ "stage": "adjudicate",
+ "name": "g005r0",
+ "usage": {
+  "prompt_tokens": 18801,
+  "completion_tokens": 4747,
+  "total_tokens": 23548,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3989
+  }
+ },
+ "seconds": 97.5,
+ "attempt": 0,
+ "empty": false,
+ "text": "{\"findings\": [\n  {\"title\": \"Minimum Annual Order Volume (MAOV) under the Heritage Manufacturing Agreement\",\n    \"conclusion\": \"As of Amendment No. 2 (effective 1 October 2018), the original Section 2(c) MAOV no longer applies as written: a MAOV applies only for the twelve months ending 30 June 2019, the MAOV for later twelve-month periods is contingent on commercial aseptic production at Heritage's [***] facility and Premier's approval of that facility by 1 January 2019, and the volume is now measured in \\\"Tetra Units\\\".\",\n    \"entities\": [\"Premier Nutrition Corporation\", \"Stremick's Heritage Foods, LLC\", \"Jasper Products, L.L.C.\", \"Manufacturing Agreement dated 1 July 2017\", \"Amendment No. 1 (11 June 2018)\", \"Amendment No. 2 (1 October 2018)\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-9bfc2a93253918d0\",\n        \"quote\": \"(c) Minimum Annual Order Volume. During the Term of this Agreement, Premier shall be required to purchase a Minimum Annual Order Volume (\\\"MAOV\\\") of [***] (\\\"Units\\\") for each twelve-month period commencing July 1, 2017, and for the six-month period commencing July 1, 2022 and ending December 31, 2022, Premier will be required to purchase [***] Units (the twelve-month periods and the six month period are each a \\\"Contract Period\\\").\",\n        \"why\": \"This is the original MAOV obligation in the Manufacturing Agreement.\"},\n      {\"message_id\": \"doc-db72309cf4fd16bc\",\n        \"quote\": \"1. The Parties hereby agree to remove Section 2(c) in its entirety and replace it with the following: During the Term of this Agreement, Premier shall be required to purchase a Minimum Annual Order Volume (\\\"MAOV\\\") of [***] (\\\"Units\\\") for the twelve-month period commencing July 1, 2018 and ending June 30, 2019. The MAOV [***] Units for each twelve-month period commencing July 1, 2019 through the end of the Term, contingent upon commercial aseptic production at Heritage's [***] facility and approval of that facility by Premier by January 1, 2019.\",\n        \"why\": \"Amendment No. 1 deletes the original MAOV and makes the post-June-2019 MAOV conditional on a contingency.\"},\n      {\"message_id\": \"doc-203a4b1699ac6fc3\",\n        \"quote\": \"b. Section 2(c) of the Agreement is amended so that the term \\\"Units\\\" as defined therein is now referred to as \\\"Tetra Units\\\".\",\n        \"why\": \"Amendment No. 2 further changes the MAOV provision by redefining the units in which it is measured.\"},\n      {\"message_id\": \"doc-203a4b1699ac6fc3\",\n        \"quote\": \"The final production quantity of Tetra Units by Heritage and Jasper will count toward the MAOV requirements for Tetra Units.\",\n        \"why\": \"Amendment No. 2 confirms the MAOV is now tracked in Tetra Units, not the original generic Units.\"}\n    ]}\n],\n \"need_more\": [\"Heritage aseptic facility approval by Premier January 1, 2019\", \"Amendment No. 3 Stremick Heritage Manufacturing Agreement\", \"Schedule C-1 aseptic plastic bottles pricing and terms\"]}"
+}

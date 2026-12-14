@@ -1,0 +1,26 @@
+{
+  "text": "{\"findings\": [\n  {\"title\": \"Minimum Purchase Commitment shortfall waiver (Elmstead Holdings / Juniper Bay Energy)\",\n    \"conclusion\": \"As of the June 6, 2017 notice, the Minimum Purchase Commitment (raised to $3,000,000 by Amendment No. 1) remains waived by the Shortfall Waiver, which the notice extends for a further twelve months and expressly does not revoke.\",\n    \"entities\": [\"Elmstead Holdings Inc.\", \"Juniper Bay Energy Co.\", \"Distribution Agreement dated May 6, 2015\", \"Amendment No. 1 to Distribution Agreement\", \"Side Letter dated July 6, 2016\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-e587aaef1641b4a9\",\n        \"quote\": \"Section 9.3. Minimum Purchases. In each contract year Elmstead Holdings shall purchase Products with an aggregate price of at least $2,500,000 (the \\\"Minimum Purchase Commitment\\\").\",\n        \"why\": \"This is the original Minimum Purchase Commitment in the Distribution Agreement.\"},\n      {\"message_id\": \"doc-f82dbebd2b469602\",\n        \"quote\": \"Section 9.3 is amended by replacing \\\"$2,500,000\\\" with \\\"$3,000,000\\\" as the amount of the Minimum Purchase Commitment.\",\n        \"why\": \"Amendment No. 1 changed the commitment amount to $3,000,000.\"},\n      {\"message_id\": \"doc-7a18fd76b17fb902\",\n        \"quote\": \"Notwithstanding Section 9.3 of the Agreement as amended, Juniper Bay Energy waives any payment of a shortfall under the Minimum Purchase Commitment for contract years ending during the period of this letter (the \\\"Shortfall Waiver\\\").\",\n        \"why\": \"The side letter waived the shortfall obligation that backs the Minimum Purchase Commitment.\"},\n      {\"message_id\": \"doc-10c5780ac19e6191\",\n        \"quote\": \"Juniper Bay Energy confirms that the Shortfall Waiver granted by the side letter dated July 6, 2016 remains in effect and extends it for a further twelve months from the date of this notice. Juniper Bay Energy does not revoke the Shortfall Waiver.\",\n        \"why\": \"The latest document extends the waiver and does not revoke it, so the commitment is still not in force as originally written.\"}\n    ]},\n  {\"title\": \"Exclusivity Covenant second-source exception (Marrow Creek Devices / Fairhaven Lane Media)\",\n    \"conclusion\": \"As of the May 20, 2018 notice, the Exclusivity Covenant (extended to four years by Amendment No. 1) remains excepted by the Second-Source Permission, which the notice extends for a further twelve months and expressly does not revoke.\",\n    \"entities\": [\"Marrow Creek Devices Inc.\", \"Fairhaven Lane Media Inc.\", \"Supply Agreement dated February 20, 2016\", \"Amendment No. 1 to Supply Agreement\", \"Side Letter dated May 20, 2017\"],\n    \"evidence\": [\n      {\"message_id\": \"doc-c4f9919ff4dbcdad\",\n        \"quote\": \"Section 4.5. Exclusivity. During the Term, Marrow Creek Devices shall purchase all of its requirements for the Products solely from Fairhaven Lane Media, and shall not purchase the Products from any other supplier (the \\\"Exclusivity Covenant\\\"). The Term is two years.\",\n        \"why\": \"This is the original exclusivity obligation and term in the Supply Agreement.\"},\n      {\"message_id\": \"doc-fabe0a1208610386\",\n        \"quote\": \"Section 4.5 is amended so that the Term of the Exclusivity Covenant is four years from the Effective Date.\",\n        \"why\": \"Amendment No. 1 lengthened the Exclusivity Covenant term to four years.\"},\n      {\"message_id\": \"doc-3fe7429d34703b1c\",\n        \"quote\": \"Notwithstanding Section 4.5 of the Agreement as amended, Marrow Creek Devices may purchase the Products from one additional supplier of its choice (the \\\"Second-Source Permission\\\").\",\n        \"why\": \"The side letter carved an exception out of the Exclusivity Covenant.\"},\n      {\"message_id\": \"doc-d7651c45a9d0d69d\",\n        \"quote\": \"Fairhaven Lane Media confirms that the Second-Source Permission granted by the side letter dated May 20, 2017 remains in effect and extends it for a further twelve months from the date of this notice. Fairhaven Lane Media does not revoke the Second-Source Permission.\",\n        \"why\": \"The latest document extends the permission and does not revoke it, so exclusivity is still not in force as originally written.\"}\n    ]}\n]}",
+  "usage": {
+    "prompt_tokens": 5291,
+    "completion_tokens": 3463,
+    "total_tokens": 8754,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2430
+    }
+  },
+  "seconds": 62.71,
+  "cost_notional": 0.002261,
+  "arm": "oracle",
+  "set": "dev",
+  "layout": "layout1",
+  "chars": 19470,
+  "label": "oracle__layout1",
+  "repeat": 0,
+  "started_utc": "2026-12-14T04:17:58Z",
+  "events": [],
+  "effort": "high",
+  "max_tokens": 16384
+}
