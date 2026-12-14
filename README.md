@@ -10,7 +10,7 @@ Nobody can read the whole data room before the deadline. Whoever signs off still
 
 Deal Proof is document intelligence for a data room: it looks for insight across the whole room, meaning risks that only appear when distant documents are read together, and it scores every read against planted controls.
 
-Paste the room into a chat and you get findings, with no way to know what was missed. Deal Proof plants known risks in the room first, so every read comes back with a score, and it merges repeated reads to close the gap.
+Paste the room into a chat and you get findings, with no way to know what was missed. Deal Proof plants known risks in the room first, so every read comes back with a score, and it merges repeated reads to catch more.
 
 **Why the whole room in one request instead of searching first.** A risk split across four documents only shows when all four are in view. Read in pieces, a model can meet the exception without the notice that revokes it. A search step has to know what to look for, and a notice that revokes an exception does not look like a risk until you have read the exception.
 
