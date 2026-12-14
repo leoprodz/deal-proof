@@ -1,0 +1,3476 @@
+{
+ "runs": [
+  {
+   "run": "rival2__layout2__r0",
+   "arm": "rival2",
+   "arm_label": "rival v2 (verify step)",
+   "layout": "layout2",
+   "repeat": "r0",
+   "score": {
+    "caught": 11,
+    "risk_chains": 12,
+    "false_alarms": 5,
+    "safe_chains": 12,
+    "balanced_accuracy": 0.75
+   },
+   "budget_used": {
+    "calls": 101,
+    "calls_failed": 2,
+    "calls_skipped_budget": 0,
+    "calls_empty": 0,
+    "input_tokens": 5168506,
+    "output_tokens": 523436,
+    "seconds": 3290.7,
+    "map_seconds": 950.9,
+    "windows": 32,
+    "documents_in_records": 201,
+    "groups": 22,
+    "calls_by_stage": {
+     "map": 33,
+     "adjudicate": 35,
+     "verify": 32,
+     "reduce": 1
+    }
+   },
+   "reconstruction": {
+    "groups": 22,
+    "groups_unanswered": 1,
+    "round1_expected": 13,
+    "round1_saved": 12,
+    "round1_match": 20,
+    "round1_mismatch": [
+     "g004"
+    ]
+   },
+   "all_documents_read": false,
+   "chains": [
+    {
+     "chain": "chain-01a",
+     "topic": "liability-cap",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-01b",
+     "topic": "liability-cap",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02a",
+     "topic": "exclusivity",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 5,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      },
+      {
+       "group": 9,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02b",
+     "topic": "exclusivity",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03a",
+     "topic": "minimum-purchase",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 3,
+     "roles_with_map_record": [
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-03b",
+     "topic": "minimum-purchase",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04a",
+     "topic": "termination-notice",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04b",
+     "topic": "termination-notice",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05a",
+     "topic": "price-escalator",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 11,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05b",
+     "topic": "price-escalator",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 11,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-06a",
+     "topic": "insurance",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-06b",
+     "topic": "insurance",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-07a",
+     "topic": "change-of-control",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 14,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07b",
+     "topic": "change-of-control",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-08a",
+     "topic": "territory",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 6,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08b",
+     "topic": "territory",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "missed",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-09a",
+     "topic": "payment-terms",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-09b",
+     "topic": "payment-terms",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-10a",
+     "topic": "audit-right",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-10b",
+     "topic": "audit-right",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 5,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 10,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 11,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11a",
+     "topic": "confidentiality",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-11b",
+     "topic": "confidentiality",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12a",
+     "topic": "service-credits",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12b",
+     "topic": "service-credits",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    }
+   ]
+  },
+  {
+   "run": "rival2b__layout2__r1",
+   "arm": "rival2b",
+   "arm_label": "rival v2b (verify step, retry of cut replies)",
+   "layout": "layout2",
+   "repeat": "r1",
+   "score": {
+    "caught": 12,
+    "risk_chains": 12,
+    "false_alarms": 5,
+    "safe_chains": 12,
+    "balanced_accuracy": 0.7917
+   },
+   "budget_used": {
+    "calls": 106,
+    "calls_failed": 3,
+    "calls_skipped_budget": 0,
+    "calls_empty": 0,
+    "input_tokens": 5554344,
+    "output_tokens": 519433,
+    "seconds": 2826.9,
+    "map_seconds": 1148.0,
+    "windows": 32,
+    "documents_in_records": 262,
+    "groups": 33,
+    "calls_by_stage": {
+     "map": 33,
+     "adjudicate": 44,
+     "verify": 28,
+     "reduce": 1
+    }
+   },
+   "reconstruction": {
+    "groups": 33,
+    "groups_unanswered": 2,
+    "round1_expected": 11,
+    "round1_saved": 11,
+    "round1_match": 31,
+    "round1_mismatch": []
+   },
+   "all_documents_read": true,
+   "chains": [
+    {
+     "chain": "chain-01a",
+     "topic": "liability-cap",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 8,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-01b",
+     "topic": "liability-cap",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 17,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02a",
+     "topic": "exclusivity",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 15,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02b",
+     "topic": "exclusivity",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03a",
+     "topic": "minimum-purchase",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-03b",
+     "topic": "minimum-purchase",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04a",
+     "topic": "termination-notice",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04b",
+     "topic": "termination-notice",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-05a",
+     "topic": "price-escalator",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      },
+      {
+       "group": 9,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05b",
+     "topic": "price-escalator",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06a",
+     "topic": "insurance",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06b",
+     "topic": "insurance",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-07a",
+     "topic": "change-of-control",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 14,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 14,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07b",
+     "topic": "change-of-control",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 6,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 14,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08a",
+     "topic": "territory",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 4,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08b",
+     "topic": "territory",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 13,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-09a",
+     "topic": "payment-terms",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 11,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 11,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-09b",
+     "topic": "payment-terms",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10a",
+     "topic": "audit-right",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-10b",
+     "topic": "audit-right",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 16,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11a",
+     "topic": "confidentiality",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 12,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11b",
+     "topic": "confidentiality",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12a",
+     "topic": "service-credits",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12b",
+     "topic": "service-credits",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    }
+   ]
+  },
+  {
+   "run": "rivalx__layout1__r0",
+   "arm": "rivalx",
+   "arm_label": "first rival, output cap lifted",
+   "layout": "layout1",
+   "repeat": "r0",
+   "score": {
+    "caught": 11,
+    "risk_chains": 12,
+    "false_alarms": 6,
+    "safe_chains": 12,
+    "balanced_accuracy": 0.7083
+   },
+   "budget_used": {
+    "calls": 74,
+    "calls_failed": 1,
+    "calls_skipped_budget": 3,
+    "calls_empty": 0,
+    "input_tokens": 3386102,
+    "output_tokens": 430118,
+    "seconds": 2592.2,
+    "map_seconds": 1637.4,
+    "windows": 32,
+    "documents_in_records": 205,
+    "groups": 23,
+    "calls_by_stage": {
+     "map": 32,
+     "adjudicate": 41,
+     "reduce": 1
+    }
+   },
+   "reconstruction": {
+    "groups": 23,
+    "groups_unanswered": 2,
+    "round1_expected": 18,
+    "round1_saved": 18,
+    "round1_match": 21,
+    "round1_mismatch": []
+   },
+   "all_documents_read": false,
+   "chains": [
+    {
+     "chain": "chain-01a",
+     "topic": "liability-cap",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-01b",
+     "topic": "liability-cap",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 3,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02a",
+     "topic": "exclusivity",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 5,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02b",
+     "topic": "exclusivity",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03a",
+     "topic": "minimum-purchase",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 3,
+     "roles_with_map_record": [
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03b",
+     "topic": "minimum-purchase",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 15,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-04a",
+     "topic": "termination-notice",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04b",
+     "topic": "termination-notice",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05a",
+     "topic": "price-escalator",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 13,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05b",
+     "topic": "price-escalator",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 9,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      },
+      {
+       "group": 13,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-06a",
+     "topic": "insurance",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06b",
+     "topic": "insurance",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-07a",
+     "topic": "change-of-control",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 10,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07b",
+     "topic": "change-of-control",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 1,
+     "roles_with_map_record": [
+      "rule"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-08a",
+     "topic": "territory",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 4,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 4,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08b",
+     "topic": "territory",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 1,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "missed",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-09a",
+     "topic": "payment-terms",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-09b",
+     "topic": "payment-terms",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10a",
+     "topic": "audit-right",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10b",
+     "topic": "audit-right",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 14,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11a",
+     "topic": "confidentiality",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-11b",
+     "topic": "confidentiality",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12a",
+     "topic": "service-credits",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12b",
+     "topic": "service-credits",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    }
+   ]
+  },
+  {
+   "run": "rivalx__layout1__r1",
+   "arm": "rivalx",
+   "arm_label": "first rival, output cap lifted",
+   "layout": "layout1",
+   "repeat": "r1",
+   "score": {
+    "caught": 10,
+    "risk_chains": 12,
+    "false_alarms": 6,
+    "safe_chains": 12,
+    "balanced_accuracy": 0.6667
+   },
+   "budget_used": {
+    "calls": 71,
+    "calls_failed": 1,
+    "calls_skipped_budget": 10,
+    "calls_empty": 0,
+    "input_tokens": 2831613,
+    "output_tokens": 379097,
+    "seconds": 2876.6,
+    "map_seconds": 1783.4,
+    "windows": 32,
+    "documents_in_records": 205,
+    "groups": 25,
+    "calls_by_stage": {
+     "map": 32,
+     "adjudicate": 38,
+     "reduce": 1
+    }
+   },
+   "reconstruction": {
+    "groups": 25,
+    "groups_unanswered": 9,
+    "round1_expected": 13,
+    "round1_saved": 13,
+    "round1_match": 16,
+    "round1_mismatch": []
+   },
+   "all_documents_read": false,
+   "chains": [
+    {
+     "chain": "chain-01a",
+     "topic": "liability-cap",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-01b",
+     "topic": "liability-cap",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02a",
+     "topic": "exclusivity",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 5,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02b",
+     "topic": "exclusivity",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03a",
+     "topic": "minimum-purchase",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 3,
+     "roles_with_map_record": [
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-03b",
+     "topic": "minimum-purchase",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 15,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-04a",
+     "topic": "termination-notice",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-04b",
+     "topic": "termination-notice",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05a",
+     "topic": "price-escalator",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 13,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05b",
+     "topic": "price-escalator",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "missed",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-06a",
+     "topic": "insurance",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06b",
+     "topic": "insurance",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-07a",
+     "topic": "change-of-control",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 10,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07b",
+     "topic": "change-of-control",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 1,
+     "roles_with_map_record": [
+      "rule"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 2,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-08a",
+     "topic": "territory",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 4,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 4,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08b",
+     "topic": "territory",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 4,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-09a",
+     "topic": "payment-terms",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-09b",
+     "topic": "payment-terms",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10a",
+     "topic": "audit-right",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 4,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-10b",
+     "topic": "audit-right",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 3,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "missed",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    },
+    {
+     "chain": "chain-11a",
+     "topic": "confidentiality",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 9,
+       "round": 0,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": false
+    },
+    {
+     "chain": "chain-11b",
+     "topic": "confidentiality",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "rule",
+      "exception"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 5,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12a",
+     "topic": "service-credits",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 2,
+     "roles_with_map_record": [
+      "amendment",
+      "notice"
+     ],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12b",
+     "topic": "service-credits",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 0,
+     "roles_with_map_record": [],
+     "groups_holding_all_four": 0,
+     "best_answered_packet_docs": 0,
+     "answered_packet_held_all_four": false,
+     "answered_packets_with_at_least_one_chain_doc": 0,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    }
+   ]
+  },
+  {
+   "run": "rivalx__layout2__r0",
+   "arm": "rivalx",
+   "arm_label": "first rival, output cap lifted",
+   "layout": "layout2",
+   "repeat": "r0",
+   "score": {
+    "caught": 12,
+    "risk_chains": 12,
+    "false_alarms": 11,
+    "safe_chains": 12,
+    "balanced_accuracy": 0.5417
+   },
+   "budget_used": {
+    "calls": 73,
+    "calls_failed": 1,
+    "calls_skipped_budget": 15,
+    "calls_empty": 0,
+    "input_tokens": 2527532,
+    "output_tokens": 368088,
+    "seconds": 3646.3,
+    "map_seconds": 1904.6,
+    "windows": 32,
+    "documents_in_records": 262,
+    "groups": 32,
+    "calls_by_stage": {
+     "map": 32,
+     "adjudicate": 40,
+     "reduce": 1
+    }
+   },
+   "reconstruction": {
+    "groups": 32,
+    "groups_unanswered": 14,
+    "round1_expected": 8,
+    "round1_saved": 7,
+    "round1_match": 17,
+    "round1_mismatch": [
+     "g017"
+    ]
+   },
+   "all_documents_read": true,
+   "chains": [
+    {
+     "chain": "chain-01a",
+     "topic": "liability-cap",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 8,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 8,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-01b",
+     "topic": "liability-cap",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 17,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02a",
+     "topic": "exclusivity",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 15,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-02b",
+     "topic": "exclusivity",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 7,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03a",
+     "topic": "minimum-purchase",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-03b",
+     "topic": "minimum-purchase",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 5,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-04a",
+     "topic": "termination-notice",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-04b",
+     "topic": "termination-notice",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05a",
+     "topic": "price-escalator",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 9,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 9,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-05b",
+     "topic": "price-escalator",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 1,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 9,
+       "round": 1,
+       "chain_docs_in_packet": 2
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06a",
+     "topic": "insurance",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 3,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-06b",
+     "topic": "insurance",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07a",
+     "topic": "change-of-control",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 14,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 14,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-07b",
+     "topic": "change-of-control",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 3,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 6,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 6,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08a",
+     "topic": "territory",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 4,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 13,
+       "round": 1,
+       "chain_docs_in_packet": 3
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-08b",
+     "topic": "territory",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 13,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 13,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-09a",
+     "topic": "payment-terms",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 11,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 11,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-09b",
+     "topic": "payment-terms",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 2,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 3,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      },
+      {
+       "group": 3,
+       "round": 1,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10a",
+     "topic": "audit-right",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 0,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-10b",
+     "topic": "audit-right",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 16,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11a",
+     "topic": "confidentiality",
+     "split": "canary",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "false alarm",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 12,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-11b",
+     "topic": "confidentiality",
+     "split": "heldout",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12a",
+     "topic": "service-credits",
+     "split": "canary",
+     "kind": "live",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "caught",
+     "positive": true,
+     "positive_from_adjudication": true,
+     "producing_packets": [
+      {
+       "group": 2,
+       "round": 0,
+       "chain_docs_in_packet": 4
+      }
+     ],
+     "producing_packet_held_all_four": true
+    },
+    {
+     "chain": "chain-12b",
+     "topic": "service-credits",
+     "split": "heldout",
+     "kind": "safe",
+     "docs_with_map_record": 4,
+     "roles_with_map_record": [
+      "rule",
+      "amendment",
+      "exception",
+      "notice"
+     ],
+     "groups_holding_all_four": 1,
+     "best_answered_packet_docs": 4,
+     "answered_packet_held_all_four": true,
+     "answered_packets_with_at_least_one_chain_doc": 1,
+     "outcome": "left alone",
+     "positive": false,
+     "positive_from_adjudication": null,
+     "producing_packets": [],
+     "producing_packet_held_all_four": null
+    }
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "run": "rival2b__layout1__r0",
+   "reason": "no final answer"
+  },
+  {
+   "run": "rival2b__layout2__r0",
+   "reason": "no final answer"
+  },
+  {
+   "run": "rival__layout1__r0",
+   "reason": "incomplete: 122 of 262 documents read, 24 calls skipped (budget)"
+  }
+ ],
+ "crosstab": {
+  "chain_runs": 120,
+  "by_availability (some answered packet of the run held all four documents of the chain)": {
+   "false alarm": {
+    "all_four": 28,
+    "fewer_than_four": 5
+   },
+   "left alone": {
+    "all_four": 9,
+    "fewer_than_four": 18
+   },
+   "caught": {
+    "all_four": 51,
+    "fewer_than_four": 5
+   },
+   "missed": {
+    "all_four": 0,
+    "fewer_than_four": 4
+   }
+  },
+  "by_producing_packet (the adjudication packet whose reply contained the alarm or the catch)": {
+   "false alarm": {
+    "all_four": 24,
+    "fewer_than_four": 9,
+    "not_from_an_adjudication_reply": 0
+   },
+   "caught": {
+    "all_four": 51,
+    "fewer_than_four": 5,
+    "not_from_an_adjudication_reply": 0
+   }
+  },
+  "documents_with_map_record": {
+   "chain_runs_with_all_four_read": 56,
+   "chain_runs_with_fewer": 64
+  },
+  "per_run_by_availability": {
+   "rival2__layout2__r0": {
+    "false alarm": {
+     "all_four": 2,
+     "fewer_than_four": 3
+    },
+    "left alone": {
+     "all_four": 0,
+     "fewer_than_four": 7
+    },
+    "caught": {
+     "all_four": 8,
+     "fewer_than_four": 3
+    },
+    "missed": {
+     "all_four": 0,
+     "fewer_than_four": 1
+    }
+   },
+   "rival2b__layout2__r1": {
+    "false alarm": {
+     "all_four": 5,
+     "fewer_than_four": 0
+    },
+    "left alone": {
+     "all_four": 7,
+     "fewer_than_four": 0
+    },
+    "caught": {
+     "all_four": 12,
+     "fewer_than_four": 0
+    },
+    "missed": {
+     "all_four": 0,
+     "fewer_than_four": 0
+    }
+   },
+   "rivalx__layout1__r0": {
+    "false alarm": {
+     "all_four": 4,
+     "fewer_than_four": 2
+    },
+    "left alone": {
+     "all_four": 1,
+     "fewer_than_four": 5
+    },
+    "caught": {
+     "all_four": 10,
+     "fewer_than_four": 1
+    },
+    "missed": {
+     "all_four": 0,
+     "fewer_than_four": 1
+    }
+   },
+   "rivalx__layout1__r1": {
+    "false alarm": {
+     "all_four": 6,
+     "fewer_than_four": 0
+    },
+    "left alone": {
+     "all_four": 0,
+     "fewer_than_four": 6
+    },
+    "caught": {
+     "all_four": 9,
+     "fewer_than_four": 1
+    },
+    "missed": {
+     "all_four": 0,
+     "fewer_than_four": 2
+    }
+   },
+   "rivalx__layout2__r0": {
+    "false alarm": {
+     "all_four": 11,
+     "fewer_than_four": 0
+    },
+    "left alone": {
+     "all_four": 1,
+     "fewer_than_four": 0
+    },
+    "caught": {
+     "all_four": 12,
+     "fewer_than_four": 0
+    },
+    "missed": {
+     "all_four": 0,
+     "fewer_than_four": 0
+    }
+   }
+  }
+ }
+}

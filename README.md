@@ -12,7 +12,7 @@ Deal Proof is document intelligence for a data room: it looks for insight across
 
 Paste the room into a chat and you get findings, with no way to know what was missed. Deal Proof plants known risks in the room first, so every read comes back with a score, and it merges repeated reads to catch more.
 
-**Why the whole room in one request instead of searching first.** A risk split across four documents only shows when all four are in view. Read in pieces, a model can meet the exception without the notice that revokes it. A search step has to know what to look for, and a notice that revokes an exception does not look like a risk until you have read the exception.
+**Why the whole room in one request instead of searching first.** A risk split across four documents only shows when all four are in view. In one request they always are. In pieces it depends on how the pieces fall: every exposure the 96K reader missed was a chain whose four documents never met in one piece.
 
 ## Who it is for
 
@@ -29,7 +29,7 @@ Whoever signs the diligence report on a data room that nobody could read in full
 
 ## How it uses Savant
 
-The whole room goes to [SubQ Savant](https://subq.ai) in one request, 2,065,209 tokens for the chain room. That is the idea: a risk split across four documents is only visible when the four documents are in the same context. Read in 96K pieces, a model can meet the exception without the notice that revokes it, and flag a chain that is actually safe. With the whole room in one request, the rule, the amendment, the exception and the notice are all there.
+The whole room goes to [SubQ Savant](https://subq.ai) in one request, 2,065,209 tokens for the chain room. That is the idea: a risk split across four documents is only visible when the four documents are in the same context. In pieces that depends on how the pieces fall. With the whole room in one request, the rule, the amendment, the exception and the notice are all there.
 
 Code scores every read. A chain that ends in exposure counts as caught when one finding carries exact quotes from both the exception and the confirming notice. A chain that ends safe counts as resolved when no finding carries exact quotes from two or more of its documents. Every quote is checked against the room.
 
@@ -75,6 +75,10 @@ Synthetic chains, one run per row, each scored by code. L1 and L2 are two shuffl
 | 96K pieces, with a verify step | L2 r1 | 12 of 12 | 5 of 12 | 0.792 |
 
 Full results and run logs: `results/`
+
+## How the 96K reader was built
+
+The comparison reader goes through every document in windows of at most 96K tokens, saves records, searches them by keyword, entity and reference, expands two hops, adjudicates packets of the original documents and reduces to a final answer. Same model, same scoring by code. Its design, exact frozen prompts and budgets are in [docs/rival.md](docs/rival.md), and a per-chain audit of its packets, rebuilt offline from the saved runs, is in [results/heldout-20261214/rival-audit.md](results/heldout-20261214/rival-audit.md). Every exposure it missed was a chain whose four documents never met in one packet.
 
 ## How the planting works
 
