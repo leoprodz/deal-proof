@@ -2,7 +2,9 @@
 
 **A coverage test for reads of a data room: planted risks, planted exceptions, and what each method kept.**
 
-![A deal data room with two distant documents joined by one line](docs/hero-deal-proof.jpg)
+![A detective in a green coat inspects one of two red-marked pages on a pile of binders; a red string connects it to the other marked page, which he has not looked at.](docs/deal-proof-share.jpg)
+
+![A long row of plain document pages. Two pages far apart carry red wax-seal dots joined by a red thread, while a large check-mark stamp presses down from above.](docs/deal-proof-how.jpg)
 
 [Landing page](https://deal-proof-production.up.railway.app/) | [35-second demo video](https://deal-proof-production.up.railway.app/demo.mp4)
 
