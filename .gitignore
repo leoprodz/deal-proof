@@ -11,3 +11,7 @@ _data/
 results/calibrate-20261213/room-before.txt
 results/calibrate-20261213/room-after.txt
 results/calibrate/
+
+# Big room texts of the public-contracts room (rebuilt by `calibrate build --docs`)
+results/contracts-20261213/room/room-before.txt
+results/contracts-20261213/room/room-after.txt

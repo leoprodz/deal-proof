@@ -108,6 +108,28 @@ uv run deal-proof calibrate reads --manifest results/calibrate/room/manifest.jso
 
 The raw responses we scored quote real emails from the dataset, so they are not shipped here. What is shipped is the scored result, see below.
 
+## Use it on your own folder
+
+Point Deal Proof at any folder of `.txt`, `.md` and `.eml` files (subfolders are included). Each file is one item, in sorted path order. The room must be at least about 30,000 tokens, or the tool refuses it. The planted halves are kept at least 15 percent of the room apart (at most 400,000 tokens), and the manifest records the distance of every pair. Use `--pairs`, `--decoys` and `--seed` to change the plan.
+
+```
+uv run deal-proof calibrate build --docs path/to/your/folder --out-dir results/mine/room
+uv run deal-proof calibrate reads --reads 5 --room-dir results/mine/room --out-dir results/mine/reads
+uv run deal-proof calibrate score --manifest results/mine/room/manifest.json --room results/mine/room/room-after.txt results/mine/reads/read-*.json
+```
+
+The first command writes a copy of your room with the planted items in it, plus `manifest.json` and `pairs.md`. Your files are not changed. The second step needs the SubQ API key and sends the whole room, so check the price first. Planted items are short fictional emails, so they do not match the style of your files. They test whether a read connects two distant items, not whether it could spot a disguised one.
+
+## Second room: public contracts
+
+A second test room made of 166 real commercial contracts from the Contract Understanding Atticus Dataset (CUAD v1, The Atticus Project): contracts taken from public SEC EDGAR filings. It is about 2.4 million tokens by our estimate, plus 30 planted fictional emails.
+
+Licence: CUAD is licensed under CC BY 4.0. The dataset's own README says: "CUAD is licensed under the Creative Commons Attribution 4.0 (CC BY 4.0) license and free to the public for commercial and non-commercial use." It also says: "We make no representations or warranties regarding the license status of the underlying contracts, which are publicly available and downloadable from EDGAR." Source: https://zenodo.org/records/4595826 (licence text: https://creativecommons.org/licenses/by/4.0/legalcode).
+
+Attribution: Contract Understanding Atticus Dataset (CUAD) v1, The Atticus Project, https://doi.org/10.5281/zenodo.4595826, CC BY 4.0. We selected 166 contracts, normalised line endings and added a header line to each item. The planted emails are ours.
+
+Results are pending: the model reads of this room have not been run yet. `results/contracts-20261213/` has the manifest, `pairs.md` and the list of files used. `scripts/build_contract_room.py` rebuilds the same selection from the Zenodo download.
+
 ## Results files
 
 In `results/calibrate-20261213/`:

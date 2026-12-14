@@ -21,4 +21,11 @@ Third-party material used or referenced:
    with Subquadratic; it is an independent entry in the Contextmaxxing
    Competition.
 
+4. Contract Understanding Atticus Dataset (CUAD) v1
+   The Atticus Project, https://doi.org/10.5281/zenodo.4595826, licensed CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/legalcode). The contracts come from
+   public SEC EDGAR filings; the dataset makes no statement on their own licence status.
+   Changes: a selection of 166 contracts, line endings normalised, a header line added.
+   This repository ships only the manifest and the list of file names, not the contract text.
+
 Code license: MIT. See LICENSE.

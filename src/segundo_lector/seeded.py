@@ -431,7 +431,8 @@ def _header_date(item: dict) -> str:
 
 
 def plan_placement(
-    items: list[dict], seed: int, cpt: dict[str, float], min_gap: int = MIN_GAP_TOKENS
+    items: list[dict], seed: int, cpt: dict[str, float], min_gap: int = MIN_GAP_TOKENS,
+    n_pairs: int = len(PAIRS), n_decoys: int = N_DECOYS,
 ) -> dict:
     """Pick insertion points: 24 stratified slots for the pairs, 6 for the decoys.
 
@@ -443,7 +444,7 @@ def plan_placement(
     cum = cumulative(items, cpt)
     first_msg = next(i for i, it in enumerate(items) if it["kind"] == "MSG")
     lo, hi = cum[first_msg], cum[-1]
-    n_pair_slots = 2 * len(PAIRS)
+    n_pair_slots = 2 * n_pairs
     used: set[int] = set()
 
     def slot_index(target: float) -> int:
@@ -457,8 +458,8 @@ def plan_placement(
     pair_slots = [
         slot_index(lo + (k + rng.uniform(0.15, 0.85)) * width) for k in range(n_pair_slots)
     ]
-    dwidth = (hi - lo) / N_DECOYS
-    decoy_slots = [slot_index(lo + (k + rng.uniform(0.15, 0.85)) * dwidth) for k in range(N_DECOYS)]
+    dwidth = (hi - lo) / max(1, n_decoys)
+    decoy_slots = [slot_index(lo + (k + rng.uniform(0.15, 0.85)) * dwidth) for k in range(n_decoys)]
     rng.shuffle(decoy_slots)
 
     def offset(idx: int) -> float:
@@ -469,7 +470,7 @@ def plan_placement(
         rng.shuffle(order)
         assigned = []
         ok = True
-        for p, spec in enumerate(PAIRS):
+        for p, spec in enumerate(PAIRS[:n_pairs]):
             a, b = order[2 * p], order[2 * p + 1]
             if offset(a) > offset(b):
                 a, b = b, a
@@ -492,6 +493,8 @@ def build_seeded_room(
     seed: int = SEED,
     cpt: dict[str, float] | None = None,
     min_gap: int = MIN_GAP_TOKENS,
+    n_pairs: int = len(PAIRS),
+    n_decoys: int = N_DECOYS,
 ) -> tuple[list[dict], dict]:
     """Return (a NEW item list with seeded emails inserted, manifest). `items` is not modified."""
     cpt = cpt or DEFAULT_CPT
@@ -500,10 +503,10 @@ def build_seeded_room(
         if it["kind"] == "MSG" and "date" not in it:
             m = re.match(r"--- MSG \S+ (\S+) ", it["text"])
             it["date"] = m.group(1) if m else ""
-    plan = plan_placement(base, seed, cpt, min_gap)
+    plan = plan_placement(base, seed, cpt, min_gap, n_pairs, n_decoys)
     insertions: dict[int, dict] = {}
     pair_records: list[dict] = []
-    for spec, (a, b) in zip(PAIRS, plan["pairs"], strict=True):
+    for spec, (a, b) in zip(PAIRS[:n_pairs], plan["pairs"], strict=True):
         d_first, d_second = _header_date(base[a]), _header_date(base[b])
         dates = {"F": date.fromisoformat(d_first), "S": date.fromisoformat(d_second)}
         e_first = make_email(spec.first, d_first, dates)
@@ -515,7 +518,7 @@ def build_seeded_room(
              "second": e_second.message_id}
         )
     decoy_records: list[dict] = []
-    for (key, kind, half), idx in zip(DECOYS, plan["decoys"], strict=True):
+    for (key, kind, half), idx in zip(DECOYS[:n_decoys], plan["decoys"], strict=True):
         header = _header_date(base[idx])
         email = make_email(half, header, {"D": date.fromisoformat(header)})
         insertions[idx] = _seed_item(email)

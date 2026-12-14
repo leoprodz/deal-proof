@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 from segundo_lector import __version__
@@ -120,6 +121,23 @@ def _cmd_run(args: argparse.Namespace) -> int:
 def _cmd_calibrate_build(args: argparse.Namespace) -> int:
     from segundo_lector import calibrate
 
+    if Path(args.docs).is_dir():
+        from segundo_lector.folder_room import RoomTooSmall
+
+        try:
+            manifest = calibrate.build_from_folder(
+                Path(args.docs), Path(args.out_dir), seed=args.seed, pairs=args.pairs,
+                decoys=args.decoys)
+        except RoomTooSmall as error:
+            print(f"error: {error}", file=sys.stderr)
+            return 2
+        print(
+            f"room files={manifest['room']['files']} "
+            f"est_tokens_after={manifest['room_est_tokens_after']} "
+            f"min_gap_tokens={manifest['min_gap_tokens']} "
+            f"pairs={len(manifest['pairs'])} decoys={len(manifest['decoys'])} out={args.out_dir}"
+        )
+        return 0
     cpt = {"DOC": args.doc_cpt, "MSG": args.msg_cpt}
     manifest = calibrate.build(
         Path(args.emails), Path(args.docs), Path(args.out_dir),
@@ -227,7 +245,10 @@ def build_parser() -> argparse.ArgumentParser:
     cal_sub = calibrate.add_subparsers(dest="calibrate_command", required=True)
     cal_build = cal_sub.add_parser("build", help="build the room, seed it, write the manifest")
     cal_build.add_argument("--emails", default="_data/enron/emails.jsonl")
-    cal_build.add_argument("--docs", default="results/case-docs.json")
+    cal_build.add_argument("--docs", default="results/case-docs.json",
+                           help="case-docs.json (built-in room) or a FOLDER of .txt/.md/.eml files")
+    cal_build.add_argument("--pairs", type=int, default=12, help="folder rooms only, 1 to 12")
+    cal_build.add_argument("--decoys", type=int, default=6, help="folder rooms only, 0 to 6")
     cal_build.add_argument("--out-dir", required=True)
     cal_build.add_argument("--mailboxes", help="comma-separated mailboxes (default: West desk list)")
     cal_build.add_argument("--date-from", default="2000-05-01")

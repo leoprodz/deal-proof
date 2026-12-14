@@ -83,6 +83,38 @@ def build(
     return manifest
 
 
+def build_from_folder(docs_dir: Path, out_dir: Path, seed: int = SEED, pairs: int = 12,
+                      decoys: int = 6) -> dict:
+    """`calibrate build --docs DIR`: one file = one item, then plant. Same outputs as `build`."""
+    from segundo_lector import folder_room as fr
+    from segundo_lector.seeded import MIN_GAP_TOKENS
+
+    items, records = fr.folder_items(docs_dir)
+    tokens = fr.room_tokens(items)
+    if tokens < fr.MIN_ROOM_TOKENS:
+        raise fr.RoomTooSmall(
+            f"this folder is about {tokens:,} tokens; a room under {fr.MIN_ROOM_TOKENS:,} tokens "
+            "is too small for Deal Proof to mean anything. Add more documents.")
+    cpt = fr.FOLDER_CPT
+    gap = fr.min_gap_for(items, MIN_GAP_TOKENS)
+    seeded, manifest = build_seeded_room(items, seed, cpt, min_gap=gap, n_pairs=pairs,
+                                         n_decoys=decoys)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    before, after = case_text(items), case_text(seeded)
+    (out_dir / "room-before.txt").write_text(before, encoding="utf-8")
+    (out_dir / "room-after.txt").write_text(after, encoding="utf-8")
+    seeds = {it["id"]: {"sender": it["sender"], "date": it["date"], "subject": it["subject"],
+                        "body": it["body"]} for it in seeded if it.get("seeded")}
+    (out_dir / "seeded-emails.json").write_text(dump(seeds), encoding="utf-8")
+    manifest = {"room": {"source": "folder", "files": len(records), "gap_fraction": fr.GAP_FRACTION,
+                         "items": records, "room_chars_before": len(before),
+                         "room_chars_after": len(after),
+                         "room_sha256_before_file": sha256_text(before)}, **manifest}
+    (out_dir / "manifest.json").write_text(dump(manifest), encoding="utf-8")
+    (out_dir / "pairs.md").write_text(fr.pairs_markdown(manifest, seeds), encoding="utf-8")
+    return manifest
+
+
 def response_text(path: Path) -> str:
     raw = path.read_text(encoding="utf-8")
     try:
