@@ -177,10 +177,29 @@ def _cmd_calibrate_reads(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_calibrate_memo(args: argparse.Namespace) -> int:
+    from segundo_lector import calibrate
+    from segundo_lector.memo import build_memo
+    from segundo_lector.schema import parse_json
+
+    manifest = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
+    sources = calibrate.sources_from_items(
+        calibrate.items_from_text(Path(args.room).read_text(encoding="utf-8")))
+    reads = [parse_json(calibrate.response_text(Path(p))) for p in args.responses]
+    text = build_memo(manifest, sources, reads)
+    if args.out:
+        Path(args.out).write_text(text, encoding="utf-8")
+        print(f"memo written to {args.out}")
+    else:
+        print(text)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="deal-proof",
-        description="Deal Proof: plant known risks in a data room, score every whole-room read.",
+        description=("Deal Proof: before sign-off on a data room, plant known risks in it and score how "
+                     "many of them each whole-room diligence read caught."),
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=False)
@@ -240,13 +259,13 @@ def build_parser() -> argparse.ArgumentParser:
     run_pipeline_cmd.set_defaults(func=_cmd_run)
 
     calibrate = sub.add_parser(
-        "calibrate", help="plant known two-document risks in a room and count how many a review catches"
+        "calibrate", help="plant known two-document risks in a data room and count how many each diligence read catches"
     )
     cal_sub = calibrate.add_subparsers(dest="calibrate_command", required=True)
-    cal_build = cal_sub.add_parser("build", help="build the room, seed it, write the manifest")
+    cal_build = cal_sub.add_parser("build", help="build the data room, plant the risks, write the manifest")
     cal_build.add_argument("--emails", default="_data/enron/emails.jsonl")
     cal_build.add_argument("--docs", default="results/case-docs.json",
-                           help="case-docs.json (built-in room) or a FOLDER of .txt/.md/.eml files")
+                           help="case-docs.json (built-in room) or your data room as a FOLDER of .txt/.md/.eml files")
     cal_build.add_argument("--pairs", type=int, default=12, help="folder rooms only, 1 to 12")
     cal_build.add_argument("--decoys", type=int, default=6, help="folder rooms only, 0 to 6")
     cal_build.add_argument("--out-dir", required=True)
@@ -257,13 +276,13 @@ def build_parser() -> argparse.ArgumentParser:
     cal_build.add_argument("--msg-cpt", type=float, default=3.70, help="chars per token, mail")
     cal_build.add_argument("--doc-cpt", type=float, default=6.22, help="chars per token, documents")
     cal_build.set_defaults(func=_cmd_calibrate_build)
-    cal_score = cal_sub.add_parser("score", help="score saved model responses against the manifest")
+    cal_score = cal_sub.add_parser("score", help="score saved diligence reads against the planted risks in the manifest")
     cal_score.add_argument("--manifest", required=True)
     cal_score.add_argument("--room", required=True, help="room-after.txt")
     cal_score.add_argument("responses", nargs="+")
     cal_score.set_defaults(func=_cmd_calibrate_score)
     cal_reads = cal_sub.add_parser(
-        "reads", help="N identical full-room reads, merged; recall for 1..N reads"
+        "reads", help="N identical whole-data-room reads, merged; planted risks caught after 1..N reads"
     )
     cal_reads.add_argument("--reads", type=int, default=0, help="run N live reads (needs the key)")
     cal_reads.add_argument("--room-dir", default="results/calibrate/room")
@@ -272,6 +291,14 @@ def build_parser() -> argparse.ArgumentParser:
     cal_reads.add_argument("--room", help="room-after.txt (with --manifest)")
     cal_reads.add_argument("responses", nargs="*")
     cal_reads.set_defaults(func=_cmd_calibrate_reads)
+    cal_memo = cal_sub.add_parser(
+        "memo", help="write a one-page diligence coverage memo for whoever signs off (offline)"
+    )
+    cal_memo.add_argument("--manifest", required=True)
+    cal_memo.add_argument("--room", required=True, help="room-after.txt")
+    cal_memo.add_argument("--out", help="write the memo here (default: print it)")
+    cal_memo.add_argument("responses", nargs="+")
+    cal_memo.set_defaults(func=_cmd_calibrate_memo)
     return parser
 
 

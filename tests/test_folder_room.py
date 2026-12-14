@@ -84,3 +84,38 @@ def test_scoring_and_reads_work_on_a_folder_room(tmp_path):
 
     live = calibrate.run_reads_command(out, tmp_path / "reads", 2, client=fake_client)
     assert len(calls) == 2 and live["union"]["caught"] == 1
+
+
+def test_memo_offline_on_saved_contracts_room():
+    root = Path(__file__).resolve().parents[1] / "results" / "contracts-20261213"
+    room = root / "room" / "room-after.txt"
+    if not room.exists():
+        pytest.skip("rebuild the room with `calibrate build` to run this test")
+    from segundo_lector.memo import ONE_LINE, build_memo
+    from segundo_lector.schema import parse_json
+
+    manifest = json.loads((root / "room" / "manifest.json").read_text())
+    sources = calibrate.sources_from_items(calibrate.items_from_text(room.read_text()))
+    reads = [parse_json(calibrate.response_text(p)) for p in sorted((root / "reads").glob("read-*.json"))]
+    memo = build_memo(manifest, sources, reads)
+    assert ONE_LINE in memo
+    assert "| 4 | 11 of 12 | 12 of 12 | 0 of 6 |" in memo
+    assert "No read returned a finding with a verified quote on a real document." in memo
+
+
+def test_memo_lists_real_findings_with_file_names_and_uncaught_kinds(tmp_path):
+    from segundo_lector.memo import build_memo
+
+    docs = make_folder(tmp_path / "docs")
+    m = calibrate.build_from_folder(docs, tmp_path / "out", seed=5)
+    sources = calibrate.sources_from_items(
+        calibrate.items_from_text((tmp_path / "out" / "room-after.txt").read_text()))
+    real = next(i for i in m["room"]["items"] if i["path"].startswith("part0"))
+    quote = "We discussed supply schedules"
+    read = {"findings": [{"title": "Schedules", "risk": "x", "evidence": [
+        {"message_id": real["id"], "quote": quote, "why": "w"},
+        {"message_id": real["id"], "quote": "this text is not in the room", "why": "w"}]}]}
+    memo = build_memo(m, sources, [read])
+    assert f'{real["path"]}: "{quote}"' in memo
+    assert "not in the room" not in memo
+    assert "## Planted risks no read caught" in memo and "- liability cap" in memo
