@@ -2,6 +2,8 @@
 
 **Know how much a review can miss.**
 
+![A deal data room with two distant documents joined by one line](docs/hero-deal-proof.jpg)
+
 [Landing page](https://deal-proof-production.up.railway.app/) | [35-second demo video](https://deal-proof-production.up.railway.app/demo.mp4)
 
 Nobody can read the whole data room before the deadline. Whoever signs off still answers for what was in it.
